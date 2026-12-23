@@ -1,0 +1,203 @@
+<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow"><meta name="description" content="Gerçek bir gama ışını olmadan, ayarlanabilir yükseklikte sahte dedektör darbeleri üreten modül."><title>Kılavuz · Darbe üreteci (pulser) · Nükleer Fizik Laboratuvarı</title><link rel="stylesheet" href="/dersler/nukleer-fizik-laboratuvari/_astro/yazi.DmKXAExB.css"><link rel="stylesheet" href="/dersler/nukleer-fizik-laboratuvari/_astro/Sayfa.yapDw-Qb.css"></head><body><svg class="gizli-svg" aria-hidden="true"><defs><filter id="el" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".022" numOctaves="2" seed="7"></feTurbulence><feDisplacementMap in="SourceGraphic" scale="3.2" xChannelSelector="R" yChannelSelector="G"></feDisplacementMap></filter><filter id="el2" x="-3%" y="-10%" width="106%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".03" numOctaves="1" seed="3"></feTurbulence><feDisplacementMap in="SourceGraphic" scale="1.6" xChannelSelector="R" yChannelSelector="G"></feDisplacementMap></filter></defs></svg><nav class="site-serit" aria-label="Fizik siteleri"><div><a href="/dersler/">Dersler</a><a href="/dersler/elektronik-laboratuvari/">Elektronik Lab</a><a href="/dersler/optik-laboratuvari/">Optik Lab</a><a href="/dersler/nukleer-fizik-laboratuvari/" aria-current="true">Nükleer Lab</a><a href="/dersler/devre-simulatoru/">Devre Simülatörü</a></div></nav><header class="bas"><a class="ad" href="/dersler/nukleer-fizik-laboratuvari/">Nükleer Fizik Laboratuvarı<small>Akdeniz Üniversitesi</small></a><nav aria-label="Ana menü"><a href="/dersler/nukleer-fizik-laboratuvari/laboratuvar/">Laboratuvarı gez</a><a href="/dersler/nukleer-fizik-laboratuvari/dersler/">Öğren</a><a href="/dersler/nukleer-fizik-laboratuvari/olcum/">Ölçüm yap</a><a href="/dersler/nukleer-fizik-laboratuvari/gorevler/">Görevler</a><a href="/dersler/nukleer-fizik-laboratuvari/basvuru/" aria-current="page">Başvuru</a></nav><span class="soz" title="Sözlük yakında">Sözlükte ara…</span></header><main><div class="ders-bas"><div class="ust">Kılavuz · Ölçüm zinciri · E06 · ORTEC 480 · 12 dk · taslak</div><h1>Darbe üreteci (pulser)</h1><p>Gerçek bir gama ışını olmadan, ayarlanabilir yükseklikte sahte dedektör darbeleri üreten modül.</p></div><div class="yayma cer kalin"><article class="sayfa metin"><div class="ust"><span>Darbe üreteci (pulser)</span><span>s. 1</span></div><h2 id="bu-kılavuzda">Bu kılavuzda</h2>
+<ul>
+<li>Pulser neden var, ne işe yarar?</li>
+<li>Düğmeler ve çıkışlar</li>
+<li>Pulserle yükselteci ve analizörü sınamak</li>
+<li>Zarar vermemek için</li>
+<li>Ölçümü okumak</li>
+</ul>
+<p>Bu kılavuz, Virginia Üniversitesi’nin deney föyüne ve laboratuvar fotoğraflarına dayanıyor. ORTEC 480’in kendi kılavuzu henüz elimizde değil; modüle özel ayrıntılar kutularla işaretli.</p></article><article class="sayfa metin"><div class="ust"><span>Darbe üreteci (pulser)</span><span>s. 2</span></div><h2 id="1-bu-cihaz-ne-yapar"><span class="bno">1.</span>Bu cihaz ne yapar?</h2>
+<p>Bir ölçüm zincirinin çalışıp çalışmadığını anlamak için her seferinde radyoaktif kaynak kullanmak istemezsin. <strong>Darbe üreteci</strong> (İngilizcesi <em>pulser</em>) bu işi kaynaksız yapar: dedektörden çıkan sinyale benzeyen elektrik darbelerini kendisi üretir. Föy bunu şöyle özetler: pulser, nükleer dedektörlerden gelen darbeleri <strong>taklit eder</strong>; normal kullanımda ön yükseltecin <strong>test girişine</strong> verilir [1, s. 4].</p>
+<p>Ne işe yarar?</p>
+<ol>
+<li><strong>Zincir sınaması:</strong> darbe, yükselteçten ve analizörden geçip spektrumda görünüyorsa elektronik çalışıyordur.</li>
+<li><strong>Doğrusallık denetimi:</strong> darbe yüksekliğini bilerek değiştirir, analizörün kanal numarasının buna orantılı değişip değişmediğine bakarsın [1, s. 7–9].</li>
+<li><strong>SCA penceresini ayarlamak:</strong> tek kanallı analizörün alt ve üst sınırlarını darbe yüksekliğiyle bulursun [1, s. 9–10].</li>
+<li><strong>Ölü zaman ve sayım sınaması</strong> gibi özel işler (ayrıca bir föyle).</li>
+</ol></article></div><div class="yayma cer kalin"><article class="sayfa metin"><div class="ust"><span>Darbe üreteci (pulser)</span><span>s. 3</span></div><h2 id="2-i̇çinde-ne-oluyor"><span class="bno">2.</span>İçinde ne oluyor?</h2>
+<p>Pulser, <strong>ayarlanabilir genlikte</strong> düzenli darbeler üretir. Darbe sayısı sabit, yüksekliği ise sen seçersin. Bir gama ışını bir dedektörde ne kadar enerji bırakıyorsa, ön yükseltecin çıkışında o kadar yüksek bir darbe görünür; pulser aynı şeyi <strong>elektriksel olarak</strong> yapar. Pulser darbesinin yüksekliği ne kadarsa, yükseltecin ve analizörün gözünde o kadar enerjili bir gama ışını gelmiş gibidir.</p>
+<p>480’in iki çıkışı vardır ve ikisi <strong>aynı anda</strong> darbe verir [1, s. 4]:</p>
+<table>
+<thead>
+<tr>
+<th>Çıkış</th>
+<th>Darbe yüksekliği</th>
+<th>Genelde ne için?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Direct</strong> (doğrudan)</td>
+<td>Tam genlik; ön paneldeki kadranla ayarlanır</td>
+<td>Osiloskobu <strong>tetiklemek</strong> için: zamanın “sıfır” noktasını verir [1, s. 4]</td>
+</tr>
+<tr>
+<td><strong>Attenuated</strong> (zayıflatılmış)</td>
+<td>Doğrudan çıkışın seçilen bir oranı</td>
+<td><strong>Enerji kalibrasyonu</strong> için gereken ayarlı genlik [1, s. 4]</td>
+</tr>
+</tbody>
+</table>
+<p>Genlik, kadran, calibrate düğmesi ve zayıflatıcı anahtarlarıyla sıfırdan yaklaşık <strong>3 V</strong>’a kadar sürekli ayarlanır; polarite ön panelden seçilir [1, s. 4]. Föyün 480 örneğinde pulse-height kadranı <strong>10 turlu</strong>, her turda 100 bölme olduğundan toplam <strong>1000 bölmeli</strong> bir kadrandır; ayarlar “900/1000” gibi oranla anılır [1, s. 5].</p></article><article class="sayfa metin"><div class="ust"><span>Darbe üreteci (pulser)</span><span>s. 4</span></div><h2 id="3-cihazı-tanı-düğmeler-ve-bağlantılar"><span class="bno">3.</span>Cihazı tanı: düğmeler ve bağlantılar</h2>
+<p>Fotoğraftan okunan ön panel [3] ve föydeki tanımlar [1, s. 4–5]:</p>
+<table>
+<thead>
+<tr>
+<th>Parça</th>
+<th>Ne işe yarar?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Darbe yüksekliği (pulse height) kadranı</td>
+<td>Darbe genliğini 0’dan tam ölçeğe sürekli değiştirir. 10 turlu kadran, 1000 bölme [1, s. 5].</td>
+</tr>
+<tr>
+<td>Calibrate (ince ayar) düğmesi</td>
+<td>Genliği kalibre etmek için ince ayar; tornavidayla çevrilir [1, s. 4].</td>
+</tr>
+<tr>
+<td>Zayıflatıcı anahtarları: ×1/×2, ×1/×5, ×1/×10 (2 adet)</td>
+<td>Çıkışı belirli çarpanla küçültür. Birlikte kullanılırsa çarpanlar çarpılır [3; 1, s. 5].</td>
+</tr>
+<tr>
+<td>OFF / ON anahtarı</td>
+<td>Darbe üretimini durdurur/başlatır [3].</td>
+</tr>
+<tr>
+<td>NEG / POS anahtarı</td>
+<td>Darbe polaritesi (eksi mi artı mı) [3].</td>
+</tr>
+<tr>
+<td>OUTPUT konnektörleri</td>
+<td>Direct ve attenuated çıkışlar, BNC [1, s. 4].</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>ORTEC kılavuzu bekleniyor.</strong> Bu bölümün ayrıntıları (darbenin yükselme ve düşme süresi seçenekleri, darbe frekansı ayarı, doğruluk ve kararlılık değerleri, test girişine bağlarken izin verilen en yüksek genlik, panelin tam numaralandırması) üreticinin kılavuzu indirilince eklenecek.</p>
+</blockquote></article></div><div class="yayma cer kalin"><article class="sayfa metin"><div class="ust"><span>Darbe üreteci (pulser)</span><span>s. 5</span></div><h2 id="4-ölçüm-zincirindeki-yeri"><span class="bno">4.</span>Ölçüm zincirindeki yeri</h2>
+<p>Pulser, zincirde gerçek dedektörün <strong>yerine geçer</strong>. Gerçek ölçümde sinyal dedektörden gelir; sınama sırasında darbe ön yükseltecin test girişine verilir.</p>
+<figure class="zincir" aria-label="Ölçüm zinciri şeması"><div class="z-bas">Sinyalin yolu</div><div class="z-ana"><div class="z-kutu"><b>Dedektör</b><small>HPGe</small></div><span class="z-ok" aria-hidden="true">→</span><div class="z-kutu"><b>Ön yükselteç</b><small>dedektörle birlikte</small></div><span class="z-ok" aria-hidden="true">→</span><div class="z-kutu"><b>Yükselteç</b><small>ORTEC 490B</small></div><span class="z-ok" aria-hidden="true">→</span><div class="z-kutu"><b>MCA</b><small>ORTEC 927</small></div><span class="z-ok" aria-hidden="true">→</span><div class="z-kutu"><b>Bilgisayar</b><small>MAESTRO</small></div></div><div class="z-bas">Yan kollar</div><ul class="z-yan"><li class=""><b>Yüksek gerilim · 659</b><span>dedektöre çalışma gerilimini verir</span></li><li class=""><b>Ön yükselteç beslemesi · 4003</b><span>ön yükseltece güç verir</span></li><li class="burada"><i>buradasın</i><b>Darbe üreteci · 480</b><span>sınama için ön yükseltecin test girişine darbe verir</span></li><li class=""><b>NIM kasası · 4001C</b><span>NIM modüllerinin hepsine elektrik verir</span></li><li class=""><b>Osiloskop</b><span>ön yükselteç ve yükselteç çıkışlarındaki darbelere bakar</span></li><li class=""><b>Dijital yol · CAEN V1725D</b><span>ön yükselteç çıkışını doğrudan sayısallaştırıp bilgisayara yollar</span></li></ul></figure>
+<p>Dedektör ve yüksek gerilim gerekmeden de (yalnız yükselteç ve MCA’yı sınamak için) darbe doğrudan yükseltecin girişine ya da osiloskoba verilebilir. Virginia föyünde pulser, yükseltece, oradan tek kanallı analizöre ve sayaca bağlanır [1, s. 6–7].</p>
+<blockquote>
+<p><strong>Pulser yalnız iki yere bağlanır:</strong> (1) ön yükseltecin <strong>TEST</strong> girişine, (2) ön yükselteç kablosu sorumlunun gözetiminde ve yüksek gerilim sıfırken çıkarıldıktan sonra <strong>yükseltecin girişine</strong>. Dedektörün yüksek gerilim konnektörüne ya da ön yükseltecin sinyal çıkışına <strong>asla</strong> bağlanmaz. Hangi girişin TEST girişi olduğundan emin değilsen kabloyu takma, sor.</p>
+</blockquote></article><article class="sayfa metin"><div class="ust"><span>Darbe üreteci (pulser)</span><span>s. 6</span></div><h2 id="5-adım-adım-kullanım"><span class="bno">5.</span>Adım adım kullanım</h2>
+<p>Önce osiloskopla pulserin kendisini tanı. Föyün tarifi şöyle [1, s. 4–5]:</p>
+<ol>
+<li>Osiloskobun giriş empedansını <strong>50 Ω</strong> yap. Pulserin <strong>direct</strong> çıkışını, en çok <strong>5 ft (yaklaşık 1,5 m)</strong> uzunlukta bir RG-58/U BNC kabloyla osiloskop kanalına bağla. Bu, ön yükseltecin giriş empedansını taklit eder.</li>
+<li>Polariteyi <strong>pozitif</strong> seç, pulse-height kadranını <strong>tamamen saat yönüne</strong> çevir.</li>
+<li>Calibrate düğmesini saat yönünde çevirerek darbenin en yüksek değere ulaşmasını sağla; sonra geri çevirip tepeyi osiloskopta <strong>3 V</strong>’a ayarla.</li>
+<li>Kabloyu <strong>attenuated</strong> çıkışa taşı; bütün zayıflatıcıları ×1’e al. Tepe hâlâ 3 V olmalı.</li>
+<li>Kadranı 1000, 800, 600, 400, 200 değerlerine getirip osiloskoptaki yüksekliği yaz; çizdiğinde düz bir çizgi çıkması beklenir (doğrusallık).</li>
+<li>Üst zayıflatıcıyı ×2’ye al; darbenin yarıya inmesi gerekir. Başka kombinasyonları dene.</li>
+</ol>
+<p>Yükselteç ve analizörle kullanım (genel sıra):</p>
+<ol>
+<li>Pulserin attenuated çıkışını yükseltecin girişine bağla (yukarıdaki kutudaki koşullarla: yüksek gerilim sıfır, sorumlu yanında).</li>
+<li>Darbe yüksekliğini önce küçük (föyde yaklaşık 0,1 V) seç; yükseltecin çıkışında istenen genliğe gelene kadar yükselteç kazancını ayarla [1, s. 6–7].</li>
+<li>MCA’ya bağlıysan MAESTRO’da darbe bir <strong>dar tepe</strong> olarak görünür. Kadranı değiştirdikçe tepenin yeri değişir.</li>
+</ol>
+<p>Sahada doğrulanacak: laboratuvarda pulserin hangi ön yükselteç test girişine ve hangi kabloyla bağlandığı.</p></article></div><div class="yayma cer kalin"><article class="sayfa metin"><div class="ust"><span>Darbe üreteci (pulser)</span><span>s. 7</span></div><h2 id="6-cihaza-zarar-vermemek-için"><span class="bno">6.</span>Cihaza zarar vermemek için</h2>
+<ul>
+<li><strong>Gerçek dedektör bağlıyken</strong> pulser darbesini ön yükselteç test girişine <strong>büyük genlikle</strong> verme. Test girişi için izin verilen sınır yalnız ORTEC kılavuzunda ve ön yükseltecin kılavuzunda yazılıdır; bu föylerde yok. Önce <strong>küçük</strong> genlikle başla ve sorumluya sor.</li>
+<li>Pulseri <strong>yüksek gerilim açıkken</strong> test girişine bağlayıp çıkarma; gerilim varken ön yükselteç kablolarıyla oynama (bkz. E03).</li>
+<li>Osiloskopta 50 Ω sonlandırmayı unutma; yanlış sonlandırma yanlış genlik gösterir [1, s. 4]. SCA çıkışı için de föy, 50 Ω’da 2,5 V, 1 MΩ’da 5 V okunacağını belirtir [1, s. 7].</li>
+<li>Kabloyu 5 ft’ten uzun seçme; uzun kabloda darbe şekli bozulur [1, s. 4].</li>
+<li>Kadranı kuvvetle zorlama; 10 turlu kadranın uçlarında durur.</li>
+<li>Calibrate düğmesini yalnız küçük tornavidayla ve uç noktada zorlamadan çevir; “tamamen saat yönünde” dönmeye devam eder [1, s. 4].</li>
+</ul></article><article class="sayfa metin"><div class="ust"><span>Darbe üreteci (pulser)</span><span>s. 8</span></div><h2 id="7-kişisel-güvenlik-ve-radyasyon"><span class="bno">7.</span>Kişisel güvenlik ve radyasyon</h2>
+<p>Pulserin kendi çıkışı birkaç volttur; tek başına çarpma tehlikesi yaratmaz. Ama kabloyu taktığın yer yüksek gerilim düzeneğinin hemen yanındadır, bu yüzden bağlantıyı sorumlunun gözetiminde yap. Asıl tehlike, yanındaki <strong>yüksek gerilim modülündedir</strong> (659, binlerce volt); kasanın önünde başka modüllerin kablolarına dokunma, ayrıntı için E03 kılavuzunu oku.</p>
+<div class="onay-bekliyor"><b>Bu bölüm onay bekliyor.</b> Radyasyon güvenliği kuralları laboratuvar sorumlusu onayladıktan sonra burada yayımlanacak. O zamana kadar laboratuvara girmeden önce sorumluyla konuş.</div></article></div><div class="yayma cer kalin"><article class="sayfa metin"><div class="ust"><span>Darbe üreteci (pulser)</span><span>s. 9</span></div><h2 id="8-ölçümü-okumak"><span class="bno">8.</span>Ölçümü okumak</h2>
+<table>
+<thead>
+<tr>
+<th>Gözlem</th>
+<th>Normal</th>
+<th>Anlamı</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Osiloskopta direct çıkış, kadran tam</td>
+<td>Yaklaşık 3 V tepe [1, s. 4]</td>
+<td>Calibrate ayarı doğru</td>
+</tr>
+<tr>
+<td>Kadran 800, 600, 400, 200</td>
+<td>Genlik orantılı azalır [1, s. 5]</td>
+<td>Pulser doğrusal</td>
+</tr>
+<tr>
+<td>Zayıflatıcı ×2</td>
+<td>Genlik yarıya iner [1, s. 5]</td>
+<td>Zayıflatıcı çalışıyor</td>
+</tr>
+<tr>
+<td>MAESTRO’da pulser darbesi</td>
+<td>Tek dar tepe</td>
+<td>Zincir (yükselteç + MCA) çalışıyor</td>
+</tr>
+<tr>
+<td>Kadranı değiştirince tepe yeri</td>
+<td>Kadranla orantılı kayar</td>
+<td>Zincir doğrusal</td>
+</tr>
+<tr>
+<td>Tepe çok genişse</td>
+<td>Gürültü ya da bağlantı sorunu</td>
+<td>Kabloları ve topraklamayı kontrol et</td>
+</tr>
+</tbody>
+</table>
+<p>Pulser tepesinin <strong>genişliği</strong>, elektroniğin kendi gürültüsünü gösterir: dedektör yokken bile tepe genişse yükselteç ya da MCA’da sorun vardır. Bu, dedektör kaynaklı sorunlardan ayırmak için işe yarar.</p>
+<blockquote>
+<p><strong>ORTEC kılavuzu bekleniyor.</strong> Bu bölümün ayrıntıları (480’in kararlılık ve doğruluk değerleri, darbe şekli parametreleri) üreticinin kılavuzu indirilince eklenecek.</p>
+</blockquote></article><article class="sayfa metin"><div class="ust"><span>Darbe üreteci (pulser)</span><span>s. 10</span></div><h2 id="9-bir-şey-ters-giderse"><span class="bno">9.</span>Bir şey ters giderse</h2>
+<table>
+<thead>
+<tr>
+<th>Belirti</th>
+<th>Olası sebep</th>
+<th>Ne yapmalı?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Osiloskopta hiçbir şey yok</td>
+<td>Anahtar OFF, kablo yanlış çıkışta, tetik düzeyi uygun değil</td>
+<td>ON yap, kabloyu ve tetiği kontrol et</td>
+</tr>
+<tr>
+<td>Genlik 3 V’a ulaşmıyor</td>
+<td>Calibrate ayarı kaçık, zayıflatıcılar ×1’de değil</td>
+<td>Föydeki adımları yeniden uygula [1, s. 4]</td>
+</tr>
+<tr>
+<td>Genlik yanlış (yarı ya da iki kat)</td>
+<td>Osiloskop 1 MΩ’da, 50 Ω olmalı</td>
+<td>Giriş empedansını 50 Ω yap</td>
+</tr>
+<tr>
+<td>MAESTRO’da tepe görünmüyor</td>
+<td>Pulser çıkışı yükselteç girişine bağlı değil, polarite uyumsuz</td>
+<td>Bağlantıyı ve polariteyi (POS/NEG) kontrol et</td>
+</tr>
+<tr>
+<td>Tepe kayıyor</td>
+<td>Kasa ısınmamış, gevşek kablo</td>
+<td>Kasanın ısınmasını bekle, kabloları sık</td>
+</tr>
+</tbody>
+</table></article></div><div class="yayma cer kalin tek"><article class="sayfa metin"><div class="ust"><span>Darbe üreteci (pulser)</span><span>s. 11</span></div><h2 id="10-kaynaklar"><span class="bno">10.</span>Kaynaklar</h2>
+<ol>
+<li>Virginia Üniversitesi, nükleer deneyler föyü, Deney 1, Bölüm 1.1–1.3 (<code>kilavuzlar/kaynak/virginia_nuclear_experiments_foy.pdf</code>; sayfa numaraları PDF sayfasıdır). Föy ORTEC 480 ile tarif edilmiştir.</li>
+<li>ORTEC 480 Pulser kılavuzu: henüz elimizde değil (indirilecek).</li>
+<li>Laboratuvar fotoğrafları, E06 envanter kaydı (darbe yüksekliği ayarı, ×1/×2, ×1/×5, ×1/×10 zayıflatıcılar, OFF/ON, NEG/POS, OUTPUT).</li>
+</ol></article></div><div class="ders-alt"><a class="dug acik k" href="/dersler/nukleer-fizik-laboratuvari/kilavuzlar/e05-cok-kanalli-analizor/">← Çok kanallı analizör (MCA)</a><a class="dug acik k" href="/dersler/nukleer-fizik-laboratuvari/kilavuzlar/">Tüm kılavuzlar</a><a class="dug k" href="/dersler/nukleer-fizik-laboratuvari/kilavuzlar/e07-caen-vme-dijitallestirici/">CAEN VME kasası ve V1725D dijitalleştirici →</a></div></main><script>
+// Dar ekranda yatay kaydırılan menü ve ders patikasında etkin öğeyi görünür yap
+document.querySelectorAll('.bas nav, .yol').forEach(function (k) {
+  var e = k.querySelector('[aria-current]');
+  if (e && k.scrollWidth > k.clientWidth) k.scrollLeft = Math.max(0, e.offsetLeft - (k.clientWidth - e.offsetWidth) / 2);
+});
+</script><footer class="alt-bilgi"><span>Önizleme · içerik taslaktır, hoca onayından geçmedi.</span><span>Simülasyon eğitim amaçlıdır · kayıt tutulmaz</span></footer></body></html>

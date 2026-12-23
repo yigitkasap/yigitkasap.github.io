@@ -1,0 +1,228 @@
+<!DOCTYPE html><html lang="tr" data-astro-cid-tnjq6fh4><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow"><title>Deney 9 · Transistör anahtar · Elektronik Laboratuvarı</title><link rel="stylesheet" href="/dersler/elektronik-laboratuvari/_astro/yol.CEuEhyCb.css"><link rel="stylesheet" href="/dersler/elektronik-laboratuvari/_astro/_kod_.CbGwAQp0.css"></head><body data-astro-cid-tnjq6fh4><section class="kapak" data-astro-cid-tnjq6fh4><div class="ust" data-astro-cid-tnjq6fh4>Elektronik Laboratuvarı · Akdeniz Üniversitesi Fizik · final çalışma notu</div><h1 data-astro-cid-tnjq6fh4>Deney 9 · Transistör anahtar</h1><p data-astro-cid-tnjq6fh4>Transistörün anahtarlama davranışı</p><p data-astro-cid-tnjq6fh4>Kaynak: ders materyalleri ve deney föyü. Kişisel çalışma notu; hoca onayından geçmedi.</p><ol data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4>BJT ve LED fiziği</li><li data-astro-cid-tnjq6fh4>Şekil-24: LED paralel</li><li data-astro-cid-tnjq6fh4>Şekil-25: LED seri</li><li data-astro-cid-tnjq6fh4>İki devreyi karşılaştır</li><li data-astro-cid-tnjq6fh4>Hatalar ve sınav yorumu</li></ol></section><section class="ders" data-astro-cid-tnjq6fh4><div class="ust" data-astro-cid-tnjq6fh4>Deney 9 · Bölüm 1</div><h1 data-astro-cid-tnjq6fh4>BJT ve LED fiziği</h1><p class="oz" data-astro-cid-tnjq6fh4>Kesim, aktif bölge, doyum ve ışık.</p><div class="metin" data-astro-cid-tnjq6fh4><h2 id="1-anahtarlama-fiziği"><span class="bno">1.</span>Anahtarlama fiziği</h2>
+<figure class="cizim"><a href="/dersler/elektronik-laboratuvari/cizim/d9/cizim_karakteristik.png" target="_blank" rel="noopener"><img src="/dersler/elektronik-laboratuvari/cizim/d9/cizim_karakteristik.png" alt="BJT çalışma bölgeleri" loading="lazy"></a><figcaption>BJT çalışma bölgeleri</figcaption></figure>
+<blockquote>
+<p><strong>Videoda vurgulanan</strong> <em>(kaynak: 2020-21 lab videosu)</em></p>
+<ul>
+<li>Transistör, iki ucu arasındaki direnci üçüncü ucuyla denetleyen elemandır; LED’in yanıp sönmesi sayısal 1 ve 0 gibi düşünülebilir.</li>
+<li>Uyguladığın gerilim LED’i yakmak için mi, anahtarı açıp kapamak için mi? Anahtarı açıp kapamak içindir; LED akımı +12 V kaynağından gelir.</li>
+<li>LED 0 V’ta mı +3,5 V’ta mı yanıyor? Şekil 24’te giriş 0 V iken yanar (+3,5 V’ta söner), Şekil 25’te +3,5 V’ta yanar.</li>
+<li>LED’in transistöre paralel mi seri mi ve hangi iki uç arasına bağlı olduğuna dikkat edin.</li>
+<li>Normal OUTPUT 50Ω kare dalgada (1 Hz) Şekil 24 yaklaşık 1,1 V’tan, Şekil 25 yaklaşık 2,5 V’tan itibaren yanıp söner.</li>
+<li>Finalde ağırlık transistörlerde; diyot deneylerinden bir iki düşük ağırlıklı soru gelir.</li>
+</ul>
+</blockquote>
+<p>Baz akımı arttıkça kolektör akımı büyür; yük hattının sol ucunda VCE küçülür ve doyum başlar.</p>
+<p>Deneyin amacı BC107 transistörünün LED’i açıp kapatan anahtar davranışını öğrenmektir. <strong>Föyde yok, ek bilgi — elemanın fiziği.</strong> NPN BJT (iki kutuplu eklem transistörü) n tipi emetör (E), ince p tipi baz (B) ve n tipi kolektör (C) bölgelerinden oluşur. Emetörden baza geçen elektronların küçük bir bölümü bazda deliklerle birleşir. Çoğu kolektöre ulaşır.</p>
+<table>
+<thead>
+<tr>
+<th>Bölge</th>
+<th>Transistörde olan</th>
+<th>Sonuç</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kesim</td>
+<td>Bazdan taşıyıcı enjeksiyonu çok küçük</td>
+<td>C-E yolu yaklaşık açık</td>
+</tr>
+<tr>
+<td>Aktif</td>
+<td>IC ≈ β × IB</td>
+<td>Akımı baz denetler</td>
+</tr>
+<tr>
+<td>Doyum</td>
+<td>İki eklem ileri kutuplu</td>
+<td>VCE küçük, akımı yük sınırlar</td>
+</tr>
+</tbody>
+</table>
+<p>Doyumda kolektör akımını besleme gerilimi ve yük direnci belirler. Şekil 24’te yüksek girişle BJT doyuma girince akım <strong>+12 V → R2 → C → E → 0 V</strong> yolundan akar; C gerilimi LED eşiğinin altına iner ve LED söner. Şekil 25’te ise E kolundaki yük nedeniyle yüksek girişte BJT aktif bölgede kalabilir.</p>
+<h2 id="2-led-fiziği-ve-temel-bağıntılar"><span class="bno">2.</span>LED fiziği ve temel bağıntılar</h2>
+<figure class="cizim"><a href="/dersler/elektronik-laboratuvari/cizim/d9/cizim_ozet_fizik.png" target="_blank" rel="noopener"><img src="/dersler/elektronik-laboratuvari/cizim/d9/cizim_ozet_fizik.png" alt="Aktif bölgede temsili β = 100 için emetör akımı" loading="lazy"></a><figcaption>Aktif bölgede temsili β = 100 için emetör akımı</figcaption></figure>
+<p>Aktif bölgede emetör akımı baz akımıyla doğrusal artar; küçük baz sinyali büyük yük akımını denetler.</p>
+<p>IB baz akımı, IC kolektör akımı, IE emetör akımıdır. Tüm çalışma bölgelerinde <strong>IE = IC + IB</strong> geçerlidir. β (hFE) aktif bölgedeki DC akım kazancıdır; doyum koşulu yaklaşık <strong>β × IB ≥ IC,doyum</strong> olur.</p>
+<p><strong>Temsili değerler (föyde yok):</strong> VBE ≈ 0,7 V, VCE,doyum ≈ 0,1 V, VLED ≈ 2 V. Emetörü topraklı devrede (VS &gt; VBE iken) <strong>IB ≈ (VS − VBE) / R1</strong>. R1 baz akımını, R2 yük akımını sınırlar (<strong>V = I × R</strong>, <strong>P = I² × R</strong>).</p>
+<p>LED (ışık yayan diyot) ileri kutuplandığında elektron-delik birleşimiyle foton yayar. Anot yüksek, katot (kısa bacak, düz kenar) düşük potansiyelde olmalıdır. Seri direnç olmadan aşırı akım LED’e zarar verir. Multimetre diyot testi polariteyi, hFE soketi β’yı yaklaşık gösterir.</p>
+<h2 id="3-sınavda-sorulabilecekler"><span class="bno">3.</span>Sınavda sorulabilecekler</h2>
+<figure class="cizim"><a href="/dersler/elektronik-laboratuvari/cizim/d9/cizim_karakteristik.png" target="_blank" rel="noopener"><img src="/dersler/elektronik-laboratuvari/cizim/d9/cizim_karakteristik.png" alt="BJT anahtarlama özeti" loading="lazy"></a><figcaption>BJT anahtarlama özeti</figcaption></figure>
+<p>Anahtar olarak kullanılan BJT kesimde açık, doyumda düşük gerilimli kapalı yol gibi davranır.</p>
+<ul>
+<li><strong>BJT hangi bölgelerde çalışır?</strong><br>
+Cevap: Kesimde akım yaklaşık sıfırdır. Aktifte IC ≈ β × IB. Doyumda akımı yük sınırlar ve VCE küçüktür.</li>
+<li><strong>LED nasıl ışık üretir?</strong><br>
+Cevap: İleri kutuplu eklemde elektron ve delik birleşimi foton yayar; seri direnç akımı sınırlar.</li>
+<li><strong>β nedir?</strong><br>
+Cevap: Aktif bölgede IC / IB oranıdır; doyumda kolektör akımını tek başına belirlemez.</li>
+<li><strong>IE = IC + IB hangi bölgelerde geçerlidir?</strong><br>
+Cevap: Kesim, aktif bölge ve doyumun tamamında.</li>
+</ul>
+</div><div class="sorular" data-astro-cid-tnjq6fh4><h2 data-astro-cid-tnjq6fh4>Kendini dene</h2><ol data-astro-cid-tnjq6fh4><li class="s" data-astro-cid-tnjq6fh4><span class="sk" data-astro-cid-tnjq6fh4>NPN BJT&#39;de E-B eklemi ileri kutuplandığında emetörden baza geçen elektronlara ne olur?</span><ul data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4>A) Tamamı baz ucundan dış devreye çıkar, kolektöre ulaşmaz.</li><li data-astro-cid-tnjq6fh4>B) Küçük bir bölümü bazda deliklerle birleşir, çoğu ters kutuplu C-B eklemi üzerinden kolektöre ulaşır.</li><li data-astro-cid-tnjq6fh4>C) Yalnızca kesim bölgesinde kolektöre geçerler.</li><li data-astro-cid-tnjq6fh4>D) Emetör direncinde dururlar ve akım oluşmaz.</li></ul></li><li class="s" data-astro-cid-tnjq6fh4><span class="sk" data-astro-cid-tnjq6fh4>Aktif bölgede kolektör akımı IC nasıl ifade edilir?</span><ul data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4>A) IB / β</li><li data-astro-cid-tnjq6fh4>B) β × IB</li><li data-astro-cid-tnjq6fh4>C) 0</li><li data-astro-cid-tnjq6fh4>D) IE + IB</li></ul></li><li class="s" data-astro-cid-tnjq6fh4><span class="sk" data-astro-cid-tnjq6fh4>Doyumda hangi eklemler ileri kutupludur?</span><ul data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4>A) İkisi de (E-B ve C-B)</li><li data-astro-cid-tnjq6fh4>B) Hiçbiri</li><li data-astro-cid-tnjq6fh4>C) Sadece C-B</li><li data-astro-cid-tnjq6fh4>D) Sadece E-B</li></ul></li><li class="s" data-astro-cid-tnjq6fh4><span class="sk" data-astro-cid-tnjq6fh4>LED&#39;e seri direnç bağlanmasının amacı nedir?</span><ul data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4>A) Frekansı artırmak</li><li data-astro-cid-tnjq6fh4>B) Işık rengini değiştirmek</li><li data-astro-cid-tnjq6fh4>C) Akımı sınırlamak</li><li data-astro-cid-tnjq6fh4>D) Toprağı ayırmak</li></ul></li><li class="s" data-astro-cid-tnjq6fh4><span class="sk" data-astro-cid-tnjq6fh4>IE = IC + IB hangi çalışma bölgelerinde geçerlidir?</span><ul data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4>A) Yalnız aktif</li><li data-astro-cid-tnjq6fh4>B) Yalnız doyum</li><li data-astro-cid-tnjq6fh4>C) Tüm bölgelerde</li><li data-astro-cid-tnjq6fh4>D) Yalnız kesim</li></ul></li><li class="s" data-astro-cid-tnjq6fh4><span class="sk" data-astro-cid-tnjq6fh4>Transistör anahtar devresinde baza uygulanan kare dalga geriliminin temel görevi nedir?</span><ul data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4>A) LED&#39;i doğrudan besleyip tüm yük akımını bazdan sağlamak</li><li data-astro-cid-tnjq6fh4>B) Transistörün iki ucu arasındaki iletimi açıp kapatarak anahtarı denetlemek</li><li data-astro-cid-tnjq6fh4>C) +12 V güç kaynağının gerilimini yarıya indirmek</li><li data-astro-cid-tnjq6fh4>D) LED&#39;in ileri eşik gerilimini sıfırlamak</li></ul></li></ol></div></section><section class="ders" data-astro-cid-tnjq6fh4><div class="ust" data-astro-cid-tnjq6fh4>Deney 9 · Bölüm 2</div><h1 data-astro-cid-tnjq6fh4>Şekil-24: LED paralel</h1><p class="oz" data-astro-cid-tnjq6fh4>Ters davranan anahtarın ezber bağlantıları.</p><div class="metin" data-astro-cid-tnjq6fh4><h2 id="1-şema-ve-bağlantı-sırası"><span class="bno">1.</span>Şema ve bağlantı sırası</h2>
+<figure class="cizim sema"><a href="/dersler/elektronik-laboratuvari/cizim/d9/cizim_paralel.png" target="_blank" rel="noopener"><img src="/dersler/elektronik-laboratuvari/cizim/d9/cizim_paralel.png" alt="Şekil-24 devre şeması ve bağlantı noktaları" loading="lazy" style="width:500px"></a><figcaption>Şekil-24 devre şeması ve bağlantı noktaları</figcaption></figure>
+<p>LED, C ile E (0 V) arasına paraleldir; BJT iletince akımı LED’den kendi üzerine çeker.</p>
+<p>Föy Şekil-24: BC107, VCC = 12 V, R1 = 10 kΩ (kahverengi-siyah-turuncu), R2 = 1 kΩ (kahverengi-siyah-kırmızı). BC107 bacakları tırnağa en yakın 1 E (emetör), orta 2 B (baz), sağ 3 C (kolektör) <em>(kaynak: 2020-21 lab videosu)</em>.</p>
+<ol>
+<li>Güç kapalıyken ortak 0 V ve +12 V raylarını ayır.</li>
+<li>BC107’yi ayrı sıralara tak; E’yi doğrudan 0 V’a bağla.</li>
+<li>R2 = 1 kΩ’u +12 V ile C arasına bağla.</li>
+<li>LED anodunu C’ye, katodunu 0 V’a tak (C-E’ye paralel).</li>
+<li>R1 = 10 kΩ’u B ile giriş sırası arasına tak.</li>
+<li>GW GFG-8015G jeneratörün <strong>OUTPUT PULSE</strong> kırmızısını R1’e, siyahını 0 V’a bağla (panelde “TTL” yazısı yoktur) <em>(kaynak: lab cihaz fotoğrafı)</em>.</li>
+<li>DC kaynağı 12 V ayarla (ekranı kayabileceğinden ayrı voltmetreyle doğrula), kapat; artıyı +12 V’a, eksiyi 0 V’a tak ve gücü aç <em>(kaynak: 2020-21 lab videosu)</em>.</li>
+<li>OUTPUT PULSE üzerinden 1 Hz, yaklaşık 3–3,5 V genlikli kare dalga (%50 DUTY) uygula ve LED’i izle; osiloskop bağlanırsa CH1 jeneratör sinyalinde, CH2 isteğe bağlı C–E arasındadır <em>(kaynak: 2020-21 lab videosu)</em>.</li>
+</ol>
+<p><strong>Akım yolu:</strong> Düşük girişte (0 V) BJT kesimdedir; akım <strong>+12 V → R2 → LED → 0 V</strong> yolundan akar, LED yanar. Yüksek girişte (+3,5 V) BJT doyuma girince akım <strong>+12 V → R2 → C → E → 0 V</strong> yoluna kayar; C gerilimi LED eşiğinin altına iner, LED söner <em>(kaynak: 2020-21 lab videosu)</em>.</p>
+<h2 id="2-sınavda-sorulabilecekler"><span class="bno">2.</span>Sınavda sorulabilecekler</h2>
+<figure class="cizim"><a href="/dersler/elektronik-laboratuvari/cizim/d9/cizim_ozet_paralel.png" target="_blank" rel="noopener"><img src="/dersler/elektronik-laboratuvari/cizim/d9/cizim_ozet_paralel.png" alt="LED iletirken temsili akım paylaşımı" loading="lazy"></a><figcaption>LED iletirken temsili akım paylaşımı</figcaption></figure>
+<p>R2 akımı kolektör düğümünde IC ve ILED arasında paylaşılır; C gerilimi düşünce ILED sıfırlanır.</p>
+<ul>
+<li><strong>Şekil-24’te LED ne zaman yanar?</strong><br>
+Cevap: Giriş düşükken transistör kesimdedir; R2 akımı LED üzerinden toprağa geçer.</li>
+<li><strong>R2 tam olarak nereye bağlanır?</strong><br>
+Cevap: +12 V rayı ile kolektör arasına; LED anodu ve C aynı düğümdedir.</li>
+<li><strong>LED yüksek girişte neden söner?</strong><br>
+Cevap: İleten BJT kolektör gerilimini LED’in ileri eşiğinin altına çeker.</li>
+</ul>
+</div><div class="sorular" data-astro-cid-tnjq6fh4><h2 data-astro-cid-tnjq6fh4>Kendini dene</h2><ol data-astro-cid-tnjq6fh4><li class="s" data-astro-cid-tnjq6fh4><span class="sk" data-astro-cid-tnjq6fh4>Şekil 24&#39;te LED anodu nereye bağlanır?</span><ul data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4>A) B</li><li data-astro-cid-tnjq6fh4>B) C</li><li data-astro-cid-tnjq6fh4>C) 0 V</li><li data-astro-cid-tnjq6fh4>D) R1 girişine</li></ul></li><li class="s" data-astro-cid-tnjq6fh4><span class="sk" data-astro-cid-tnjq6fh4>Şekil 24&#39;te düşük girişte LED nasıl davranır?</span><ul data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4>A) Söner</li><li data-astro-cid-tnjq6fh4>B) Yanıp sönmez, hep söner</li><li data-astro-cid-tnjq6fh4>C) Yanar</li><li data-astro-cid-tnjq6fh4>D) Ters kutuplanır</li></ul></li><li class="s" data-astro-cid-tnjq6fh4><span class="sk" data-astro-cid-tnjq6fh4>BC107&#39;de tırnağa en yakın bacak hangisidir?</span><ul data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4>A) B</li><li data-astro-cid-tnjq6fh4>B) C</li><li data-astro-cid-tnjq6fh4>C) E</li><li data-astro-cid-tnjq6fh4>D) G</li></ul></li><li class="s" data-astro-cid-tnjq6fh4><span class="sk" data-astro-cid-tnjq6fh4>Şekil 24&#39;te transistör doyuma girince LED neden söner?</span><ul data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4>A) R2&#39;den gelen akım C-E üzerinden 0 V&#39;a akar ve C gerilimi LED&#39;in ileri eşiğinin altına iner.</li><li data-astro-cid-tnjq6fh4>B) R2 direnci devre dışı kalır ve +12 V besleme kesilir.</li><li data-astro-cid-tnjq6fh4>C) Baz akımı LED&#39;den ters yönde geçerek onu ters kutuplar.</li><li data-astro-cid-tnjq6fh4>D) OUTPUT PULSE frekansı sıfırlanır ve transistör kesime geçer.</li></ul></li></ol></div></section><section class="ders" data-astro-cid-tnjq6fh4><div class="ust" data-astro-cid-tnjq6fh4>Deney 9 · Bölüm 3</div><h1 data-astro-cid-tnjq6fh4>Şekil-25: LED seri</h1><p class="oz" data-astro-cid-tnjq6fh4>Emetör koluna geçen LED ve OUTPUT PULSE ayarları.</p><div class="metin" data-astro-cid-tnjq6fh4><h2 id="1-şekil-24ten-değişen-bağlantılar"><span class="bno">1.</span>Şekil-24’ten değişen bağlantılar</h2>
+<figure class="cizim sema"><a href="/dersler/elektronik-laboratuvari/cizim/d9/cizim_seri.png" target="_blank" rel="noopener"><img src="/dersler/elektronik-laboratuvari/cizim/d9/cizim_seri.png" alt="Şekil-25 devre şeması ve emetör kolu" loading="lazy" style="width:500px"></a><figcaption>Şekil-25 devre şeması ve emetör kolu</figcaption></figure>
+<p>C doğrudan +12 V’a çıkar; R2 ve LED seri olarak E ile 0 V arasına taşınır.</p>
+<p><strong>Föy çizimi notu:</strong> Şekil-25’te emetör oku içe çizilmiş görünür; BC107 NPN’dir (gerçek sembolde ok dışa). Kurulumda C, B, E etiketleri ve BC107 bacak sırası esas alınır.</p>
+<p><strong>Şekil-24’ten değişen teller:</strong> E-toprak teli sökülür, C doğrudan +12 V’a gider, R2 ve LED E’nin altına seri bağlanır.</p>
+<ol>
+<li>Gücü kapat. E-toprak telini, R2 ve LED’i sök.</li>
+<li>C’yi doğrudan +12 V rayına bağla.</li>
+<li>R2 = 1 kΩ’u E ile boş bir sıra arasına tak.</li>
+<li>LED anodunu R2’nin boş ucuna, katodunu 0 V rayına bağla.</li>
+<li>R1 = 10 kΩ baz ile OUTPUT PULSE girişi arasında, jeneratör siyahı 0 V’ta kalır.</li>
+<li>E’nin doğrudan toprağa bağlı kalmadığını doğrula ve gücü aç.</li>
+<li>Kare dalga uygula: yüksek girişte (+3,5 V) LED yanar, düşük girişte (0 V) söner <em>(kaynak: 2020-21 lab videosu)</em>.</li>
+</ol>
+<p>Emetör gerilimi bazı yaklaşık VBE kadar geriden izler. C 12 V iken 3,5 V girişte VCE büyük kalabilir ve BJT aktif bölgede çalışabilir (doyum şart değildir).</p>
+<h2 id="2-output-pulse-çıkışı-ve-isteğe-bağlı-osiloskop"><span class="bno">2.</span>OUTPUT PULSE çıkışı ve isteğe bağlı osiloskop</h2>
+<figure class="cizim"><a href="/dersler/elektronik-laboratuvari/cizim/d9/cizim_ozet_seri.png" target="_blank" rel="noopener"><img src="/dersler/elektronik-laboratuvari/cizim/d9/cizim_ozet_seri.png" alt="Temsili aktif bölge modeliyle emetör akımı" loading="lazy"></a><figcaption>Temsili aktif bölge modeliyle emetör akımı</figcaption></figure>
+<p>1 Hz, %50 görev oranında giriş 0,5 s yüksek ve 0,5 s düşük kalarak LED’i gözle izlenebilir kılar.</p>
+<p><strong>GW GFG-8015G</strong> jeneratöründe <strong>OUTPUT PULSE</strong> çıkışı kullanılır (panelde “TTL” yazısı yoktur) <em>(kaynak: lab cihaz fotoğrafı)</em>. Föy kesin frekans vermez; laboratuvarda <strong>1 Hz</strong> (kadran 1,0 × RANGE 1) ve %50 DUTY kullanıldı (T = 1 s, yüksek ve düşük süre 0,5 s). OUTPUT PULSE yaklaşık <strong>3–3,5 V</strong> genlikli kare dalga verir <em>(kaynak: 2020-21 lab videosu)</em>. OUTPUT 50Ω genlik, OFFSET ve ATT −20 dB ayarları OUTPUT PULSE çıkışını ayarlamak için kullanılmaz <em>(kaynak: lab cihaz fotoğrafı)</em>.</p>
+<p><strong>İsteğe bağlı osiloskop (föyde yok):</strong> Föy osiloskop istemez. Bakılacaksa CH1 jeneratör sinyalinde, CH2 Şekil-24’te C’de ve Şekil-25’te E’de, iki klips ortak 0 V’ta olsun (Şekil-25’te C sabit +12 V’tur). Prob X1, DC kuplaj, VARIABLE/SWP. VAR. = CAL, GND ile sıfır çizgisi, 2 V/bölme ve 0,2 s/bölme (1 periyot = 5 bölme) kullan; iki kanalı birlikte görmek için Protek 6502A’da CHOP, Matrix MOS-620CH’de MODE DUAL ve CHOP seç, SOURCE CH1 (gerekirse NORM) al <em>(kaynak: lab cihaz fotoğrafı)</em>.</p>
+<h2 id="3-sınavda-sorulabilecekler"><span class="bno">3.</span>Sınavda sorulabilecekler</h2>
+<figure class="cizim sema"><a href="/dersler/elektronik-laboratuvari/cizim/d9/cizim_seri.png" target="_blank" rel="noopener"><img src="/dersler/elektronik-laboratuvari/cizim/d9/cizim_seri.png" alt="Şekil-25 bağlantı özeti" loading="lazy" style="width:500px"></a><figcaption>Şekil-25 bağlantı özeti</figcaption></figure>
+<p>Emetör kolundaki R2 ve LED üzerinden geçen akım aynıdır ve giriş yüksekken oluşur.</p>
+<ul>
+<li><strong>Şekil-25’te C ve E nereye bağlanır?</strong><br>
+Cevap: C doğrudan +12 V’a, E ise R2 ve LED üzerinden 0 V’a bağlanır.</li>
+<li><strong>Neden Şekil-25’te doyum şart değildir?</strong><br>
+Cevap: Emetör gerilimi girişle sınırlıdır; C 12 V iken VCE büyük kalıp BJT aktif bölgede çalışabilir.</li>
+<li><strong>DUTY %50 ne anlama gelir?</strong><br>
+Cevap: Giriş her periyodun yarısında yüksek, yarısında düşüktür (1 Hz’de 0,5 s).</li>
+<li><strong>CH2 neden emetöre bağlanır?</strong><br>
+Cevap: C sabit +12 V’tur; emetör gerilimi LED kolundaki iletimi gösterir.</li>
+</ul>
+</div><div class="sorular" data-astro-cid-tnjq6fh4><h2 data-astro-cid-tnjq6fh4>Kendini dene</h2><ol data-astro-cid-tnjq6fh4><li class="s" data-astro-cid-tnjq6fh4><span class="sk" data-astro-cid-tnjq6fh4>Şekil 25&#39;te OUTPUT PULSE çıkışı kullanılırken neden OUTPUT 50Ω genlik veya OFFSET ayarı değiştirilmez?</span><ul data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4>A) OUTPUT PULSE sabit mantık düzeyli (yaklaşık 3–3,5 V) kare dalga üretir; analog 50Ω genlik ve OFFSET ayarları bu çıkışı ayarlamak için kullanılmaz.</li><li data-astro-cid-tnjq6fh4>B) OUTPUT PULSE yalnız sinüs dalga üretir ve genliği kendiliğinden 12 V olur.</li><li data-astro-cid-tnjq6fh4>C) OFFSET ayarı LED&#39;in rengini değiştirir.</li><li data-astro-cid-tnjq6fh4>D) OUTPUT 50Ω yalnız osiloskop kalibrasyonu içindir.</li></ul></li><li class="s" data-astro-cid-tnjq6fh4><span class="sk" data-astro-cid-tnjq6fh4>Şekil 25&#39;te yüksek girişte LED nasıl davranır?</span><ul data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4>A) Yanar</li><li data-astro-cid-tnjq6fh4>B) Söner</li><li data-astro-cid-tnjq6fh4>C) Daima yanmaz</li><li data-astro-cid-tnjq6fh4>D) Ters kutuplanır</li></ul></li><li class="s" data-astro-cid-tnjq6fh4><span class="sk" data-astro-cid-tnjq6fh4>İsteğe bağlı osiloskop ölçümünde prob klipsleri nereye bağlanır?</span><ul data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4>A) Emetör</li><li data-astro-cid-tnjq6fh4>B) Kolektör</li><li data-astro-cid-tnjq6fh4>C) +12 V</li><li data-astro-cid-tnjq6fh4>D) Ortak 0 V</li></ul></li><li class="s" data-astro-cid-tnjq6fh4><span class="sk" data-astro-cid-tnjq6fh4>1 Hz, %50 DUTY kare dalgada yüksek kalma süresi nedir?</span><ul data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4>A) 1 s</li><li data-astro-cid-tnjq6fh4>B) 0,5 s</li><li data-astro-cid-tnjq6fh4>C) 2 s</li><li data-astro-cid-tnjq6fh4>D) 5 s</li></ul></li></ol></div></section><section class="ders" data-astro-cid-tnjq6fh4><div class="ust" data-astro-cid-tnjq6fh4>Deney 9 · Bölüm 4</div><h1 data-astro-cid-tnjq6fh4>İki devreyi karşılaştır</h1><p class="oz" data-astro-cid-tnjq6fh4>Akımlar, gözlem tablosu ve hatalar.</p><div class="metin" data-astro-cid-tnjq6fh4><h2 id="1-gözlem-tablosu-ve-şekil-24-hesabı"><span class="bno">1.</span>Gözlem tablosu ve Şekil-24 hesabı</h2>
+<figure class="cizim"><a href="/dersler/elektronik-laboratuvari/cizim/d9/cizim_dalga.png" target="_blank" rel="noopener"><img src="/dersler/elektronik-laboratuvari/cizim/d9/cizim_dalga.png" alt="Giriş ve temsili LED akımları" loading="lazy"></a><figcaption>Giriş ve temsili LED akımları</figcaption></figure>
+<p>Aynı kare dalga girişinde Şekil-24 ile Şekil-25’teki LED akımları birbirine zıt zamanlarda oluşur.</p>
+<p>Föy, düşük ve yüksek girişte LED’in durumunu gözlemeni ister (osiloskop gerekmez).</p>
+<table>
+<thead>
+<tr>
+<th>Giriş</th>
+<th>Şekil-24 (paralel)</th>
+<th>Şekil-25 (seri)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Düşük (0 V)</td>
+<td>LED yanar, BJT kesimde</td>
+<td>LED söner, BJT kesimde</td>
+</tr>
+<tr>
+<td>Yüksek (+3,5 V)</td>
+<td>LED söner, BJT doyumda</td>
+<td>LED yanar, BJT iletir</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Temsili değerler (föyde yok):</strong> VS yüksek = <strong>3,5 V</strong> <em>(kaynak: 2020-21 lab videosu)</em>, VBE = 0,7 V, VLED = 2 V, VCE,doyum = 0,1 V, β = 100.</p>
+<ul>
+<li><strong>Şekil-24 düşük giriş (0 V):</strong> IB = 0, BJT kesimde. <strong>ILED = (12 V − 2 V) / 1000 Ω = 10 mA</strong>.</li>
+<li><strong>Şekil-24 yüksek giriş (3,5 V):</strong> <strong>IB = (3,5 V − 0,7 V) / 10000 Ω = 0,28 mA</strong>. Aktif tahmin <strong>β × IB = 28 mA</strong>, yük sınırı <strong>IC,doyum = (12 V − 0,1 V) / 1000 Ω = 11,9 mA</strong>. 28 mA &gt; 11,9 mA olduğundan doyum beklenir; C ≈ 0,1 V LED eşiğinin altındadır, LED söner.</li>
+</ul>
+<h2 id="2-şekil-25-hesabı-ve-normal-output-kare-dalga-eşikleri"><span class="bno">2.</span>Şekil-25 hesabı ve normal OUTPUT kare dalga eşikleri</h2>
+<figure class="cizim"><a href="/dersler/elektronik-laboratuvari/cizim/d9/cizim_ozet_olcum.png" target="_blank" rel="noopener"><img src="/dersler/elektronik-laboratuvari/cizim/d9/cizim_ozet_olcum.png" alt="Şekil-24 için baz akımı" loading="lazy"></a><figcaption>Şekil-24 için baz akımı</figcaption></figure>
+<p>Şekil-25’te 3,5 V girişle doyum gerçekleşemez; transistör aktif bölgede kalıp daha düşük LED akımı verir.</p>
+<p><strong>Varsayımsal doyum kontrolü:</strong> Doyum olsaydı <strong>IE = (12 V − 0,1 V − 2 V) / 1000 Ω = 9,9 mA</strong> olurdu. Bu durumda VE = 11,9 V ve VB ≈ 12,6 V gerekirdi; 3,5 V girişle bu imkânsızdır.</p>
+<p><strong>Aktif bölge hesabı (VS = IB × R1 + VBE + VLED + IE × R2):</strong></p>
+<ul>
+<li>β = 100 olduğundan <strong>IE = (β + 1) × IB = 101 × IB</strong>.</li>
+<li><strong>IB = (3,5 V − 0,7 V − 2 V) / (10 kΩ + 101 × 1 kΩ) = 0,8 V / 111 kΩ ≈ 7,21 µA</strong>.</li>
+<li><strong>IE = 101 × 7,21 µA ≈ 0,73 mA</strong> (IC ≈ 0,72 mA; LED yanar ama sönük olabilir).</li>
+<li><strong>VE = 2 V + 0,73 mA × 1 kΩ ≈ 2,73 V</strong> · <strong>VCE = 12 V − 2,73 V ≈ 9,27 V</strong>.</li>
+</ul>
+<p><strong>Normal OUTPUT 50Ω kare dalga denemesi (1 Hz)</strong> <em>(kaynak: 2020-21 lab videosu)</em>:</p>
+<ul>
+<li><strong>Şekil-24:</strong> 1 V genlikte LED sürekli yanar, yanıp sönmez; yaklaşık <strong>1,1 V</strong>’tan itibaren yanıp söner.</li>
+<li><strong>Şekil-25:</strong> 1 V genlikte LED hiç yanmaz; yaklaşık <strong>2,5 V</strong>’tan itibaren yanıp söner (VBE + VLED eşiği yüzünden).</li>
+</ul>
+<p>Bu hesap aktif bölge varsayımına ve sabit ileri gerilim modeline dayanır; gerçek β ve OUTPUT PULSE seviyesi ölçülmelidir.</p>
+<h2 id="3-sınavda-sorulabilecekler"><span class="bno">3.</span>Sınavda sorulabilecekler</h2>
+<figure class="cizim"><a href="/dersler/elektronik-laboratuvari/cizim/d9/cizim_dalga.png" target="_blank" rel="noopener"><img src="/dersler/elektronik-laboratuvari/cizim/d9/cizim_dalga.png" alt="İki devrenin karşılaştırması" loading="lazy"></a><figcaption>İki devrenin karşılaştırması</figcaption></figure>
+<p>Şekil-24 tersleyici anahtar gibi çalışırken Şekil-25 girişi doğrudan izler.</p>
+<ul>
+<li><strong>Şekil-24 için doyum koşulu nedir?</strong><br>
+Cevap: β × IB ≥ IC,doyum olmalıdır (3,5 V girişte 28 mA &gt; 11,9 mA).</li>
+<li><strong>Şekil-25’te LED neden daha az parlak olabilir?</strong><br>
+Cevap: Emetör gerilimi girişle sınırlıdır; aktif bölgede kalan BJT daha düşük LED akımı (≈ 0,73 mA) verir.</li>
+<li><strong>Uygulanan giriş gerilimi LED’i yakmak için mi, anahtarı açıp kapamak için mi?</strong><br>
+Cevap: Anahtarı açıp kapamak içindir; LED’in yük akımı +12 V kaynağından gelir <em>(kaynak: 2020-21 lab videosu)</em>.</li>
+<li><strong>Normal OUTPUT 50Ω ile 1 Hz, 1 V kare dalga verilirse ne olur?</strong><br>
+Cevap: Şekil-24’te LED sürekli yanar (≈1,1 V’tan itibaren yanıp söner); Şekil-25’te hiç yanmaz (≈2,5 V’tan itibaren yanıp söner) <em>(kaynak: 2020-21 lab videosu)</em>.</li>
+</ul>
+</div><div class="sorular" data-astro-cid-tnjq6fh4><h2 data-astro-cid-tnjq6fh4>Kendini dene</h2><ol data-astro-cid-tnjq6fh4><li class="s" data-astro-cid-tnjq6fh4><span class="sk" data-astro-cid-tnjq6fh4>Şekil 24&#39;te VCC = 12 V, R2 = 1 kΩ ve VLED = 2 V varsayımıyla düşük girişte temsili LED akımı nedir?</span><ul data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4>A) 12 mA</li><li data-astro-cid-tnjq6fh4>B) 10 mA</li><li data-astro-cid-tnjq6fh4>C) 0,43 mA</li><li data-astro-cid-tnjq6fh4>D) 2 mA</li></ul></li><li class="s" data-astro-cid-tnjq6fh4><span class="sk" data-astro-cid-tnjq6fh4>Şekil 24&#39;te VS = 3,5 V, VBE = 0,7 V ve R1 = 10 kΩ varsayımıyla yüksek girişte baz akımı IB nedir?</span><ul data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4>A) 28 mA</li><li data-astro-cid-tnjq6fh4>B) 2,8 mA</li><li data-astro-cid-tnjq6fh4>C) 0,28 mA</li><li data-astro-cid-tnjq6fh4>D) 0,07 mA</li></ul></li><li class="s" data-astro-cid-tnjq6fh4><span class="sk" data-astro-cid-tnjq6fh4>Şekil 25&#39;te VCC = 12 V ve 3,5 V OUTPUT PULSE yüksek giriş varken BC107 hangi bölgede çalışabilir?</span><ul data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4>A) Aktif bölge</li><li data-astro-cid-tnjq6fh4>B) Yalnız doyum</li><li data-astro-cid-tnjq6fh4>C) Daima kesim</li><li data-astro-cid-tnjq6fh4>D) Ters kırılma</li></ul></li><li class="s" data-astro-cid-tnjq6fh4><span class="sk" data-astro-cid-tnjq6fh4>Şekil 25&#39;te aktif bölge varsayımıyla IE = 0,73 mA, VLED = 2 V ve R2 = 1 kΩ için emetör gerilimi VE kaç V olur?</span><ul data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4>A) 2 V</li><li data-astro-cid-tnjq6fh4>B) 12 V</li><li data-astro-cid-tnjq6fh4>C) 2,73 V</li><li data-astro-cid-tnjq6fh4>D) 0 V</li></ul></li><li class="s" data-astro-cid-tnjq6fh4><span class="sk" data-astro-cid-tnjq6fh4>Normal OUTPUT 50Ω çıkışından 1 Hz, 1 V genlikli kare dalga verildiğinde iki devrede LED nasıl davranır?</span><ul data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4>A) Şekil 24&#39;te sürekli yanar (≈1,1 V&#39;tan itibaren yanıp söner); Şekil 25&#39;te hiç yanmaz (≈2,5 V&#39;tan itibaren yanıp söner)</li><li data-astro-cid-tnjq6fh4>B) İki devrede de 1 V&#39;ta parlak biçimde yanıp söner</li><li data-astro-cid-tnjq6fh4>C) Şekil 24&#39;te hiç yanmaz; Şekil 25&#39;te sürekli yanar</li><li data-astro-cid-tnjq6fh4>D) İki devrede de ancak 12 V&#39;ta yanıp söner</li></ul></li><li class="s" data-astro-cid-tnjq6fh4><span class="sk" data-astro-cid-tnjq6fh4>0 V ve +3,5 V kare dalga girişinde Şekil 24 ile Şekil 25&#39;te LED hangi girişte yanar?</span><ul data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4>A) Şekil 24&#39;te 0 V&#39;ta yanar (+3,5 V&#39;ta söner); Şekil 25&#39;te +3,5 V&#39;ta yanar</li><li data-astro-cid-tnjq6fh4>B) İkisinde de yalnız +3,5 V&#39;ta yanar</li><li data-astro-cid-tnjq6fh4>C) İkisinde de yalnız 0 V&#39;ta yanar</li><li data-astro-cid-tnjq6fh4>D) Şekil 24&#39;te +3,5 V&#39;ta yanar; Şekil 25&#39;te 0 V&#39;ta yanar</li></ul></li></ol></div></section><section class="ders" data-astro-cid-tnjq6fh4><div class="ust" data-astro-cid-tnjq6fh4>Deney 9 · Bölüm 5</div><h1 data-astro-cid-tnjq6fh4>Hatalar ve sınav yorumu</h1><p class="oz" data-astro-cid-tnjq6fh4>LED davranışından devredeki sorunu belirle.</p><div class="metin" data-astro-cid-tnjq6fh4><h2 id="1-hata-kaynakları-ve-yorum"><span class="bno">1.</span>Hata kaynakları ve yorum</h2>
+<figure class="cizim"><a href="/dersler/elektronik-laboratuvari/cizim/d9/cizim_hata.png" target="_blank" rel="noopener"><img src="/dersler/elektronik-laboratuvari/cizim/d9/cizim_hata.png" alt="Hata kaynaklarının etkisi" loading="lazy"></a><figcaption>Hata kaynaklarının etkisi</figcaption></figure>
+<p>Yanlış kutuplama, kopuk toprak veya kısa devre edilmiş emetör kolu LED’in beklenen durumunu bozar.</p>
+<table>
+<thead>
+<tr>
+<th>Belirti / Hata</th>
+<th>Olası neden</th>
+<th>Kontrol</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>LED hiç yanmıyor</td>
+<td>LED ters, besleme/R2 kopuk</td>
+<td>Diyot testi, +12 V rayı ve R2</td>
+</tr>
+<tr>
+<td>Şekil-24 hep yanık</td>
+<td>Baz giriş almıyor, genlik &lt; 1,1 V veya toprak yok</td>
+<td>R1, OUTPUT PULSE çıkışı ve ortak 0 V <em>(kaynak: 2020-21 lab videosu)</em></td>
+</tr>
+<tr>
+<td>Şekil-25 hep sönük</td>
+<td>Emetör kolunda kopukluk veya genlik &lt; 2,5 V</td>
+<td>E → R2 → LED → 0 V yolu ve giriş genliği <em>(kaynak: 2020-21 lab videosu)</em></td>
+</tr>
+<tr>
+<td>Yanıp sönme seçilmiyor</td>
+<td>Frekans çok yüksek</td>
+<td>Frekansı ≈ 1 Hz’e indir</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Kritik kısa devreler:</strong> Şekil-25’te E’yi doğrudan 0 V’a bağlı bırakmak ya da E’ye prob klipsi takmak R2 ve LED’i devre dışı bırakır; aşırı akım BJT’ye zarar verebilir. C doğrudan +12 V’a bağlı olduğundan C’ye klips takmak beslemeyi kısa devre eder.</p>
+<p>BC107’de E ve C karışırsa kazanç düşebilir; R1 ve R2 yer değiştirirse akımlar bozulur. Gerçek VLED ve β değerleri ölçümden ölçüme değişir.</p>
+<h2 id="2-sınavda-sorulabilecekler"><span class="bno">2.</span>Sınavda sorulabilecekler</h2>
+<figure class="cizim"><a href="/dersler/elektronik-laboratuvari/cizim/d9/cizim_ozet_hata.png" target="_blank" rel="noopener"><img src="/dersler/elektronik-laboratuvari/cizim/d9/cizim_ozet_hata.png" alt="Hata teşhisi özeti" loading="lazy"></a><figcaption>Hata teşhisi özeti</figcaption></figure>
+<p>Akım yolunu izleyerek kopukluk veya kısa devrenin hangi kolda olduğu doğrudan bulunur.</p>
+<ul>
+<li><strong>Neden R2 olmadan LED bağlanmaz?</strong><br>
+Cevap: Akım sınırlanmaz ve aşırı akım LED’e zarar verebilir.</li>
+<li><strong>Şekil-25’te emetör doğrudan toprağa bağlanırsa ne olur?</strong><br>
+Cevap: R2 ve LED kolu kısa devre olur; transistörden aşırı akım geçebilir.</li>
+<li><strong>İki devrede LED davranışı neden zıttır?</strong><br>
+Cevap: Şekil-24’te BJT LED’e paralel alternatif yol, Şekil-25’te LED’e seri akım yoludur.</li>
+</ul>
+</div><div class="sorular" data-astro-cid-tnjq6fh4><h2 data-astro-cid-tnjq6fh4>Kendini dene</h2><ol data-astro-cid-tnjq6fh4><li class="s" data-astro-cid-tnjq6fh4><span class="sk" data-astro-cid-tnjq6fh4>Şekil 25&#39;te E&#39;yi doğrudan toprağa bağlarsan hangi akım yolu değişir?</span><ul data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4>A) Emetör akımı R2 ve LED&#39;den geçmek yerine doğrudan 0 V&#39;a akar; R2 ile LED devre dışı kalır ve BJT&#39;den aşırı akım geçebilir.</li><li data-astro-cid-tnjq6fh4>B) Baz akımı tamamen sıfırlanır ve transistör kesimde kalır.</li><li data-astro-cid-tnjq6fh4>C) LED daha parlak yanar çünkü R2 iki katına çıkar.</li><li data-astro-cid-tnjq6fh4>D) Yalnızca TTL frekansı yarıya düşer, akım yolları değişmez.</li></ul></li><li class="s" data-astro-cid-tnjq6fh4><span class="sk" data-astro-cid-tnjq6fh4>Çok yüksek frekansta LED neden sürekli yanıyor gibi görünür?</span><ul data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4>A) Göz hızlı değişimi ayırt edemez</li><li data-astro-cid-tnjq6fh4>B) R2 kaybolur</li><li data-astro-cid-tnjq6fh4>C) BJT PNP olur</li><li data-astro-cid-tnjq6fh4>D) OUTPUT PULSE DC olur</li></ul></li><li class="s" data-astro-cid-tnjq6fh4><span class="sk" data-astro-cid-tnjq6fh4>LED ters takılırsa ne olur?</span><ul data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4>A) Normal yanar</li><li data-astro-cid-tnjq6fh4>B) R2 küçülür</li><li data-astro-cid-tnjq6fh4>C) Yanmayabilir</li><li data-astro-cid-tnjq6fh4>D) β artar</li></ul></li><li class="s" data-astro-cid-tnjq6fh4><span class="sk" data-astro-cid-tnjq6fh4>OUTPUT PULSE girişinin doğru referans alması için ne gerekir?</span><ul data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4>A) Ortak 0 V</li><li data-astro-cid-tnjq6fh4>B) CH2 INV</li><li data-astro-cid-tnjq6fh4>C) Yalnız +12 V</li><li data-astro-cid-tnjq6fh4>D) X-Y</li></ul></li></ol></div></section><section class="anahtar metin" data-astro-cid-tnjq6fh4><h1 style="font:800 22pt/1.1 var(--yazi)" data-astro-cid-tnjq6fh4>Cevap anahtarı ve açıklamalar</h1><div data-astro-cid-tnjq6fh4><h2 data-astro-cid-tnjq6fh4>Bölüm 1: BJT ve LED fiziği</h2><ol data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4><strong data-astro-cid-tnjq6fh4>B)</strong> Küçük bir bölümü bazda deliklerle birleşir, çoğu ters kutuplu C-B eklemi üzerinden kolektöre ulaşır.. İnce p tipi bazda elektronların küçük bir kısmı deliklerle birleşir (IB); büyük çoğunluğu kolektör tarafından toplanır (IC).</li><li data-astro-cid-tnjq6fh4><strong data-astro-cid-tnjq6fh4>B)</strong> β × IB. Aktif bölgede IC ≈ β × IB olup akımı baz denetler.</li><li data-astro-cid-tnjq6fh4><strong data-astro-cid-tnjq6fh4>A)</strong> İkisi de (E-B ve C-B). Doyumda hem E-B hem C-B eklemi ileri kutupludur; VCE küçük kalır.</li><li data-astro-cid-tnjq6fh4><strong data-astro-cid-tnjq6fh4>C)</strong> Akımı sınırlamak. Seri direnç olmadan aşırı akım LED&#39;e zarar verebilir.</li><li data-astro-cid-tnjq6fh4><strong data-astro-cid-tnjq6fh4>C)</strong> Tüm bölgelerde. Kirchhoff akım yasası kesim, aktif ve doyumun tamamında geçerlidir.</li><li data-astro-cid-tnjq6fh4><strong data-astro-cid-tnjq6fh4>B)</strong> Transistörün iki ucu arasındaki iletimi açıp kapatarak anahtarı denetlemek. Transistör iki ucu arasındaki direnci üçüncü ucuyla denetler; uygulanan gerilim LED&#39;i doğrudan yakmak için değil anahtarı açıp kapamak içindir (kaynak: 2020-21 lab videosu).</li></ol></div><div data-astro-cid-tnjq6fh4><h2 data-astro-cid-tnjq6fh4>Bölüm 2: Şekil-24: LED paralel</h2><ol data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4><strong data-astro-cid-tnjq6fh4>B)</strong> C. LED, C ile E (0 V) uçlarına paraleldir; anot C&#39;ye, katot 0 V&#39;a bağlanır.</li><li data-astro-cid-tnjq6fh4><strong data-astro-cid-tnjq6fh4>C)</strong> Yanar. Transistör kesimdeyken akım +12 V → R2 → LED → 0 V yolundan geçer ve LED yanar.</li><li data-astro-cid-tnjq6fh4><strong data-astro-cid-tnjq6fh4>C)</strong> E. Tırnağa en yakın bacak emetör (E), ardından B ve C gelir.</li><li data-astro-cid-tnjq6fh4><strong data-astro-cid-tnjq6fh4>A)</strong> R2&#39;den gelen akım C-E üzerinden 0 V&#39;a akar ve C gerilimi LED&#39;in ileri eşiğinin altına iner.. Doyumdaki BJT düşük VCE ile akımı +12 V → R2 → C → E → 0 V yoluna çeker; kolektör gerilimi LED eşiğinin altına düştüğünden LED söner.</li></ol></div><div data-astro-cid-tnjq6fh4><h2 data-astro-cid-tnjq6fh4>Bölüm 3: Şekil-25: LED seri</h2><ol data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4><strong data-astro-cid-tnjq6fh4>A)</strong> OUTPUT PULSE sabit mantık düzeyli (yaklaşık 3–3,5 V) kare dalga üretir; analog 50Ω genlik ve OFFSET ayarları bu çıkışı ayarlamak için kullanılmaz.. GW GFG-8015G&#39;de OUTPUT PULSE ayrı bir darbe çıkışıdır (panelde TTL yazısı yoktur); 1 Hz ve %50 DUTY ile yaklaşık 0/3,5 V kare dalga uygulanır (kaynak: lab cihaz fotoğrafı, 2020-21 lab videosu).</li><li data-astro-cid-tnjq6fh4><strong data-astro-cid-tnjq6fh4>A)</strong> Yanar. Yüksek girişte emetör akımı R2 ve LED üzerinden 0 V&#39;a akar, LED yanar.</li><li data-astro-cid-tnjq6fh4><strong data-astro-cid-tnjq6fh4>D)</strong> Ortak 0 V. Klipsler jeneratör toprağıyla aynı ortak 0 V hattına bağlanır.</li><li data-astro-cid-tnjq6fh4><strong data-astro-cid-tnjq6fh4>B)</strong> 0,5 s. Periyot T = 1 s olduğundan %50 görev oranında yüksek kalma süresi 0,5 s&#39;dir.</li></ol></div><div data-astro-cid-tnjq6fh4><h2 data-astro-cid-tnjq6fh4>Bölüm 4: İki devreyi karşılaştır</h2><ol data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4><strong data-astro-cid-tnjq6fh4>B)</strong> 10 mA. BJT kesimdeyken ILED = (12 V − 2 V) / 1000 Ω = 10 mA.</li><li data-astro-cid-tnjq6fh4><strong data-astro-cid-tnjq6fh4>C)</strong> 0,28 mA. E topraklı olduğundan IB = (3,5 V − 0,7 V) / 10000 Ω = 0,28 mA; β × IB = 28 mA &gt; 11,9 mA olduğundan doyum oluşur (kaynak: 2020-21 lab videosu).</li><li data-astro-cid-tnjq6fh4><strong data-astro-cid-tnjq6fh4>A)</strong> Aktif bölge. Emetör gerilimi 3,5 V girişle sınırlı olduğundan C = 12 V iken VCE büyük kalır ve BJT aktif bölgede çalışabilir.</li><li data-astro-cid-tnjq6fh4><strong data-astro-cid-tnjq6fh4>C)</strong> 2,73 V. VE = VLED + IE × R2 = 2 V + 0,73 mA × 1 kΩ ≈ 2,73 V.</li><li data-astro-cid-tnjq6fh4><strong data-astro-cid-tnjq6fh4>A)</strong> Şekil 24&#39;te sürekli yanar (≈1,1 V&#39;tan itibaren yanıp söner); Şekil 25&#39;te hiç yanmaz (≈2,5 V&#39;tan itibaren yanıp söner). Laboratuvarda normal OUTPUT kare dalgada Şekil 24 yaklaşık 1,1 V&#39;tan, Şekil 25 ise VBE + VLED eşiği nedeniyle yaklaşık 2,5 V&#39;tan itibaren yanıp söner (kaynak: 2020-21 lab videosu).</li><li data-astro-cid-tnjq6fh4><strong data-astro-cid-tnjq6fh4>A)</strong> Şekil 24&#39;te 0 V&#39;ta yanar (+3,5 V&#39;ta söner); Şekil 25&#39;te +3,5 V&#39;ta yanar. Şekil 24&#39;te LED C-E&#39;ye paraleldir ve 0 V&#39;ta BJT kesimdeyken yanar; Şekil 25&#39;te LED emetör kolundadır ve +3,5 V&#39;ta BJT iletirken yanar (kaynak: 2020-21 lab videosu).</li></ol></div><div data-astro-cid-tnjq6fh4><h2 data-astro-cid-tnjq6fh4>Bölüm 5: Hatalar ve sınav yorumu</h2><ol data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4><strong data-astro-cid-tnjq6fh4>A)</strong> Emetör akımı R2 ve LED&#39;den geçmek yerine doğrudan 0 V&#39;a akar; R2 ile LED devre dışı kalır ve BJT&#39;den aşırı akım geçebilir.. E&#39;yi doğrudan 0 V&#39;a bağlamak E → R2 → LED → 0 V yolunu kısa devre eder; akım sınırlayıcı R2 devre dışı kaldığından transistör zarar görebilir.</li><li data-astro-cid-tnjq6fh4><strong data-astro-cid-tnjq6fh4>A)</strong> Göz hızlı değişimi ayırt edemez. Görsel algı yüksek frekanslı yanıp sönmeyi tek tek ayırt edemez.</li><li data-astro-cid-tnjq6fh4><strong data-astro-cid-tnjq6fh4>C)</strong> Yanmayabilir. LED ışık vermek için ileri kutuplanmalıdır.</li><li data-astro-cid-tnjq6fh4><strong data-astro-cid-tnjq6fh4>A)</strong> Ortak 0 V. Jeneratör dönüşü devreyle aynı ortak 0 V hattına bağlanmalıdır.</li></ol></div></section></body></html>

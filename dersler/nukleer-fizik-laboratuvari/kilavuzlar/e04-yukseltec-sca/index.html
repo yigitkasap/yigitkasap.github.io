@@ -1,0 +1,211 @@
+<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow"><meta name="description" content="Ön yükseltecin küçük sinyalini büyütüp şekillendiren ve istenen yükseklikteki darbeleri ayıklayan modül."><title>Kılavuz · Yükselteç ve tek kanallı analizör · Nükleer Fizik Laboratuvarı</title><link rel="stylesheet" href="/dersler/nukleer-fizik-laboratuvari/_astro/yazi.DmKXAExB.css"><link rel="stylesheet" href="/dersler/nukleer-fizik-laboratuvari/_astro/Sayfa.yapDw-Qb.css"></head><body><svg class="gizli-svg" aria-hidden="true"><defs><filter id="el" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".022" numOctaves="2" seed="7"></feTurbulence><feDisplacementMap in="SourceGraphic" scale="3.2" xChannelSelector="R" yChannelSelector="G"></feDisplacementMap></filter><filter id="el2" x="-3%" y="-10%" width="106%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".03" numOctaves="1" seed="3"></feTurbulence><feDisplacementMap in="SourceGraphic" scale="1.6" xChannelSelector="R" yChannelSelector="G"></feDisplacementMap></filter></defs></svg><nav class="site-serit" aria-label="Fizik siteleri"><div><a href="/dersler/">Dersler</a><a href="/dersler/elektronik-laboratuvari/">Elektronik Lab</a><a href="/dersler/optik-laboratuvari/">Optik Lab</a><a href="/dersler/nukleer-fizik-laboratuvari/" aria-current="true">Nükleer Lab</a><a href="/dersler/devre-simulatoru/">Devre Simülatörü</a></div></nav><header class="bas"><a class="ad" href="/dersler/nukleer-fizik-laboratuvari/">Nükleer Fizik Laboratuvarı<small>Akdeniz Üniversitesi</small></a><nav aria-label="Ana menü"><a href="/dersler/nukleer-fizik-laboratuvari/laboratuvar/">Laboratuvarı gez</a><a href="/dersler/nukleer-fizik-laboratuvari/dersler/">Öğren</a><a href="/dersler/nukleer-fizik-laboratuvari/olcum/">Ölçüm yap</a><a href="/dersler/nukleer-fizik-laboratuvari/gorevler/">Görevler</a><a href="/dersler/nukleer-fizik-laboratuvari/basvuru/" aria-current="page">Başvuru</a></nav><span class="soz" title="Sözlük yakında">Sözlükte ara…</span></header><main><div class="ders-bas"><div class="ust">Kılavuz · Ölçüm zinciri · E04 · ORTEC 490B · 15 dk · taslak</div><h1>Yükselteç ve tek kanallı analizör</h1><p>Ön yükseltecin küçük sinyalini büyütüp şekillendiren ve istenen yükseklikteki darbeleri ayıklayan modül.</p></div><div class="yayma cer kalin"><article class="sayfa metin"><div class="ust"><span>Yükselteç ve tek kanallı analizör</span><span>s. 1</span></div><h2 id="bu-kılavuzda">Bu kılavuzda</h2>
+<ul>
+<li>Yükselteç ne yapar, neden şekillendirir?</li>
+<li>Kazanç, şekillendirme süresi, pole-zero ve SCA penceresi nedir?</li>
+<li>Düğmeler ve çıkışlar</li>
+<li>Adım adım kullanım</li>
+<li>Ölçümü okumak</li>
+</ul>
+<p>Bu kılavuz, laboratuvar fotoğraflarına ve üniversite föylerine (NISER, Virginia) dayanıyor. 490B’nin kendi kılavuzu elimizde yok ve resmi kılavuzunun adresi de henüz bulunamadı; modüle özel <strong>ayar değerleri yazılmadı</strong>, kutularla işaretlendi. Fizik açıklamaları genel bilgidir.</p></article><article class="sayfa metin"><div class="ust"><span>Yükselteç ve tek kanallı analizör</span><span>s. 2</span></div><h2 id="1-bu-cihaz-ne-yapar"><span class="bno">1.</span>Bu cihaz ne yapar?</h2>
+<p>Bu modül iki işi bir arada yapar:</p>
+<ol>
+<li><strong>Yükselteç (amplifier):</strong> ön yükseltecin çıkardığı küçük, uzun kuyruklu darbeyi alır, <strong>büyütür</strong> ve spektrum için uygun bir biçime <strong>sokar</strong>.</li>
+<li><strong>Tek kanallı analizör (SCA, single-channel analyzer):</strong> yalnız seçtiğin yükseklik aralığındaki darbeler için bir “sayıldı” işareti verir. Çok kanallı analizöre (MCA) bakmadan, yalnız bir enerji bölgesini hızlıca saymak için kullanılır.</li>
+</ol>
+<p>Spektrum bu zincirde MCA’dan okunur; yükselteç, MCA’nın doğru ve keskin spektrum çizebilmesi için sinyali hazırlar [1, s. 7].</p></article></div><div class="yayma cer kalin"><article class="sayfa metin"><div class="ust"><span>Yükselteç ve tek kanallı analizör</span><span>s. 3</span></div><h2 id="2-i̇çinde-ne-oluyor"><span class="bno">2.</span>İçinde ne oluyor?</h2>
+<h3 id="büyütme-kazanç">Büyütme: kazanç</h3>
+<p>Ön yükseltecin çıkışı küçüktür. Yükselteç sinyali belli bir sayıyla çarpar; bu çarpana <strong>kazanç</strong> (gain) denir. Kazancı ikiye ayrılmış düğmelerle ayarlarsın: <strong>kaba kazanç</strong> büyük adımlar atar, <strong>ince kazanç</strong> aradaki boşlukları doldurur. Önemli olan, en büyük enerjili darbenin MCA’nın kabul ettiği en yüksek gerilimin (genelde birkaç volt) altında kalmasıdır; aksi hâlde yüksek enerjili darbeler “kırpılır” ve spektrum bozulur. Kazancı değiştirmek, spektrumdaki tepelerin kanal numarasını kaydırır: kazancı iki katına çıkarırsan her tepe yaklaşık iki kat uzağa gider (genel bilgi). Bu yüzden kazanç ayarı, enerji kalibrasyonundan önce yapılır ve kalibrasyondan sonra <strong>değiştirilmez</strong>.</p>
+<h3 id="şekillendirme-shaping-time">Şekillendirme: shaping time</h3>
+<p>Ön yükseltecin çıkışı bir <strong>basamaktır</strong>: yükselir, sonra yavaş yavaş düşer. Bu biçim doğrudan analiz edilemez. Yükselteç bu basamağı daha <strong>yumuşak, çan biçimli bir darbeye</strong> çevirir ve gürültüyü bastırır [1, s. 7].</p>
+<p>Bu işlemin süresine <strong>şekillendirme süresi</strong> (shaping time) denir (µs cinsinden). İki yönlü bir takas vardır:</p>
+<table>
+<thead>
+<tr>
+<th>Süre</th>
+<th>Avantajı</th>
+<th>Dezavantajı</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Uzun</strong></td>
+<td>Gürültü azalır, tepeler keskinleşir (daha iyi çözünürlük)</td>
+<td>Darbeler uzar; sayım hızı yüksekse darbeler üst üste biner</td>
+</tr>
+<tr>
+<td><strong>Kısa</strong></td>
+<td>Hızlı darbe, yüksek sayım hızına dayanır</td>
+<td>Gürültü artar, tepeler genişler</td>
+</tr>
+</tbody>
+</table>
+<p>Çevre örneklerinde sayım hızı genelde saniyede 100’ün altındadır, bu yüzden amplifikatörün bu aralıkta en iyi çalışması beklenir [1, s. 7]. Hassas HPGe ölçümünde uzun şekillendirme süreleri tercih edilir (genel bilgi).</p>
+<h3 id="üst-üste-binmeyi-önlemek-pole-zero">Üst üste binmeyi önlemek: pole-zero</h3>
+<p>Ön yükseltecin basamak darbesi bir <strong>üstel kuyrukla</strong> iner. Yükseltecin içindeki devre, bu kuyruğu temizlemek için sinyali “türevler” (<strong>DIFF</strong>). Ayarlı değilse çıkış darbesi sıfırın altına <strong>sarkar</strong> (undershoot) ya da sıfıra yavaşça ulaşır; bu da peşinden gelen darbelerin yüksekliğini bozar. <strong>Pole-zero (PZ) ayarı</strong>, bu kuyruğu telafi eden küçük bir ayar vidasıdır: ayarlı olduğunda çıkış darbesi doğrudan <strong>sıfır çizgisine</strong> döner ve ne sarkar ne de yavaş iner. Ayar, osiloskopla darbenin sonuna bakarak yapılır [genel bilgi]. Pole-zero doğru ayarlanmazsa spektrumdaki tepeler genişler ve yüksek sayım hızında kayar; bu yüzden kalibrasyon öncesi kontrol edilir.</p>
+<blockquote>
+<p><strong>ORTEC kılavuzu bekleniyor.</strong> Bu bölümün ayrıntıları (490B’de pole-zero ayar vidasının yeri, ayar adımları, şekillendirme süresi seçenekleri, DIFF/INT anahtarının tam işlevi) üreticinin kılavuzu indirilince eklenecek.</p>
+</blockquote>
+<h3 id="seçmek-sca-penceresi">Seçmek: SCA penceresi</h3>
+<p>SCA, yükseltecin çıkışındaki darbelerin yüksekliğine bakar ve iki sınır kullanır:</p>
+<ul>
+<li><strong>Alt sınır</strong> (Lower Level): bundan küçük darbeler <strong>sayılmaz</strong>.</li>
+<li><strong>Pencere</strong> (Window): alt sınırın üstüne eklenen genişlik. Üst sınır = alt sınır + pencere.</li>
+</ul>
+<p>Yalnızca iki sınır arasındaki darbeler için çıkışta bir mantık darbesi verilir [2, s. 9]. Bu pencereyi bir gama tepesinin üstüne yerleştirirsen, yalnız o enerjiyi sayarsın. Pencereyi tamamen açarsan (<strong>tam saat yönünde</strong>) üst sınır kalkar ve SCA basit bir <strong>eşik</strong> gibi çalışır: alt sınırdan büyük her darbeyi sayar [2, s. 7].</p></article><article class="sayfa metin"><div class="ust"><span>Yükselteç ve tek kanallı analizör</span><span>s. 4</span></div><h2 id="3-cihazı-tanı-düğmeler-ve-bağlantılar"><span class="bno">3.</span>Cihazı tanı: düğmeler ve bağlantılar</h2>
+<p>Fotoğraftan okunan ön panel [3]:</p>
+<table>
+<thead>
+<tr>
+<th>Parça</th>
+<th>Ne işe yarar?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kaba kazanç (COARSE GAIN), 4–128</td>
+<td>Büyütmeyi büyük adımlarla seçer</td>
+</tr>
+<tr>
+<td>İnce kazanç (FINE GAIN)</td>
+<td>Kazancı hassas ayarlar</td>
+</tr>
+<tr>
+<td>DIFF / INT anahtarı</td>
+<td>Şekillendirme devresindeki türev ve integral katlarıyla ilgili; ayrıntı ORTEC kılavuzunda</td>
+</tr>
+<tr>
+<td>PZ ADJ</td>
+<td>Pole-zero ayarı (küçük vida)</td>
+</tr>
+<tr>
+<td>LOWER LEVEL</td>
+<td>SCA alt sınırı</td>
+</tr>
+<tr>
+<td>WINDOW</td>
+<td>SCA pencere genişliği</td>
+</tr>
+<tr>
+<td>AMP çıkışı</td>
+<td>Büyütülmüş ve şekillendirilmiş darbe (MCA’ya giden sinyal)</td>
+</tr>
+<tr>
+<td>SCA çıkışı</td>
+<td>Pencereye giren darbeler için mantık darbesi</td>
+</tr>
+<tr>
+<td>Giriş (INPUT)</td>
+<td>Ön yükseltecin çıkışından gelen sinyal</td>
+</tr>
+</tbody>
+</table>
+<p>Virginia föyünde anlatılan benzer SCA’da zamanlama için <strong>LE</strong> (leading edge, darbenin yükselen kenarı) ve <strong>CO</strong> (crossover, çift kutuplu darbenin sıfırı geçtiği an) seçenekleri bulunur [2, s. 7]; ORTEC 490B için bu anahtarın bulunup bulunmadığı kaynaklarda yok.</p>
+<blockquote>
+<p><strong>ORTEC kılavuzu bekleniyor.</strong> Bu bölümün ayrıntıları (şekillendirme süresi anahtarı var mı, kaç konumlu; giriş ve çıkış polariteleri ve genlikleri; SCA zamanlama modları; çıkışların unipolar/bipolar seçenekleri; ince kazancın aralığı) üreticinin kılavuzu indirilince eklenecek.</p>
+</blockquote></article></div><div class="yayma cer kalin"><article class="sayfa metin"><div class="ust"><span>Yükselteç ve tek kanallı analizör</span><span>s. 5</span></div><h2 id="4-ölçüm-zincirindeki-yeri"><span class="bno">4.</span>Ölçüm zincirindeki yeri</h2>
+<figure class="zincir" aria-label="Ölçüm zinciri şeması"><div class="z-bas">Sinyalin yolu</div><div class="z-ana"><div class="z-kutu"><b>Dedektör</b><small>HPGe</small></div><span class="z-ok" aria-hidden="true">→</span><div class="z-kutu"><b>Ön yükselteç</b><small>dedektörle birlikte</small></div><span class="z-ok" aria-hidden="true">→</span><div class="z-kutu burada"><i>buradasın</i><b>Yükselteç</b><small>ORTEC 490B</small></div><span class="z-ok" aria-hidden="true">→</span><div class="z-kutu"><b>MCA</b><small>ORTEC 927</small></div><span class="z-ok" aria-hidden="true">→</span><div class="z-kutu"><b>Bilgisayar</b><small>MAESTRO</small></div></div><div class="z-bas">Yan kollar</div><ul class="z-yan"><li class=""><b>Yüksek gerilim · 659</b><span>dedektöre çalışma gerilimini verir</span></li><li class=""><b>Ön yükselteç beslemesi · 4003</b><span>ön yükseltece güç verir</span></li><li class=""><b>Darbe üreteci · 480</b><span>sınama için ön yükseltecin test girişine darbe verir</span></li><li class=""><b>NIM kasası · 4001C</b><span>NIM modüllerinin hepsine elektrik verir</span></li><li class=""><b>Osiloskop</b><span>ön yükselteç ve yükselteç çıkışlarındaki darbelere bakar</span></li><li class=""><b>Dijital yol · CAEN V1725D</b><span>ön yükselteç çıkışını doğrudan sayısallaştırıp bilgisayara yollar</span></li></ul></figure>
+<p>Yükselteçin <strong>AMP çıkışı</strong> MCA’nın girişine gider. SCA çıkışı çoğu ölçümde kullanılmaz; yalnız bir enerji bölgesini sayacıyla izlemek için gerekir.</p></article><article class="sayfa metin"><div class="ust"><span>Yükselteç ve tek kanallı analizör</span><span>s. 6</span></div><h2 id="5-adım-adım-kullanım"><span class="bno">5.</span>Adım adım kullanım</h2>
+<blockquote>
+<p>Cihaza özel ayar değerleri ORTEC kılavuzu gelene dek yazılmamıştır. Aşağıdaki adımlar genel yöntemdir; <strong>sahada doğrulanacak:</strong> laboratuvarın kullandığı kazanç ve şekillendirme süresi.</p>
+</blockquote>
+<ol>
+<li>NIM kasası açık, ön yükselteç çıkışı yükseltecin girişine kabloyla bağlı olmalı; yüksek gerilim açılmışsa dedektör oturmuş olmalı (E03).</li>
+<li>Yükseltecin <strong>AMP çıkışını</strong> önce osiloskopa (50 Ω ya da 1 MΩ doğru ayarla) bağla ve bir gama kaynağıyla ya da pulserle (E06) bir darbe gör.</li>
+<li><strong>Kaba kazancı</strong> orta bir değere koy; <strong>ince kazancı</strong> çevirerek en yüksek enerjili darbenin tepe yüksekliğini hedefe getir. Föy deneylerinde yükselteç çıkışının yaklaşık 4 V olması hedeflenmiştir [2, s. 7]. Bu değerler o föyün düzeneğine aittir; laboratuvardaki MCA’nın giriş sınırı ORTEC 927 kılavuzundan doğrulanacak.</li>
+<li>Darbenin sonuna bakarak <strong>pole-zero’yu</strong> ayarla (sarkma yok, sıfıra temiz dönüş).</li>
+<li>Çıkışı MCA’ya geçir; MAESTRO’da bir enerji kaynağıyla tepenin yerini kontrol et, gerekirse kazancı ince ayarla.</li>
+<li>Ayar tamamlandıktan sonra kazancı değiştirme; ölçüm sırasında düğmelere dokunulmaz.</li>
+<li>SCA kullanacaksan: Lower Level ile alt sınırı seç, Window’u küçük bir genişliğe getir, sayaçtan sayımı izle [2, s. 9–10].</li>
+</ol></article></div><div class="yayma cer kalin"><article class="sayfa metin"><div class="ust"><span>Yükselteç ve tek kanallı analizör</span><span>s. 7</span></div><h2 id="6-cihaza-zarar-vermemek-için"><span class="bno">6.</span>Cihaza zarar vermemek için</h2>
+<ul>
+<li>Kasa açıkken modülü takıp çıkarma (bkz. E01).</li>
+<li>Girişe, kaynağı bilinmeyen bir kabloyu bağlama; ön yükselteç çıkışından başka sinyal bu girişe uygun olmayabilir.</li>
+<li>Kazancı çok yüksek tutma: darbeler MCA’nın giriş sınırını aşarsa MCA girişi zarar görebilir ya da spektrum kırpılır. Sınır için 927 kılavuzu beklenir.</li>
+<li>PZ vidasını sert tornavidayla zorlama; ince ayar elemanıdır.</li>
+<li>SCA çıkışını osiloskopa bağlarken sonlandırmaya dikkat et: 50 Ω’da 2,5 V, 1 MΩ’da 5 V okunur [2, s. 7].</li>
+</ul></article><article class="sayfa metin"><div class="ust"><span>Yükselteç ve tek kanallı analizör</span><span>s. 8</span></div><h2 id="7-kişisel-güvenlik-ve-radyasyon"><span class="bno">7.</span>Kişisel güvenlik ve radyasyon</h2>
+<p>Bu modülün çıkışları düşük gerilimlidir. Ancak aynı kasada <strong>yüksek gerilim modülü (659)</strong> bulunur ve binlerce volt verir; çalışırken bu modülün kablolarına dokunma (bkz. E03).</p>
+<div class="onay-bekliyor"><b>Bu bölüm onay bekliyor.</b> Radyasyon güvenliği kuralları laboratuvar sorumlusu onayladıktan sonra burada yayımlanacak. O zamana kadar laboratuvara girmeden önce sorumluyla konuş.</div></article></div><div class="yayma cer kalin"><article class="sayfa metin"><div class="ust"><span>Yükselteç ve tek kanallı analizör</span><span>s. 9</span></div><h2 id="8-ölçümü-okumak"><span class="bno">8.</span>Ölçümü okumak</h2>
+<p>Osiloskopta AMP çıkışına bakıldığında:</p>
+<table>
+<thead>
+<tr>
+<th>Gördüğün</th>
+<th>Anlamı</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tek, düzgün, yukarı doğru çan biçimli darbeler</td>
+<td>Normal. Yükseklik gama ışınının enerjisiyle orantılıdır.</td>
+</tr>
+<tr>
+<td>Darbeler tepede düz kesiliyor</td>
+<td>Kazanç fazla, kırpma var; kazancı azalt</td>
+</tr>
+<tr>
+<td>Darbe sonrası sıfırın altına sarkma</td>
+<td>Pole-zero ayarsız</td>
+</tr>
+<tr>
+<td>Çizgi çok “kalın” (taban gürültülü)</td>
+<td>Gürültü yüksek; kablo, toprak, kısa şekillendirme süresi</td>
+</tr>
+<tr>
+<td>Darbeler üst üste biniyor</td>
+<td>Sayım hızı yüksek ya da şekillendirme süresi uzun</td>
+</tr>
+</tbody>
+</table>
+<p>MAESTRO’daki spektrumda kazancın etkisi: tepeler çok solda ve dar kalıyorsa kazanç düşüktür, spektrumun üst ucunda kırpma ve yığılma görüyorsan kazanç yüksektir.</p>
+<blockquote>
+<p><strong>ORTEC kılavuzu bekleniyor.</strong> Bu bölümün ayrıntıları (490B’ye özgü tipik kazanç ve şekillendirme süresi ayarları, çözünürlük tablosu) üreticinin kılavuzu indirilince eklenecek.</p>
+</blockquote></article><article class="sayfa metin"><div class="ust"><span>Yükselteç ve tek kanallı analizör</span><span>s. 10</span></div><h2 id="9-bir-şey-ters-giderse"><span class="bno">9.</span>Bir şey ters giderse</h2>
+<table>
+<thead>
+<tr>
+<th>Belirti</th>
+<th>Olası sebep</th>
+<th>Ne yapmalı?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Çıkışta hiçbir şey yok</td>
+<td>Kasa kapalı, giriş kablosu çıkmış, ön yükselteç beslemesi yok</td>
+<td>Kasayı, kabloyu ve besleme modülünü (E02) kontrol et</td>
+</tr>
+<tr>
+<td>Tepeler çok geniş</td>
+<td>Pole-zero ayarsız, şekillendirme süresi kısa, gürültü</td>
+<td>PZ’yi ayarla; sorumluya sor</td>
+</tr>
+<tr>
+<td>Tepeler yer değiştiriyor</td>
+<td>Kazanç değişti, ısınma</td>
+<td>Düğmelere dokunulmadığını doğrula; kasanın ısınmasını bekle</td>
+</tr>
+<tr>
+<td>SCA hiç saymıyor</td>
+<td>Pencere ya da alt sınır yanlış</td>
+<td>Window’u tam aç, Lower Level’i düşür [2, s. 7]</td>
+</tr>
+<tr>
+<td>Spektrum üst uçta yığılıyor</td>
+<td>Kazanç fazla</td>
+<td>Kaba kazancı azalt, kalibrasyonu yenile</td>
+</tr>
+</tbody>
+</table></article></div><div class="yayma cer kalin tek"><article class="sayfa metin"><div class="ust"><span>Yükselteç ve tek kanallı analizör</span><span>s. 11</span></div><h2 id="10-kaynaklar"><span class="bno">10.</span>Kaynaklar</h2>
+<ol>
+<li>NISER, HPGe gama spektroskopisi deney föyü, Bölüm III (<code>kilavuzlar/kaynak/niser_hpge_foy.pdf</code>, PDF s. 7): yükseltecin görevi, çevre örneklerinde sayım hızı.</li>
+<li>Virginia Üniversitesi, nükleer deneyler föyü, Deney 1 (<code>kilavuzlar/kaynak/virginia_nuclear_experiments_foy.pdf</code>; PDF sayfaları): SCA’da Lower Level, Window, LE/CO (s. 7–10); eşik olarak kullanım (s. 7). Föydeki SCA Canberra 2037A’dır, ORTEC değil.</li>
+<li>Laboratuvar fotoğrafları, E04 envanter kaydı (kaba kazanç 4–128, ince kazanç, DIFF/INT, PZ ADJ, WINDOW, LOWER LEVEL, SCA ve AMP çıkışları).</li>
+<li>ORTEC 490B kılavuzu: resmi adresi henüz belirlenemedi; elle aranacak.</li>
+</ol></article></div><div class="ders-alt"><a class="dug acik k" href="/dersler/nukleer-fizik-laboratuvari/kilavuzlar/e02-on-yukseltec-beslemesi/">← Ön yükselteç besleme modülü</a><a class="dug acik k" href="/dersler/nukleer-fizik-laboratuvari/kilavuzlar/">Tüm kılavuzlar</a><a class="dug k" href="/dersler/nukleer-fizik-laboratuvari/kilavuzlar/e05-cok-kanalli-analizor/">Çok kanallı analizör (MCA) →</a></div></main><script>
+// Dar ekranda yatay kaydırılan menü ve ders patikasında etkin öğeyi görünür yap
+document.querySelectorAll('.bas nav, .yol').forEach(function (k) {
+  var e = k.querySelector('[aria-current]');
+  if (e && k.scrollWidth > k.clientWidth) k.scrollLeft = Math.max(0, e.offsetLeft - (k.clientWidth - e.offsetWidth) / 2);
+});
+</script><footer class="alt-bilgi"><span>Önizleme · içerik taslaktır, hoca onayından geçmedi.</span><span>Simülasyon eğitim amaçlıdır · kayıt tutulmaz</span></footer></body></html>

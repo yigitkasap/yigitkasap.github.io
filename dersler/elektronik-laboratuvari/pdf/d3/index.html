@@ -1,0 +1,147 @@
+<!DOCTYPE html><html lang="tr" data-astro-cid-tnjq6fh4><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow"><title>Deney 3 · Kenetleyici ve gerilim katlayıcılar · Elektronik Laboratuvarı</title><link rel="stylesheet" href="/dersler/elektronik-laboratuvari/_astro/yol.CEuEhyCb.css"><link rel="stylesheet" href="/dersler/elektronik-laboratuvari/_astro/_kod_.CbGwAQp0.css"></head><body data-astro-cid-tnjq6fh4><section class="kapak" data-astro-cid-tnjq6fh4><div class="ust" data-astro-cid-tnjq6fh4>Elektronik Laboratuvarı · Akdeniz Üniversitesi Fizik · final çalışma notu</div><h1 data-astro-cid-tnjq6fh4>Deney 3 · Kenetleyici ve gerilim katlayıcılar</h1><p data-astro-cid-tnjq6fh4>Gerilim seviyesinin kaydırılması ve katlanması</p><p data-astro-cid-tnjq6fh4>Kaynak: ders materyalleri ve deney föyü. Kişisel çalışma notu; hoca onayından geçmedi.</p><ol data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4>Negatif kenetleyici</li><li data-astro-cid-tnjq6fh4>Pozitif kenetleyici</li><li data-astro-cid-tnjq6fh4>Gerilim katlayıcı</li><li data-astro-cid-tnjq6fh4>Kenetleme ve katlamayı karşılaştır</li></ol></section><section class="ders" data-astro-cid-tnjq6fh4><div class="ust" data-astro-cid-tnjq6fh4>Deney 3 · Bölüm 1</div><h1 data-astro-cid-tnjq6fh4>Negatif kenetleyici</h1><p class="oz" data-astro-cid-tnjq6fh4>Şekil 6, 7 ve 9a.</p><div class="metin" data-astro-cid-tnjq6fh4><h2 id="1-negatif-kenetleyici"><span class="bno">1.</span>Negatif kenetleyici</h2>
+<figure class="cizim sema"><a href="/dersler/elektronik-laboratuvari/cizim/d3/cizim_clampn.png" target="_blank" rel="noopener"><img src="/dersler/elektronik-laboratuvari/cizim/d3/cizim_clampn.png" alt="Şekil 6, 7 ve 9a" loading="lazy" style="width:398px"></a><figcaption>Şekil 6, 7 ve 9a</figcaption></figure>
+<blockquote>
+<p><strong>Videoda vurgulanan</strong> <em>(kaynak: 2020-21 lab videosu)</em></p>
+<ul>
+<li>Bu deneyin ayrı bir lab videosu yoktur; cihaz tanıtım videolarındaki genel osiloskop ve jeneratör kontrolleri geçerlidir.</li>
+<li>Osiloskop probunun X1/X10 anahtarı X1’de olmalıdır (X10 konumunda ekranda okunan değer 10 ile çarpılır).</li>
+<li>VOLTS/DIV ölçeğini değiştirince sıfır çizgisi kayabilir; GND ile yeniden sıfırla ve <code>.1/.2/.5</code> kademelerindeki noktaya dikkat et.</li>
+<li>Jeneratörde AMPLITUDE/ATT −20 dB konumunun yanlışlıkla zayıflatmada kalmadığını ve osiloskopta SWP. VAR. / VARIABLE düğmelerinin CAL’da olduğunu doğrula.</li>
+</ul>
+</blockquote>
+<p>Amaç sinyalin DC (ortalama) seviyesini kaydırmaktır. Kondansatör elektrik alanında yük depolar (Q = C × V), diyotun p-n eklemi ileri yönde iletir ve ters yönde kesime gider. Direnç, kondansatörün boşalma yoludur.</p>
+<ol>
+<li>Jeneratör kapalıyken 2,2 µF kondansatörü giriş ile çıkış arasına seri tak; artı girişte.</li>
+<li>1N4001 anodunu çıkışa, çizgili katodunu alt raya tak.</li>
+<li>10 kΩ (kahverengi-siyah-turuncu) direnci diyota paralel bağla.</li>
+<li>Jeneratör kırmızı girişe, siyah alt raya; CH1 kondansatör girişinde, CH2 çıkışta, klipsler alt hatta bağlanır. Osiloskopta mutlaka DC kuplaj seç.</li>
+<li>Föy yaklaşık 1 kHz sinüs sonra kare dalga ister. Genlik verilmemiş; önerilen 5 V tepe, sıfır ofset.</li>
+</ol>
+<p>Pozitif tepede ideal diyot çıkışı 0 V’a bağlar ve C, V1’e dolar. Negatif yarıda diyot kesilir, çıkış −V1−V2 olur (Şekil 7). Gerçek diyotta üst tepe yaklaşık +0,7 V; 5 V girişte kayma 5 − 0,7 = 4,3 V, alt tepe −5 − 4,3 = −9,3 V. Tepeden tepeye 10 V korunur. RC = 10000 × 2,2 µF = 22 ms; 1 kHz’te tam periyot 1 ms, kare dalga yarı periyodu 0,5 ms’tir. RC = 22 ms her ikisinden de çok büyük olduğundan küçük eğilme dışında dalga biçimi korunur.</p>
+<h2 id="2-beklenen-ekran"><span class="bno">2.</span>Beklenen ekran</h2>
+<figure class="cizim"><a href="/dersler/elektronik-laboratuvari/cizim/d3/cizim_clampn_ekran.png" target="_blank" rel="noopener"><img src="/dersler/elektronik-laboratuvari/cizim/d3/cizim_clampn_ekran.png" alt="Hesaplanan giriş ve çıkış" loading="lazy"></a><figcaption>Hesaplanan giriş ve çıkış</figcaption></figure>
+<p>Çıkışın üst tepesi yaklaşık +0,7 V, alt tepesi −9,3 V olur.</p>
+<h2 id="3-şarj-hızı-ve-eğilme"><span class="bno">3.</span>Şarj hızı ve eğilme</h2>
+<figure class="cizim"><a href="/dersler/elektronik-laboratuvari/cizim/d3/cizim_01_03_hesap.png" target="_blank" rel="noopener"><img src="/dersler/elektronik-laboratuvari/cizim/d3/cizim_01_03_hesap.png" alt="Yaklaşık modelden hesaplanan gerilim veya akım ilişkisi" loading="lazy"></a><figcaption>Yaklaşık modelden hesaplanan gerilim veya akım ilişkisi</figcaption></figure>
+<p>Diyot iletimdeyken kondansatör küçük etkin direnç üzerinden hızlı dolar. Kesimdeyken yük direnci üzerinden daha yavaş boşalır. Kare dalganın yarı periyodunda kalan gerilim oranı exp(−0,5/22) ≈ 0,978 olur. Yani yaklaşık %2,2 kayıp beklenir. Önerilen cihaz ayarı 5 V/bölme CH2, 2 V/bölme CH1 ve 0,2 ms/bölmedir. DC kuplaj ve sıfır çizgisi ayarı önemlidir.</p>
+<h2 id="4-sınavda-sorulabilecekler"><span class="bno">4.</span>Sınavda sorulabilecekler</h2>
+<figure class="cizim"><a href="/dersler/elektronik-laboratuvari/cizim/d3/cizim_01_04_hesap.png" target="_blank" rel="noopener"><img src="/dersler/elektronik-laboratuvari/cizim/d3/cizim_01_04_hesap.png" alt="Yaklaşık modelden hesaplanan gerilim veya akım ilişkisi" loading="lazy"></a><figcaption>Yaklaşık modelden hesaplanan gerilim veya akım ilişkisi</figcaption></figure>
+<ul>
+<li>
+<p><strong>Çizgili uç nereye?</strong><br>
+Cevap: Alt raya.</p>
+</li>
+<li>
+<p><strong>Kenetlemede ne değişir?</strong><br>
+Cevap: DC düzeyi.</p>
+</li>
+<li>
+<p><strong>RC neden büyük olmalı?</strong><br>
+Cevap: Kondansatör kesim sırasında az boşalsın diye.</p>
+</li>
+<li>
+<p><strong>Kondansatörün şarjı neden hızlıdır?</strong><br>
+Cevap: İletimde diyotun etkin direnci yük direncinden küçüktür.</p>
+</li>
+</ul>
+</div><div class="sorular" data-astro-cid-tnjq6fh4><h2 data-astro-cid-tnjq6fh4>Kendini dene</h2><ol data-astro-cid-tnjq6fh4><li class="s" data-astro-cid-tnjq6fh4><span class="sk" data-astro-cid-tnjq6fh4>Çizgili uç nereye?</span><ul data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4>A) Giriş üst ucuna.</li><li data-astro-cid-tnjq6fh4>B) Çıkış üst ucuna.</li><li data-astro-cid-tnjq6fh4>C) Kondansatörün giriş ucuna.</li><li data-astro-cid-tnjq6fh4>D) Alt raya.</li></ul></li><li class="s" data-astro-cid-tnjq6fh4><span class="sk" data-astro-cid-tnjq6fh4>Kenetlemede ne değişir?</span><ul data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4>A) Sinyal frekansı.</li><li data-astro-cid-tnjq6fh4>B) DC düzeyi.</li><li data-astro-cid-tnjq6fh4>C) Tepeden tepeye genlik.</li><li data-astro-cid-tnjq6fh4>D) Dalga periyodu.</li></ul></li><li class="s" data-astro-cid-tnjq6fh4><span class="sk" data-astro-cid-tnjq6fh4>RC neden büyük olmalı?</span><ul data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4>A) Diyot sürekli iletimde kalsın diye.</li><li data-astro-cid-tnjq6fh4>B) Kondansatör her yarıda tamamen boşalsın diye.</li><li data-astro-cid-tnjq6fh4>C) Kondansatör kesim sırasında az boşalsın diye.</li><li data-astro-cid-tnjq6fh4>D) Giriş periyodu uzasın diye.</li></ul></li><li class="s" data-astro-cid-tnjq6fh4><span class="sk" data-astro-cid-tnjq6fh4>Kondansatörün şarjı neden hızlıdır?</span><ul data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4>A) İletimde diyotun etkin direnci yük direncinden küçüktür.</li><li data-astro-cid-tnjq6fh4>B) Yük direnci iletimde sıfıra iner.</li><li data-astro-cid-tnjq6fh4>C) Kondansatör kapasitesi iletimde azalır.</li><li data-astro-cid-tnjq6fh4>D) Diyot ters yönde büyük direnç oluşturur.</li></ul></li></ol></div></section><section class="ders" data-astro-cid-tnjq6fh4><div class="ust" data-astro-cid-tnjq6fh4>Deney 3 · Bölüm 2</div><h1 data-astro-cid-tnjq6fh4>Pozitif kenetleyici</h1><p class="oz" data-astro-cid-tnjq6fh4>Şekil 9b ve kutup kontrolü.</p><div class="metin" data-astro-cid-tnjq6fh4><h2 id="1-pozitif-kenetleyici"><span class="bno">1.</span>Pozitif kenetleyici</h2>
+<figure class="cizim sema"><a href="/dersler/elektronik-laboratuvari/cizim/d3/cizim_clampp.png" target="_blank" rel="noopener"><img src="/dersler/elektronik-laboratuvari/cizim/d3/cizim_clampp.png" alt="Şekil 9b ve kutup kontrolü" loading="lazy" style="width:398px"></a><figcaption>Şekil 9b ve kutup kontrolü</figcaption></figure>
+<ol>
+<li>Negatif kenetleyicide gücü kes ve kondansatörü boşalt.</li>
+<li>Diyodu ters çevir; anot ortak alt hatta, katot çıkışa.</li>
+<li>10 kΩ direnci çıkıştan ortak raya bırak. 2,2 µF elektrolitik kondansatör kullanıyorsan artı ucu çıkışa çevir veya kutupsuz kondansatör kullan.</li>
+<li>CH1 giriş, CH2 çıkış; iki klips jeneratör siyahında. Yaklaşık 1 kHz sinüs ve kare dalgayı DC kuplajda izle.</li>
+</ol>
+<p>Föy Şekil-9b kondansatör artısını girişte çizmiştir. Pozitif kenetleyicide ortalama çıkış girişten daha pozitif olduğundan elektrolitik kondansatörün artısı çıkışta olmalıdır. Föydeki kutup işareti fiziksel davranışla çelişir; kutupsuz 2,2 µF veya artısı çıkışa dönük elektrolitik kullanılabilir (föyde yok, ek bilgi).</p>
+<p>Negatif tepede diyot iletir, alt sınır yaklaşık −0,7 V. Önerilen 5 V tepe sinüs için Vç = Vg + (5 − 0,7) V, üst tepe 5 + 4,3 = 9,3 V. Kare dalgada iki seviye aynı miktarda kayar. Ekran AC kuplajdaysa DC kayma silinir; DC seç. Kenar iğneleri ters toparlanma, yatay kısımdaki eğim ise kondansatörün boşalmasıyla ilişkilidir.</p>
+<h2 id="2-cihaz-ayarları"><span class="bno">2.</span>Cihaz ayarları</h2>
+<figure class="cizim"><a href="/dersler/elektronik-laboratuvari/cizim/d3/cizim_02_02_hesap.png" target="_blank" rel="noopener"><img src="/dersler/elektronik-laboratuvari/cizim/d3/cizim_02_02_hesap.png" alt="Yaklaşık modelden hesaplanan gerilim veya akım ilişkisi" loading="lazy"></a><figcaption>Yaklaşık modelden hesaplanan gerilim veya akım ilişkisi</figcaption></figure>
+<p><strong>Föyde yok, ek bilgi:</strong> Matrix MOS-620CH veya Protek 6502A osiloskopta önce prob anahtarının X1’de olduğunu kontrol et (X10’da okunan ×10 olur), CH1 ve CH2 GND ile sıfırı ayarla, VARIABLE ve SWP. VAR. düğmelerini CAL konumuna getir (kalibrasyon kontrolü için CAL çıkışı kullanılır; ör. Protek’te CAL .5V, tanıtımda 1 kHz / 2 Vpp referansı vurgulanır) <em>(kaynak: 2020-21 lab videosu; lab cihaz fotoğrafı)</em>. VOLTS/DIV ölçeğindeki <code>.1/.2/.5</code> noktalarına dikkat et; ölçek değişince sıfırı GND ile yenile. DC kuplajı seç. Genlik = bölme × VOLTS/DIV. GW GFG-8015G’nin OUTPUT 50Ω çıkışını kullan; frekans = kadran (0,2–2,0) × RANGE Hz, OFFSET sıfır, AMPL (MIN–MAX, PUSH) ve ATT −20 dB kapalı, DUTY (CAL) simetrik; OUTPUT PULSE çıkışı bu deneyde kullanılmaz <em>(kaynak: lab cihaz fotoğrafı)</em>. Önerilen başlangıç 2 V/div ve 0,2 ms/div (1 kHz için); sinyale göre değiştir. İki kanal için Protek 6502A’da ALT veya CHOP, Matrix MOS-620CH’de MODE DUAL seçilir. Tetik titriyorsa TRIG MODE AUTO, SOURCE CH1 (Protek’te INT), LEVEL ile ayarla; NORM yalnız seçili tetik oluşunca tarar. Fark ölçümünde Protek 6502A’da CH2 INVERT + ALT ve CHOP birlikte (ADD); Matrix MOS-620CH’de CH2 INV + MODE ADD kullanılır. X-Y kipi Protek 6502A’da ayrı XY düğmesi, Matrix MOS-620CH’de TIME/DIV en sol (son) konumudur <em>(kaynak: lab cihaz fotoğrafı)</em>. Jeneratör siyahı ve prob klipsleri şebeke üzerinden ortaktır; farklı düğüme klips takılırsa devrenin bir kısmı kısa devre olur.</p>
+<h2 id="3-beklenen-ekran"><span class="bno">3.</span>Beklenen ekran</h2>
+<figure class="cizim"><a href="/dersler/elektronik-laboratuvari/cizim/d3/cizim_clampp_ekran.png" target="_blank" rel="noopener"><img src="/dersler/elektronik-laboratuvari/cizim/d3/cizim_clampp_ekran.png" alt="Hesaplanan giriş ve çıkış" loading="lazy"></a><figcaption>Hesaplanan giriş ve çıkış</figcaption></figure>
+<p>Çıkışın alt tepesi yaklaşık −0,7 V, üst tepesi +9,3 V olur.</p>
+<h2 id="4-kutup-ve-ekran-kontrolü"><span class="bno">4.</span>Kutup ve ekran kontrolü</h2>
+<figure class="cizim"><a href="/dersler/elektronik-laboratuvari/cizim/d3/cizim_02_04_hesap.png" target="_blank" rel="noopener"><img src="/dersler/elektronik-laboratuvari/cizim/d3/cizim_02_04_hesap.png" alt="Yaklaşık modelden hesaplanan gerilim veya akım ilişkisi" loading="lazy"></a><figcaption>Yaklaşık modelden hesaplanan gerilim veya akım ilişkisi</figcaption></figure>
+<p>Kondansatörün çıkış tarafı girişe göre yaklaşık 4,3 V daha pozitiftir. Ters kutuplu elektrolitik kondansatörün yalıtkan oksit tabakası zarar görebilir. Önerilen CH2 ölçeği 5 V/bölmedir; 9,3 V tepe sıfırın 1,86 bölme üstüne gelir. Çıkış sinüsünün tepeden tepeye değeri yaklaşık 10 V kalır. Direnç küçülürse dalga biçiminde eğilme artar.</p>
+<h2 id="5-sınavda-sorulabilecekler"><span class="bno">5.</span>Sınavda sorulabilecekler</h2>
+<figure class="cizim"><a href="/dersler/elektronik-laboratuvari/cizim/d3/cizim_02_05_hesap.png" target="_blank" rel="noopener"><img src="/dersler/elektronik-laboratuvari/cizim/d3/cizim_02_05_hesap.png" alt="Yaklaşık modelden hesaplanan gerilim veya akım ilişkisi" loading="lazy"></a><figcaption>Yaklaşık modelden hesaplanan gerilim veya akım ilişkisi</figcaption></figure>
+<ul>
+<li>
+<p><strong>Pozitif kenetleyicide katot nerede?</strong><br>
+Cevap: Çıkışta.</p>
+</li>
+<li>
+<p><strong>Alt tepe yaklaşık kaçtır?</strong><br>
+Cevap: −0,7 V.</p>
+</li>
+<li>
+<p><strong>AC kuplaj neden hatalı?</strong><br>
+Cevap: DC seviye kaymasını siler.</p>
+</li>
+<li>
+<p><strong>Pozitif kenetleyicide kondansatörün artısı neden çıkıştadır?</strong><br>
+Cevap: Çıkışın ortalama gerilimi girişten daha yüksektir.</p>
+</li>
+</ul>
+</div><div class="sorular" data-astro-cid-tnjq6fh4><h2 data-astro-cid-tnjq6fh4>Kendini dene</h2><ol data-astro-cid-tnjq6fh4><li class="s" data-astro-cid-tnjq6fh4><span class="sk" data-astro-cid-tnjq6fh4>Pozitif kenetleyicide katot nerede?</span><ul data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4>A) Çıkışta.</li><li data-astro-cid-tnjq6fh4>B) Girişte.</li><li data-astro-cid-tnjq6fh4>C) Alt rayda.</li><li data-astro-cid-tnjq6fh4>D) Yük direncinin alt ucuna seri olarak.</li></ul></li><li class="s" data-astro-cid-tnjq6fh4><span class="sk" data-astro-cid-tnjq6fh4>Alt tepe yaklaşık kaçtır?</span><ul data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4>A) −0,7 V.</li><li data-astro-cid-tnjq6fh4>B) +0,7 V.</li><li data-astro-cid-tnjq6fh4>C) −5 V.</li><li data-astro-cid-tnjq6fh4>D) −9,3 V.</li></ul></li><li class="s" data-astro-cid-tnjq6fh4><span class="sk" data-astro-cid-tnjq6fh4>AC kuplaj neden hatalı?</span><ul data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4>A) Genliği iki katına çıkarır.</li><li data-astro-cid-tnjq6fh4>B) Frekansı yarıya düşürür.</li><li data-astro-cid-tnjq6fh4>C) DC seviye kaymasını siler.</li><li data-astro-cid-tnjq6fh4>D) Diyotun yönünü tersine çevirir.</li></ul></li><li class="s" data-astro-cid-tnjq6fh4><span class="sk" data-astro-cid-tnjq6fh4>Pozitif kenetleyicide kondansatörün artısı neden çıkıştadır?</span><ul data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4>A) Girişin ortalama gerilimi daha yüksektir.</li><li data-astro-cid-tnjq6fh4>B) Çıkışın ortalama gerilimi girişten daha yüksektir.</li><li data-astro-cid-tnjq6fh4>C) Diyotun katodu her zaman negatiftir.</li><li data-astro-cid-tnjq6fh4>D) Kondansatör sadece ters gerilimle şarj olur.</li></ul></li></ol></div></section><section class="ders" data-astro-cid-tnjq6fh4><div class="ust" data-astro-cid-tnjq6fh4>Deney 3 · Bölüm 3</div><h1 data-astro-cid-tnjq6fh4>Gerilim katlayıcı</h1><p class="oz" data-astro-cid-tnjq6fh4>Şekil 8 ve 10.</p><div class="metin" data-astro-cid-tnjq6fh4><h2 id="1-gerilim-katlayıcı"><span class="bno">1.</span>Gerilim katlayıcı</h2>
+<figure class="cizim sema"><a href="/dersler/elektronik-laboratuvari/cizim/d3/cizim_double.png" target="_blank" rel="noopener"><img src="/dersler/elektronik-laboratuvari/cizim/d3/cizim_double.png" alt="Şekil 8 ve 10" loading="lazy" style="width:441px"></a><figcaption>Şekil 8 ve 10</figcaption></figure>
+<ol>
+<li>Düğümleri giriş G, orta toprak O, üst çıkış P, alt çıkış M olarak ayır.</li>
+<li>Üst diyot anodu G, katodu P; alt diyot anodu M, katodu G.</li>
+<li>Üst 10 µF kondansatör artısı P, eksisi O; alt 10 µF artısı O, eksisi M.</li>
+<li>Jeneratör kırmızı G, siyah O. Föy 5 V tepe sinüs ister. Frekans belirtilmemiştir; önerilen başlangıç 1 kHz’tir. Yük direnci yoktur.</li>
+<li>CH1 P, CH2 M; iki klips O’da. DC kuplajda iki düz çizgi gör. Çıkış P − M olarak hesaplanır.</li>
+</ol>
+<p>Pozitif yarıda D1 iletir, C1 dolar, D2 kesimdedir. Negatif yarıda D2 iletir, C2 dolar; D1 kesimdedir ve C1 gerilimini tutar. İdeal iki kondansatör toplamı 2 × 5 = 10 V; gerçek yaklaşımda CH1 ≈ +4,3 V ve CH2 ≈ −4,3 V, fark 4,3 − (−4,3) = 8,6 V. Sinüs ile düz çizgiyi aynı anda görmek girişe yanlış prob takıldığını gösterir. Yük akımı çekilirse kondansatörler boşalır, gerilim düşer ve dalgalanma oluşur. Elektrolitik kutuplarına dikkat et.</p>
+<h2 id="2-beklenen-ekran"><span class="bno">2.</span>Beklenen ekran</h2>
+<figure class="cizim"><a href="/dersler/elektronik-laboratuvari/cizim/d3/cizim_double_ekran.png" target="_blank" rel="noopener"><img src="/dersler/elektronik-laboratuvari/cizim/d3/cizim_double_ekran.png" alt="Hesaplanan giriş ve çıkış" loading="lazy"></a><figcaption>Hesaplanan giriş ve çıkış</figcaption></figure>
+<p>5 V tepe girişte iki kondansatör arasındaki toplam çıkış yaklaşık 8,6 V olur.</p>
+<h2 id="3-ölçüm-ve-boşalma"><span class="bno">3.</span>Ölçüm ve boşalma</h2>
+<figure class="cizim"><a href="/dersler/elektronik-laboratuvari/cizim/d3/cizim_03_03_hesap.png" target="_blank" rel="noopener"><img src="/dersler/elektronik-laboratuvari/cizim/d3/cizim_03_03_hesap.png" alt="Yaklaşık modelden hesaplanan gerilim veya akım ilişkisi" loading="lazy"></a><figcaption>Yaklaşık modelden hesaplanan gerilim veya akım ilişkisi</figcaption></figure>
+<p>Önerilen DC kuplaj, iki kanalda 2 V/bölme ve 0,2 ms/bölmedir. +4,3 V ve −4,3 V çizgileri sıfırdan 2,15 bölme uzaklaşır. İki çizgi arasındaki fark 4,3 bölme × 2 V/bölme = 8,6 V olur. Sızıntı, kondansatör toleransı ve ölçü aletinin sonlu giriş direnci düzeyleri azaltabilir. Enerjiyi kesince her kondansatörü direnç üzerinden ayrı ayrı boşalt.</p>
+<h2 id="4-sınavda-sorulabilecekler"><span class="bno">4.</span>Sınavda sorulabilecekler</h2>
+<figure class="cizim"><a href="/dersler/elektronik-laboratuvari/cizim/d3/cizim_03_04_hesap.png" target="_blank" rel="noopener"><img src="/dersler/elektronik-laboratuvari/cizim/d3/cizim_03_04_hesap.png" alt="Yaklaşık modelden hesaplanan gerilim veya akım ilişkisi" loading="lazy"></a><figcaption>Yaklaşık modelden hesaplanan gerilim veya akım ilişkisi</figcaption></figure>
+<ul>
+<li>
+<p><strong>Ortak toprak hangi düğüm?</strong><br>
+Cevap: İki kondansatörün orta birleşimi.</p>
+</li>
+<li>
+<p><strong>Alt kondansatör artısı nereye?</strong><br>
+Cevap: Orta düğüme.</p>
+</li>
+<li>
+<p><strong>5 V girişte toplam yaklaşık kaç?</strong><br>
+Cevap: 8,6 V.</p>
+</li>
+<li>
+<p><strong>Katlayıcıda yük bağlanınca niçin gerilim düşer?</strong><br>
+Cevap: Kondansatörler yük akımı nedeniyle depoladıkları yükü kaybeder.</p>
+</li>
+</ul>
+</div><div class="sorular" data-astro-cid-tnjq6fh4><h2 data-astro-cid-tnjq6fh4>Kendini dene</h2><ol data-astro-cid-tnjq6fh4><li class="s" data-astro-cid-tnjq6fh4><span class="sk" data-astro-cid-tnjq6fh4>Ortak toprak hangi düğüm?</span><ul data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4>A) Üst kondansatörün pozitif ucu.</li><li data-astro-cid-tnjq6fh4>B) İki kondansatörün orta birleşimi.</li><li data-astro-cid-tnjq6fh4>C) Alt kondansatörün negatif ucu.</li><li data-astro-cid-tnjq6fh4>D) İki diyotun ortak giriş ucu.</li></ul></li><li class="s" data-astro-cid-tnjq6fh4><span class="sk" data-astro-cid-tnjq6fh4>Alt kondansatör artısı nereye?</span><ul data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4>A) Alt çıkış ucuna.</li><li data-astro-cid-tnjq6fh4>B) Üst çıkış ucuna.</li><li data-astro-cid-tnjq6fh4>C) Jeneratörün kırmızı ucuna.</li><li data-astro-cid-tnjq6fh4>D) Orta düğüme.</li></ul></li><li class="s" data-astro-cid-tnjq6fh4><span class="sk" data-astro-cid-tnjq6fh4>5 V girişte toplam yaklaşık kaç?</span><ul data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4>A) 10 V.</li><li data-astro-cid-tnjq6fh4>B) 4,3 V.</li><li data-astro-cid-tnjq6fh4>C) 8,6 V.</li><li data-astro-cid-tnjq6fh4>D) 9,3 V.</li></ul></li><li class="s" data-astro-cid-tnjq6fh4><span class="sk" data-astro-cid-tnjq6fh4>Katlayıcıda yük bağlanınca niçin gerilim düşer?</span><ul data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4>A) Kondansatörler yük akımı nedeniyle depoladıkları yükü kaybeder.</li><li data-astro-cid-tnjq6fh4>B) Diyotların kırılma gerilimi artar.</li><li data-astro-cid-tnjq6fh4>C) Yük giriş frekansını ikiye böler.</li><li data-astro-cid-tnjq6fh4>D) Kondansatörlerin kapasitesi aniden artar.</li></ul></li></ol></div></section><section class="ders" data-astro-cid-tnjq6fh4><div class="ust" data-astro-cid-tnjq6fh4>Deney 3 · Bölüm 4</div><h1 data-astro-cid-tnjq6fh4>Kenetleme ve katlamayı karşılaştır</h1><p class="oz" data-astro-cid-tnjq6fh4>Zaman sabitinin dalga biçimine etkisini hesapla.</p><div class="metin" data-astro-cid-tnjq6fh4><h2 id="1-kenetleme-ve-katlamayı-karşılaştır"><span class="bno">1.</span>Kenetleme ve katlamayı karşılaştır</h2>
+<figure class="cizim"><a href="/dersler/elektronik-laboratuvari/cizim/d3/cizim_04_01_hesap.png" target="_blank" rel="noopener"><img src="/dersler/elektronik-laboratuvari/cizim/d3/cizim_04_01_hesap.png" alt="Yaklaşık modelden hesaplanan gerilim veya akım ilişkisi" loading="lazy"></a><figcaption>Yaklaşık modelden hesaplanan gerilim veya akım ilişkisi</figcaption></figure>
+<p>Kenetleyici girişin DC düzeyini değiştirirken tepe-tepe genliğini yaklaşık korur. Katlayıcı iki kondansatörün gerilimini toplar. Her iki devrede de diyot bir yarı periyotta hızlı şarj yolu sağlar, diğerinde depolanmış yükün kaybolmasını önler.</p>
+<p>10 kΩ ve 2,2 µF için RC = 22 ms. 1 kHz frekansta T = 1 ms olduğundan T/RC = 1/22 ≈ 0,0455 çıkar. Tam periyot boşalmasında gerilim oranı exp(−1/22) ≈ 0,956 olur. Yaklaşık %4,4 kayıp oluşabilir; 100 Hz’e düşüldüğünde T = 10 ms ve oran exp(−10/22) ≈ 0,635 olur. Bu durumda çıkış daha fazla eğilir.</p>
+<p>Kurarken jeneratörü bağlantıdan önce ayarla ve kapat. Kondansatörlerin artı uçlarını devrenin beklenen DC potansiyellerine göre yerleştir. Osiloskopta DC kuplaj kullan. Katlayıcıda iki kondansatörün orta birleşimi ortak topraktır.</p>
+<h2 id="2-sınavda-sorulabilecekler"><span class="bno">2.</span>Sınavda sorulabilecekler</h2>
+<figure class="cizim"><a href="/dersler/elektronik-laboratuvari/cizim/d3/cizim_04_02_hesap.png" target="_blank" rel="noopener"><img src="/dersler/elektronik-laboratuvari/cizim/d3/cizim_04_02_hesap.png" alt="Yaklaşık modelden hesaplanan gerilim veya akım ilişkisi" loading="lazy"></a><figcaption>Yaklaşık modelden hesaplanan gerilim veya akım ilişkisi</figcaption></figure>
+<ul>
+<li>
+<p><strong>Kenetleyicinin zaman sabiti neden periyottan büyük seçilir?</strong><br>
+Cevap: Kondansatör kesim süresinde gerilimini büyük ölçüde korusun diye.</p>
+</li>
+<li>
+<p><strong>Frekans düşerse RC sabitken eğilme nasıl değişir?</strong><br>
+Cevap: Boşalma süresi uzar ve eğilme artar.</p>
+</li>
+<li>
+<p><strong>Katlayıcı gerilimi hangi fiziksel etkiyle oluşturur?</strong><br>
+Cevap: İki kondansatörde depolanan potansiyel farkların toplamıyla.</p>
+</li>
+<li>
+<p><strong>AC kuplaj kenetleyicide hangi bilgiyi kaybettirir?</strong><br>
+Cevap: Sinyalin DC düzeyini.</p>
+</li>
+</ul>
+</div><div class="sorular" data-astro-cid-tnjq6fh4><h2 data-astro-cid-tnjq6fh4>Kendini dene</h2><ol data-astro-cid-tnjq6fh4><li class="s" data-astro-cid-tnjq6fh4><span class="sk" data-astro-cid-tnjq6fh4>Kenetleyicinin zaman sabiti neden periyottan büyük seçilir?</span><ul data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4>A) Kondansatör kesim süresinde gerilimini büyük ölçüde korusun diye.</li><li data-astro-cid-tnjq6fh4>B) Kondansatör her periyotta tamamen boşalsın diye.</li><li data-astro-cid-tnjq6fh4>C) Diyot her iki yarıda sürekli iletsin diye.</li><li data-astro-cid-tnjq6fh4>D) Sinyalin frekansı yükselsin diye.</li></ul></li><li class="s" data-astro-cid-tnjq6fh4><span class="sk" data-astro-cid-tnjq6fh4>Frekans düşerse RC sabitken eğilme nasıl değişir?</span><ul data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4>A) Boşalma süresi kısalır ve eğilme azalır.</li><li data-astro-cid-tnjq6fh4>B) RC küçülür ve eğilme değişmez.</li><li data-astro-cid-tnjq6fh4>C) Boşalma süresi uzar ve eğilme azalır.</li><li data-astro-cid-tnjq6fh4>D) Boşalma süresi uzar ve eğilme artar.</li></ul></li><li class="s" data-astro-cid-tnjq6fh4><span class="sk" data-astro-cid-tnjq6fh4>Katlayıcı gerilimi hangi fiziksel etkiyle oluşturur?</span><ul data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4>A) Diyotların ters kırılma gerilimlerinin toplamıyla.</li><li data-astro-cid-tnjq6fh4>B) İki kondansatörde depolanan potansiyel farkların toplamıyla.</li><li data-astro-cid-tnjq6fh4>C) Dirençlerdeki gerilim düşümlerinin farkıyla.</li><li data-astro-cid-tnjq6fh4>D) Giriş frekansının iki katına çıkmasıyla.</li></ul></li><li class="s" data-astro-cid-tnjq6fh4><span class="sk" data-astro-cid-tnjq6fh4>AC kuplaj kenetleyicide hangi bilgiyi kaybettirir?</span><ul data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4>A) Sinyalin periyodunu.</li><li data-astro-cid-tnjq6fh4>B) Sinyalin DC düzeyini.</li><li data-astro-cid-tnjq6fh4>C) Sinyalin tepeden tepeye değerini.</li><li data-astro-cid-tnjq6fh4>D) Sinyalin frekansını.</li></ul></li></ol></div></section><section class="anahtar metin" data-astro-cid-tnjq6fh4><h1 style="font:800 22pt/1.1 var(--yazi)" data-astro-cid-tnjq6fh4>Cevap anahtarı ve açıklamalar</h1><div data-astro-cid-tnjq6fh4><h2 data-astro-cid-tnjq6fh4>Bölüm 1: Negatif kenetleyici</h2><ol data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4><strong data-astro-cid-tnjq6fh4>D)</strong> Alt raya.. Negatif kenetleyicide katot alt rayda olduğundan pozitif tepe sınırlandırılır.</li><li data-astro-cid-tnjq6fh4><strong data-astro-cid-tnjq6fh4>B)</strong> DC düzeyi.. Kondansatörde depolanan gerilim girişin ortalama seviyesini kaydırır.</li><li data-astro-cid-tnjq6fh4><strong data-astro-cid-tnjq6fh4>C)</strong> Kondansatör kesim sırasında az boşalsın diye.. RC zaman sabiti büyükse diyot kesimdeyken kondansatör gerilimindeki kayıp küçük olur.</li><li data-astro-cid-tnjq6fh4><strong data-astro-cid-tnjq6fh4>A)</strong> İletimde diyotun etkin direnci yük direncinden küçüktür.. İletim yolundaki küçük etkin direnç şarj zaman sabitini küçültür.</li></ol></div><div data-astro-cid-tnjq6fh4><h2 data-astro-cid-tnjq6fh4>Bölüm 2: Pozitif kenetleyici</h2><ol data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4><strong data-astro-cid-tnjq6fh4>A)</strong> Çıkışta.. Katot çıkıştadır ve çıkış negatif olduğunda diyot iletime geçer.</li><li data-astro-cid-tnjq6fh4><strong data-astro-cid-tnjq6fh4>A)</strong> −0,7 V.. Diyot negatif tepeyi yaklaşık bir ileri düşüm altında sınırlar.</li><li data-astro-cid-tnjq6fh4><strong data-astro-cid-tnjq6fh4>C)</strong> DC seviye kaymasını siler.. AC kuplaj sabit gerilim bileşenini kaldırarak kenetleme kaynaklı kaymayı görünmez yapar.</li><li data-astro-cid-tnjq6fh4><strong data-astro-cid-tnjq6fh4>B)</strong> Çıkışın ortalama gerilimi girişten daha yüksektir.. Pozitif kenetleme çıkışı yukarı kaydırdığından çıkış tarafı daha yüksek ortalama potansiyeldedir.</li></ol></div><div data-astro-cid-tnjq6fh4><h2 data-astro-cid-tnjq6fh4>Bölüm 3: Gerilim katlayıcı</h2><ol data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4><strong data-astro-cid-tnjq6fh4>B)</strong> İki kondansatörün orta birleşimi.. İki kondansatörün birleşimi jeneratörün siyah ucuyla ortaktır.</li><li data-astro-cid-tnjq6fh4><strong data-astro-cid-tnjq6fh4>D)</strong> Orta düğüme.. Alt kondansatörün pozitif ucu ortak orta düğümdedir ve alt çıkış negatiftir.</li><li data-astro-cid-tnjq6fh4><strong data-astro-cid-tnjq6fh4>C)</strong> 8,6 V.. Her kondansatör yaklaşık 5 − 0,7 V değerine şarj olur ve iki gerilim toplanır.</li><li data-astro-cid-tnjq6fh4><strong data-astro-cid-tnjq6fh4>A)</strong> Kondansatörler yük akımı nedeniyle depoladıkları yükü kaybeder.. Yük akımı depolanan yükü tüketir ve yenileme aralarında kondansatör gerilimleri düşer.</li></ol></div><div data-astro-cid-tnjq6fh4><h2 data-astro-cid-tnjq6fh4>Bölüm 4: Kenetleme ve katlamayı karşılaştır</h2><ol data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4><strong data-astro-cid-tnjq6fh4>A)</strong> Kondansatör kesim süresinde gerilimini büyük ölçüde korusun diye.. RC periyoda göre büyük olduğunda diyot kesimdeyken gerilim kaybı küçük olur.</li><li data-astro-cid-tnjq6fh4><strong data-astro-cid-tnjq6fh4>D)</strong> Boşalma süresi uzar ve eğilme artar.. Daha düşük frekansta kondansatörün boşalması için daha uzun süre vardır.</li><li data-astro-cid-tnjq6fh4><strong data-astro-cid-tnjq6fh4>B)</strong> İki kondansatörde depolanan potansiyel farkların toplamıyla.. Zıt yarı periyotlarda şarj edilen kondansatörlerin gerilimleri seri çıkışta toplanır.</li><li data-astro-cid-tnjq6fh4><strong data-astro-cid-tnjq6fh4>B)</strong> Sinyalin DC düzeyini.. AC kuplaj ortalama gerilimi kaldırdığı için DC kaymanın büyüklüğü görülemez.</li></ol></div></section></body></html>
