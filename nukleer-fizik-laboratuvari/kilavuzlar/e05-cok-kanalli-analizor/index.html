@@ -1,0 +1,179 @@
+<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow"><meta name="description" content="Her darbenin yüksekliğini ölçüp ilgili kanala bir sayım ekleyerek spektrumu oluşturan modül."><title>Kılavuz · Çok kanallı analizör (MCA) · Nükleer Fizik Laboratuvarı</title><link rel="stylesheet" href="/nukleer-fizik-laboratuvari/_astro/yazi.SN_6mmTx.css"><link rel="stylesheet" href="/nukleer-fizik-laboratuvari/_astro/Sayfa.yapDw-Qb.css"></head><body><svg class="gizli-svg" aria-hidden="true"><defs><filter id="el" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".022" numOctaves="2" seed="7"></feTurbulence><feDisplacementMap in="SourceGraphic" scale="3.2" xChannelSelector="R" yChannelSelector="G"></feDisplacementMap></filter><filter id="el2" x="-3%" y="-10%" width="106%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".03" numOctaves="1" seed="3"></feTurbulence><feDisplacementMap in="SourceGraphic" scale="1.6" xChannelSelector="R" yChannelSelector="G"></feDisplacementMap></filter></defs></svg><nav class="site-serit" aria-label="Fizik siteleri"><div><a href="/">Dersler</a><a href="/elektronik-laboratuvari/">Elektronik Lab</a><a href="/optik-laboratuvari/">Optik Lab</a><a href="/nukleer-fizik-laboratuvari/" aria-current="true">Nükleer Lab</a><a href="/devre-simulatoru/">Devre Simülatörü</a></div></nav><header class="bas"><a class="ad" href="/nukleer-fizik-laboratuvari/">Nükleer Fizik Laboratuvarı<small>Akdeniz Üniversitesi</small></a><nav aria-label="Ana menü"><a href="/nukleer-fizik-laboratuvari/laboratuvar/">Laboratuvarı gez</a><a href="/nukleer-fizik-laboratuvari/dersler/">Öğren</a><a href="/nukleer-fizik-laboratuvari/olcum/">Ölçüm yap</a><a href="/nukleer-fizik-laboratuvari/gorevler/">Görevler</a><a href="/nukleer-fizik-laboratuvari/basvuru/" aria-current="page">Başvuru</a></nav><span class="soz" title="Sözlük yakında">Sözlükte ara…</span></header><main><div class="ders-bas"><div class="ust">Kılavuz · Ölçüm zinciri · E05 · ORTEC 927 ASPEC · 12 dk · taslak</div><h1>Çok kanallı analizör (MCA)</h1><p>Her darbenin yüksekliğini ölçüp ilgili kanala bir sayım ekleyerek spektrumu oluşturan modül.</p></div><div class="yayma cer kalin"><article class="sayfa metin"><div class="ust"><span>Çok kanallı analizör (MCA)</span><span>s. 1</span></div><h2 id="bu-kılavuzda">Bu kılavuzda</h2>
+<ul>
+<li>MCA ne yapar? Darbe yüksekliği, kanal, spektrum</li>
+<li>Ön panel</li>
+<li>Adım adım kullanım (MAESTRO ile birlikte)</li>
+<li>Zarar vermemek için</li>
+<li>Ölçümü okumak</li>
+</ul>
+<p>Bu kılavuz, TRIUMF, NISER ve Virginia föylerine ve laboratuvar fotoğraflarına dayanıyor. ORTEC 927 ASPEC’in kendi kılavuzu henüz elimizde yok; cihaza özel ayarlar kutularla işaretlendi. <strong>MAESTRO yazılımının ayrıntıları ayrı bir kılavuzdadır</strong>; burada yalnız MCA ile ilişkisi anlatılıyor.</p></article><article class="sayfa metin"><div class="ust"><span>Çok kanallı analizör (MCA)</span><span>s. 2</span></div><h2 id="1-bu-cihaz-ne-yapar"><span class="bno">1.</span>Bu cihaz ne yapar?</h2>
+<p>Yükseltecin çıkardığı her darbe, bir gama ışınının dedektöre bıraktığı enerjiyi temsil eder. <strong>Çok kanallı analizör</strong> (MCA, <em>multi-channel analyzer</em>) bu darbelerin <strong>yüksekliğini</strong> ölçer, onları yüksekliklerine göre sıralar ve sayar. Sonuç, yatay eksende enerji (daha doğrusu kanal), dikey eksende sayım olan bir grafiktir: <strong>spektrum</strong>.</p>
+<p>ORTEC 927 ASPEC, NIM kasasına takılan bir MCA’dır ve bilgisayardaki <strong>MAESTRO</strong> yazılımıyla birlikte kullanılır. Modül darbeleri sayar ve ölçer; bilgisayar spektrumu gösterir, kaydeder ve analiz eder. Fotoğrafta iki ADC girişi (ADC 1 ve ADC 2) görülüyor; her birinde INPUT ve GATE var [4]. Yayınlarda bu sistem “MAESTRO32” ile anılıyor [4].</p></article></div><div class="yayma cer kalin"><article class="sayfa metin"><div class="ust"><span>Çok kanallı analizör (MCA)</span><span>s. 3</span></div><h2 id="2-i̇çinde-ne-oluyor"><span class="bno">2.</span>İçinde ne oluyor?</h2>
+<h3 id="darbe-yüksekliği-kanal-spektrum">Darbe yüksekliği, kanal, spektrum</h3>
+<p>TRIUMF föyünün özeti şöyle: MCA olayları gerçek zamanlı olarak sayar ve belirli bir özelliğine göre sınıflar. Burada özellik <strong>darbe yüksekliğidir</strong>; darbe yüksekliği, gelen ışının enerjisiyle orantılıdır. Bu darbeler bir <strong>analog-sayısal dönüştürücü</strong> (ADC) ile bir <strong>kanal numarasına</strong> çevrilir. Her kanal, gerilimin dar bir aralığını temsil eder; bu aralıkların her birine “kutu” ya da “kanal” denir [1, s. 4]. NISER föyü de aynı fikri anlatır: ADC, yükseltecin analog sinyalini MCA’ya kaydedilebilecek sayısal bir değere çevirir [2, s. 7].</p>
+<p>Benzetme: Bir sınavın notlarını 0–10, 10–20, … diye kutulara atıp her kutuda kaç öğrenci olduğunu sayıyorsun. Kutular kanal, öğrenci sayısı sayım. Darbelerin yüksekliği de notlar gibi bir kutuya düşer. Çok sayıda darbe toplandığında, aynı enerjili gama ışınları aynı kutuya yığılır ve <strong>tepe</strong> (pik) oluşur.</p>
+<p>Kanalların hepsini enerji sırasıyla dizince spektrum çıkar [1, s. 4]. Bu spektrum başlangıçta <strong>kalibre değildir</strong>: yatay eksen enerji değil kanal numarasıdır. Enerji ekseni için enerjisi bilinen kaynaklarla kalibrasyon gerekir [1, s. 4]. Virginia föyü de aynı yöntemi izler: iki bilinen tepenin kanalını girerek doğrusal bir kalibrasyon yapılır [3, s. 14–15]. Kazanç ve ofset kavramları bu doğrusal kalibrasyondan gelir (bir doğrunun eğimi ve başlangıç değeri).</p>
+<h3 id="ölü-zaman">Ölü zaman</h3>
+<p>MCA bir darbeyi ölçerken yeni bir darbeyi alamaz. Bu süreye <strong>ölü zaman</strong> denir. <strong>Gerçek zaman</strong>, saatin geçtiği süredir; <strong>canlı zaman</strong> ise MCA’nın darbe kabul edebildiği süredir. İkisi arasında ilişki: canlı zaman = gerçek zaman − ölü zaman [1, s. 7]. Sayım hızı yükseldikçe ölü zaman büyür; MAESTRO’da canlı zamanı izlemek bu yüzden önemlidir.</p>
+<blockquote>
+<p><strong>ORTEC kılavuzu bekleniyor.</strong> Bu bölümün ayrıntıları (927’deki ADC’nin çözünürlüğü, en fazla kaç kanal, dönüştürme süresi, ölü zaman düzeltmesi, kazanç ve ofset ayar aralıkları, GATE işlevi) üreticinin kılavuzu indirilince eklenecek.</p>
+</blockquote></article><article class="sayfa metin"><div class="ust"><span>Çok kanallı analizör (MCA)</span><span>s. 4</span></div><h2 id="3-cihazı-tanı-düğmeler-ve-bağlantılar"><span class="bno">3.</span>Cihazı tanı: düğmeler ve bağlantılar</h2>
+<p>Fotoğraftan okunan ön panel [4]:</p>
+<table>
+<thead>
+<tr>
+<th>Parça</th>
+<th>Ne işe yarar?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ADC 1 INPUT</td>
+<td>Birinci ADC’nin sinyal girişi: yükseltecin AMP çıkışı buraya bağlanır</td>
+</tr>
+<tr>
+<td>ADC 1 GATE</td>
+<td>Birinci ADC’nin kapı girişi: sinyal ancak kapı onay verirse ölçülür (ayrıntı kılavuzda)</td>
+</tr>
+<tr>
+<td>ADC 2 INPUT / GATE</td>
+<td>İkinci ADC için aynı bağlantılar (kullanılıyorsa)</td>
+</tr>
+<tr>
+<td>Bilgisayar bağlantı yuvası</td>
+<td>Bilgisayarla iletişim; yeri ve tipi sahada doğrulanacak (fotoğrafta okunmadı)</td>
+</tr>
+<tr>
+<td>Göstergeler</td>
+<td>Modülün çalışma durumu; anlamları ORTEC kılavuzunda</td>
+</tr>
+</tbody>
+</table>
+<p>Bu laboratuvardaki modül NIM kasasının ortasında, 480 darbe üretecinin solunda durur [4].</p>
+<blockquote>
+<p><strong>ORTEC kılavuzu bekleniyor.</strong> Bu bölümün ayrıntıları (927 ASPEC’in ön ve arka panelindeki tüm konnektörler, gösterge lambaları, GATE’in çalışma modları, bilgisayar bağlantı tipi) üreticinin kılavuzu indirilince eklenecek. MAESTRO’dan yapılan ayarlar da ayrı kılavuzda anlatılacak.</p>
+</blockquote></article></div><div class="yayma cer kalin"><article class="sayfa metin"><div class="ust"><span>Çok kanallı analizör (MCA)</span><span>s. 5</span></div><h2 id="4-ölçüm-zincirindeki-yeri"><span class="bno">4.</span>Ölçüm zincirindeki yeri</h2>
+<figure class="zincir" aria-label="Ölçüm zinciri şeması"><div class="z-bas">Sinyalin yolu</div><div class="z-ana"><div class="z-kutu"><b>Dedektör</b><small>HPGe</small></div><span class="z-ok" aria-hidden="true">→</span><div class="z-kutu"><b>Ön yükselteç</b><small>dedektörle birlikte</small></div><span class="z-ok" aria-hidden="true">→</span><div class="z-kutu"><b>Yükselteç</b><small>ORTEC 490B</small></div><span class="z-ok" aria-hidden="true">→</span><div class="z-kutu burada"><i>buradasın</i><b>MCA</b><small>ORTEC 927</small></div><span class="z-ok" aria-hidden="true">→</span><div class="z-kutu"><b>Bilgisayar</b><small>MAESTRO</small></div></div><div class="z-bas">Yan kollar</div><ul class="z-yan"><li class=""><b>Yüksek gerilim · 659</b><span>dedektöre çalışma gerilimini verir</span></li><li class=""><b>Ön yükselteç beslemesi · 4003</b><span>ön yükseltece güç verir</span></li><li class=""><b>Darbe üreteci · 480</b><span>sınama için ön yükseltecin test girişine darbe verir</span></li><li class=""><b>NIM kasası · 4001C</b><span>NIM modüllerinin hepsine elektrik verir</span></li><li class=""><b>Osiloskop</b><span>ön yükselteç ve yükselteç çıkışlarındaki darbelere bakar</span></li><li class=""><b>Dijital yol · CAEN V1725D</b><span>ön yükselteç çıkışını doğrudan sayısallaştırıp bilgisayara yollar</span></li></ul></figure>
+<p>MCA’nın girişi yükseltecin AMP çıkışından gelir. MCA’dan bilgisayara giden bağlantı spektrum verisini taşır; MAESTRO ölçümü başlatır, durdurur, kalibre eder ve spektrumu kaydeder.</p></article><article class="sayfa metin"><div class="ust"><span>Çok kanallı analizör (MCA)</span><span>s. 6</span></div><h2 id="5-adım-adım-kullanım"><span class="bno">5.</span>Adım adım kullanım</h2>
+<blockquote>
+<p>Bu adımlar genel yöntemdir. <strong>Sahada doğrulanacak:</strong> kablolar, MAESTRO ayarları ve bilgisayar bağlantısı; ASPEC’e özgü adımlar ORTEC kılavuzu gelince eklenecek.</p>
+</blockquote>
+<ol>
+<li>NIM kasası açık; MCA’nın kasada tam oturduğunu kontrol et. Modül, bilgisayara kabloyla bağlı olmalı.</li>
+<li>Yükseltecin <strong>AMP çıkışının</strong> MCA’nın <strong>ADC 1 INPUT</strong> girişine bağlı olduğunu gözle doğrula. Kabloyu <strong>kasa kapalıyken</strong> tak ya da çıkar.</li>
+<li>Dedektöre yüksek gerilimin verilmiş, taban çizgisinin sakinleşmiş olduğundan emin ol (E03). MCA tek başına dedektörü çalıştırmaz.</li>
+<li>Bilgisayarda MAESTRO’yu aç; modülü seç (menü adları ve ayrıntılar MAESTRO kılavuzunda).</li>
+<li>Bir kaynak konup spektrumda tepe görene kadar kısa bir ölçüm al.</li>
+<li><strong>Kazancı</strong> (yükseltecin kazancı) öyle ayarla ki bütün ilgi duyduğun tepeler spektrumun içinde kalsın ve üst ucu aşmasın. Virginia föyü örnek olarak, 662 keV’lik Cs-137 tepesinin yaklaşık 500. kanala gelmesini hedefler [3, s. 14]. Bu, o föyün düzeneğine aittir; laboratuvarın hedefi farklı olabilir.</li>
+<li>İki ya da daha fazla bilinen tepeyle <strong>enerji kalibrasyonu</strong> yap [3, s. 14–15].</li>
+<li>Ölçümü başlat. <strong>Canlı zamanı</strong> izle; ölçüm süresini canlı zamanla tanımla.</li>
+<li>Ölçüm bitince spektrumu kaydet. Dosya biçimlerinden en basiti, metin tabanlı <code>.spe</code> biçimidir [1, s. 5].</li>
+</ol></article></div><div class="yayma cer kalin"><article class="sayfa metin"><div class="ust"><span>Çok kanallı analizör (MCA)</span><span>s. 7</span></div><h2 id="6-cihaza-zarar-vermemek-için"><span class="bno">6.</span>Cihaza zarar vermemek için</h2>
+<ul>
+<li>MCA’ya yükseltecin izin verilen girişten fazla genlikli sinyal verme; sınır ORTEC kılavuzunda yazılı olacak.</li>
+<li>GATE girişine neyin bağlanacağı bilinmeden kablo takma.</li>
+<li>Kasa açıkken modülü takıp çıkarma (bkz. E01).</li>
+<li>Bilgisayarı ölçümün ortasında uyku moduna alma; bir föy bunu açıkça uyarır [2, s. 21].</li>
+<li>Bilgisayar kablosunu çıkarmadan önce MAESTRO’dan çık.</li>
+<li>Kazancı ölçüm sırasında değiştirme; kalibrasyon bozulur.</li>
+</ul></article><article class="sayfa metin"><div class="ust"><span>Çok kanallı analizör (MCA)</span><span>s. 8</span></div><h2 id="7-kişisel-güvenlik-ve-radyasyon"><span class="bno">7.</span>Kişisel güvenlik ve radyasyon</h2>
+<p>Bu modül düşük gerilimle çalışır. Aynı kasada <strong>yüksek gerilim modülü (659)</strong> vardır ve binlerce volt verir; ölümcül olabilir. MCA kablolarını takıp çıkarırken yüksek gerilim modülüne ve kablolarına dokunma (bkz. E03).</p>
+<div class="onay-bekliyor"><b>Bu bölüm onay bekliyor.</b> Radyasyon güvenliği kuralları laboratuvar sorumlusu onayladıktan sonra burada yayımlanacak. O zamana kadar laboratuvara girmeden önce sorumluyla konuş.</div></article></div><div class="yayma cer kalin"><article class="sayfa metin"><div class="ust"><span>Çok kanallı analizör (MCA)</span><span>s. 9</span></div><h2 id="8-ölçümü-okumak"><span class="bno">8.</span>Ölçümü okumak</h2>
+<p>MCA’nın çıktısı spektrumdur; MAESTRO ekranında görürsün (ekran yorumu ayrı kılavuzda).</p>
+<table>
+<thead>
+<tr>
+<th>Gördüğün</th>
+<th>Anlamı</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dar, belirgin tepeler</td>
+<td>Zincir büyük olasılıkla doğru ayarlı; her tepe bir enerji. Tek başına yeterli kanıt değildir: tepelerin doğru enerjide olduğunu kalibrasyonla, genişliğini çözünürlük ölçümüyle kontrol et</td>
+</tr>
+<tr>
+<td>Tepe yeri (kanal)</td>
+<td>Enerji ile orantılı: kalibrasyonla keV’e çevrilir</td>
+</tr>
+<tr>
+<td>Tepe altındaki toplam sayım</td>
+<td>Kaynağın aktivitesi ve ölçüm süresiyle ilgilidir</td>
+</tr>
+<tr>
+<td>Tepelerin genişliği</td>
+<td>Zincirin çözünürlüğü; dar tepe iyi</td>
+</tr>
+<tr>
+<td>Sol uçta yığılma</td>
+<td>Düşük enerjili gürültü ya da eşik ayarı</td>
+</tr>
+<tr>
+<td>Üst uçta yığılma/kesilme</td>
+<td>Kazanç fazla</td>
+</tr>
+<tr>
+<td>Canlı zaman, gerçek zamandan çok küçük</td>
+<td>Ölü zaman yüksek; sayım hızı çok fazla</td>
+</tr>
+</tbody>
+</table>
+<p>Virginia föyündeki örnek: Cs-137’nin 662 keV tepesi için yaklaşık 0,0013 MeV/kanal [3, s. 14]. Bu, bir ayarın sonucudur; ayarına göre değişir.</p>
+<p>Pulser (E06) kullanarak zinciri kaynaksız sınayabilirsin: pulser darbesi spektrumda tek dar tepe olarak görünür.</p>
+<blockquote>
+<p><strong>ORTEC kılavuzu bekleniyor.</strong> Bu bölümün ayrıntıları (927’nin tipik ayar değerleri, ADC doğrusallık değerleri) üreticinin kılavuzu indirilince eklenecek.</p>
+</blockquote></article><article class="sayfa metin"><div class="ust"><span>Çok kanallı analizör (MCA)</span><span>s. 10</span></div><h2 id="9-bir-şey-ters-giderse"><span class="bno">9.</span>Bir şey ters giderse</h2>
+<table>
+<thead>
+<tr>
+<th>Belirti</th>
+<th>Olası sebep</th>
+<th>Ne yapmalı?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>MAESTRO modülü görmüyor</td>
+<td>Bilgisayar kablosu, kasa kapalı, sürücü</td>
+<td>Kasayı ve kabloyu kontrol et; sorumluya sor</td>
+</tr>
+<tr>
+<td>Spektrum boş</td>
+<td>Giriş kablosu yanlış, yükselteç çıkışı yok, yüksek gerilim yok</td>
+<td>AMP çıkışını osiloskopla kontrol et; E03 ve E04’e bak</td>
+</tr>
+<tr>
+<td>Tek tepe çok solda</td>
+<td>Kazanç düşük</td>
+<td>Kazancı artır, kalibrasyonu yenile</td>
+</tr>
+<tr>
+<td>Spektrum üst uçta kesiliyor</td>
+<td>Kazanç yüksek</td>
+<td>Kazancı azalt</td>
+</tr>
+<tr>
+<td>Tepeler genişleyip kayıyor</td>
+<td>Yükselteç ayarı, gürültü, ısınma</td>
+<td>E04’e bak; kasanın ısınmasını bekle</td>
+</tr>
+<tr>
+<td>Canlı zaman çok düşük</td>
+<td>Sayım hızı yüksek</td>
+<td>Kaynağı uzaklaştır (sorumlu yapar)</td>
+</tr>
+</tbody>
+</table></article></div><div class="yayma cer kalin tek"><article class="sayfa metin"><div class="ust"><span>Çok kanallı analizör (MCA)</span><span>s. 11</span></div><h2 id="10-kaynaklar"><span class="bno">10.</span>Kaynaklar</h2>
+<ol>
+<li>L. Wills, A. Robinson, <em>GRIDS 2018: γ-ray Emission Spectroscopy</em> (TRIUMF), 3 Ağustos 2018, Bölüm 2.2 ve 4.2 (<code>kilavuzlar/kaynak/triumf_hpge_manual.pdf</code>; PDF sayfaları).</li>
+<li>NISER, HPGe gama spektroskopisi deney föyü, Bölüm III ve ön tedbirler (<code>kilavuzlar/kaynak/niser_hpge_foy.pdf</code>).</li>
+<li>Virginia Üniversitesi, nükleer deneyler föyü, Deney 3 (MCA ile gama spektrumu) (<code>kilavuzlar/kaynak/virginia_nuclear_experiments_foy.pdf</code>; PDF sayfaları).</li>
+<li>Laboratuvar fotoğrafları, E05 envanter kaydı (iki ADC girişi, her birinde INPUT ve GATE; MAESTRO32 ile kullanım) ve kasadaki konum bilgisi.</li>
+<li>ORTEC 927 ASPEC kılavuzu ve MAESTRO kılavuzu: henüz elimizde değil.</li>
+</ol></article></div><div class="ders-alt"><a class="dug acik k" href="/nukleer-fizik-laboratuvari/kilavuzlar/e04-yukseltec-sca/">← Yükselteç ve tek kanallı analizör</a><a class="dug acik k" href="/nukleer-fizik-laboratuvari/kilavuzlar/">Tüm kılavuzlar</a><a class="dug k" href="/nukleer-fizik-laboratuvari/kilavuzlar/e06-darbe-ureteci/">Darbe üreteci (pulser) →</a></div></main><script>
+// Dar ekranda yatay kaydırılan menü ve ders patikasında etkin öğeyi görünür yap
+document.querySelectorAll('.bas nav, .yol').forEach(function (k) {
+  var e = k.querySelector('[aria-current]');
+  if (e && k.scrollWidth > k.clientWidth) k.scrollLeft = Math.max(0, e.offsetLeft - (k.clientWidth - e.offsetWidth) / 2);
+});
+</script><footer class="alt-bilgi"><span>Önizleme · içerik taslaktır, hoca onayından geçmedi.</span><span>Simülasyon eğitim amaçlıdır · kayıt tutulmaz</span></footer></body></html>

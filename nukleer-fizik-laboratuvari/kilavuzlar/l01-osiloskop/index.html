@@ -1,0 +1,188 @@
+<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow"><meta name="description" content="Gerilimin zamanla nasıl değiştiğini ekranda çizen cihaz; dedektör zincirindeki darbeleri gözle görmeni sağlar."><title>Kılavuz · Dijital osiloskop · Nükleer Fizik Laboratuvarı</title><link rel="stylesheet" href="/nukleer-fizik-laboratuvari/_astro/yazi.SN_6mmTx.css"><link rel="stylesheet" href="/nukleer-fizik-laboratuvari/_astro/Sayfa.yapDw-Qb.css"></head><body><svg class="gizli-svg" aria-hidden="true"><defs><filter id="el" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".022" numOctaves="2" seed="7"></feTurbulence><feDisplacementMap in="SourceGraphic" scale="3.2" xChannelSelector="R" yChannelSelector="G"></feDisplacementMap></filter><filter id="el2" x="-3%" y="-10%" width="106%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".03" numOctaves="1" seed="3"></feTurbulence><feDisplacementMap in="SourceGraphic" scale="1.6" xChannelSelector="R" yChannelSelector="G"></feDisplacementMap></filter></defs></svg><nav class="site-serit" aria-label="Fizik siteleri"><div><a href="/">Dersler</a><a href="/elektronik-laboratuvari/">Elektronik Lab</a><a href="/optik-laboratuvari/">Optik Lab</a><a href="/nukleer-fizik-laboratuvari/" aria-current="true">Nükleer Lab</a><a href="/devre-simulatoru/">Devre Simülatörü</a></div></nav><header class="bas"><a class="ad" href="/nukleer-fizik-laboratuvari/">Nükleer Fizik Laboratuvarı<small>Akdeniz Üniversitesi</small></a><nav aria-label="Ana menü"><a href="/nukleer-fizik-laboratuvari/laboratuvar/">Laboratuvarı gez</a><a href="/nukleer-fizik-laboratuvari/dersler/">Öğren</a><a href="/nukleer-fizik-laboratuvari/olcum/">Ölçüm yap</a><a href="/nukleer-fizik-laboratuvari/gorevler/">Görevler</a><a href="/nukleer-fizik-laboratuvari/basvuru/" aria-current="page">Başvuru</a></nav><span class="soz" title="Sözlük yakında">Sözlükte ara…</span></header><main><div class="ders-bas"><div class="ust">Kılavuz · Diğer cihazlar · L01 · Rigol DS1000E serisi (DS1052E/DS1102E adayı) · 15 dk · taslak</div><h1>Dijital osiloskop</h1><p>Gerilimin zamanla nasıl değiştiğini ekranda çizen cihaz; dedektör zincirindeki darbeleri gözle görmeni sağlar.</p><p class="kesinlik">Model kesin değil (fotoğraftan tahmin); cihazın etiketi okununca kılavuz düzeltilecek.</p></div><div class="yayma cer kalin"><article class="sayfa metin"><div class="ust"><span>Dijital osiloskop</span><span>s. 1</span></div><h2 id="bu-kılavuzda">Bu kılavuzda</h2>
+<ul>
+<li>Osiloskop nedir, spektrumdan farkı ne?</li>
+<li>Ön yükselteç ve yükselteç darbelerine bakmak</li>
+<li>Tetikleme, 50 Ω ya da 1 MΩ, sonda</li>
+<li>Pole-zero ayarında osiloskobun rolü</li>
+<li>Cihaza ve kendine zarar vermemek için</li>
+</ul>
+<p>Fotoğrafta cihazın modeli okunamadı. Ekran düzeni ve düğmeler DS1000E serisine (DS1052E, 50 MHz ya da DS1102E, 100 MHz) benziyor. Bu kılavuz Rigol’un DS1000E/DS1000D kullanıcı kılavuzuna [1] dayanıyor. Modelin ön panelde yazılı adı <strong>Sahada doğrulanacak.</strong> Cihazdaki yazılım sürümü kılavuzdan farklıysa menüler değişebilir.</p></article><article class="sayfa metin"><div class="ust"><span>Dijital osiloskop</span><span>s. 2</span></div><h2 id="1-bu-cihaz-ne-yapar"><span class="bno">1.</span>Bu cihaz ne yapar?</h2>
+<p><strong>Osiloskop</strong>, bir gerilimin zamana göre değişimini ekrana çizgi olarak çizer. Yatay eksen zaman, dikey eksen gerilimdir. Cihazın iki girişi (CH1 ve CH2) vardır; iki sinyali birlikte gösterebilir [1, s. V].</p>
+<p>Spektrum çıkarmaz; onu MCA ve MAESTRO yapar. Osiloskop ise zincirin her aşamasında <strong>darbenin gerçekten gelip gelmediğini, hangi boyda ve şekilde olduğunu ve ne kadar gürültülü olduğunu</strong> gözle görmeni sağlar. Spektrumda bir şey ters giderse ilk bakılacak yer çoğu zaman osiloskoptur [genel bilgi].</p></article></div><div class="yayma cer kalin"><article class="sayfa metin"><div class="ust"><span>Dijital osiloskop</span><span>s. 3</span></div><h2 id="2-i̇çinde-ne-oluyor"><span class="bno">2.</span>İçinde ne oluyor?</h2>
+<p>Cihaz girişteki gerilimi çok hızlı ölçüp sayıya çevirir (8 bit). Tek kanal kullanılırken saniyede en çok bir milyar, iki kanal birlikte kullanılırken beş yüz milyon ölçüm alır [1, s. 5-2, 5-3]. Bu ölçümleri ekranda çizgi olarak birleştirir.</p>
+<h3 id="tetikleme">Tetikleme</h3>
+<p>Nükleer darbeler seyrek ve rastgele gelir. Cihaz “ne zaman çizmeye başlayayım” diye bilmezse görüntü kayar ve okunmaz. Çözüm <strong>tetiklemedir</strong>: sinyal belirlediğin gerilim düzeyini (seviye), belirlediğin yönde (yükselen ya da düşen kenar) geçtiğinde cihaz ekranı o anda yakalar [1, s. 2-35].</p>
+<p>Üç kip vardır [1, s. 2-36, 2-52]:</p>
+<ul>
+<li><strong>Auto</strong>: tetik olmasa da ekranı tazeler.</li>
+<li><strong>Normal</strong>: yalnız tetik olunca çizer.</li>
+<li><strong>Single</strong>: tetikte bir kez alıp durur; tek bir darbeyi dondurmak için uygundur.</li>
+</ul>
+<h3 id="1-mω-ve-50-ω">1 MΩ ve 50 Ω</h3>
+<p>Osiloskop girişi 1 MΩ’dur (yaklaşık 18 pF ile birlikte) [1, s. 5-2]. Bu, devreyi neredeyse hiç yüklemez. Ancak ORTEC gibi NIM modüllerinin çıkışları 50 Ω’luk kablolar için tasarlanmıştır. Hızlı darbelere 1 MΩ girişle bakılırsa kablo ucunda yansıma olabilir [genel bilgi]. Bu yüzden 50 Ω’luk yükü sürmek için tasarlanmış çıkışlara (ör. pulser’ın çıkışı, kaynakta belirtilen hızlı çıkışlar) bakarken osiloskop girişine T bağlantısıyla 50 Ω sonlandırıcı takılabilir. Her çıkış 50 Ω yükü kaldıramaz: hangi çıkışta sonlandırıcı kullanılacağına sorumlu karar verir, sen kendi başına takma. Bu laboratuvarda sonlandırıcı bulunup bulunmadığı ve zincirin hangi noktada nasıl bağlandığı <strong>Sahada doğrulanacak.</strong></p>
+<h3 id="sonda">Sonda</h3>
+<p>Sonda (prob), cihazı devreye bağlayan özel kablodur. Üzerinde 1X/10X anahtarı bulunabilir; bu anahtarla CH menüsündeki <strong>Probe</strong> ayarı <strong>aynı</strong> olmalıdır. Farklı olursa ekrandaki değer 10 kat yanlış çıkar [1, s. 2-6, 4-1]. Nükleer zincirde çoğu zaman sonda yerine BNC kablo kullanılır [genel bilgi].</p></article><article class="sayfa metin"><div class="ust"><span>Dijital osiloskop</span><span>s. 4</span></div><h2 id="3-cihazı-tanı-düğmeler-ve-bağlantılar"><span class="bno">3.</span>Cihazı tanı: düğmeler ve bağlantılar</h2>
+<table>
+<thead>
+<tr>
+<th>Parça</th>
+<th>Ne işe yarar?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ekran</td>
+<td>5,6 inç renkli ekran; altında volt/bölme ve zaman tabanı yazar [1, s. 1-6, 5-6]</td>
+</tr>
+<tr>
+<td>CH1, CH2 tuşları</td>
+<td>Kanalı açar, kapatır ve menüsünü getirir; menüde Coupling (bağlaşım) ve Probe ayarı vardır [1, s. 1-14]</td>
+</tr>
+<tr>
+<td>VERTICAL, SCALE düğmesi</td>
+<td>Volt/bölmeyi değiştirir (genlik büyür ya da küçülür) [1, s. 1-14, 1-15]</td>
+</tr>
+<tr>
+<td>VERTICAL, POSITION düğmesi</td>
+<td>İzi yukarı ya da aşağı kaydırır; basınca sıfırlanır [1, s. 1-15]</td>
+</tr>
+<tr>
+<td>HORIZONTAL, SCALE düğmesi</td>
+<td>Zaman tabanını (zaman/bölme) değiştirir [1, s. 1-16]</td>
+</tr>
+<tr>
+<td>TRIGGER, LEVEL düğmesi</td>
+<td>Tetik seviyesini yukarı aşağı oynatır [1, s. 1-18]</td>
+</tr>
+<tr>
+<td>TRIGGER, MENU</td>
+<td>Tetik kaynağı, kenar yönü, kip ve bağlaşım ayarı [1, s. 1-19]</td>
+</tr>
+<tr>
+<td>TRIGGER, 50% ve FORCE</td>
+<td>50%: seviyeyi sinyalin ortasına koyar. FORCE: yapay tetik üretir [1, s. 2-34]</td>
+</tr>
+<tr>
+<td>AUTO</td>
+<td>Cihazın ekranı kendiliğinden ayarlaması. Seyrek nükleer darbelerde çoğunlukla işe yaramaz (bkz. 5. bölüm) [1, s. 1-13]</td>
+</tr>
+<tr>
+<td>RUN/STOP</td>
+<td>Ekranı dondurur ya da yeniden akıtır [1, s. 2-52]</td>
+</tr>
+<tr>
+<td>Measure, Cursor</td>
+<td>Otomatik ölçüm (Vpp, yükselme süresi, genişlik vb.) ya da imleçlerle elle ölçüm [1, s. 2-88, 2-32]</td>
+</tr>
+<tr>
+<td>CH1, CH2 BNC girişleri, EXT TRIG</td>
+<td>Sinyal ve dış tetik girişi [1, s. 1-9]</td>
+</tr>
+<tr>
+<td>PROBE COMP çıkışı</td>
+<td>Yaklaşık 3 V tepeden tepeye, 1 kHz kare dalga; yalnız sonda ayarı içindir [1, s. 1-9, 5-6]</td>
+</tr>
+</tbody>
+</table></article></div><div class="yayma cer kalin"><article class="sayfa metin"><div class="ust"><span>Dijital osiloskop</span><span>s. 5</span></div><h2 id="4-ölçüm-zincirindeki-yeri"><span class="bno">4.</span>Ölçüm zincirindeki yeri</h2>
+<p>Osiloskop zincirin bir halkası değil, <strong>yan gözlemcisidir</strong>:</p>
+<figure class="zincir" aria-label="Ölçüm zinciri şeması"><div class="z-bas">Sinyalin yolu</div><div class="z-ana"><div class="z-kutu"><b>Dedektör</b><small>HPGe</small></div><span class="z-ok" aria-hidden="true">→</span><div class="z-kutu"><b>Ön yükselteç</b><small>dedektörle birlikte</small></div><span class="z-ok" aria-hidden="true">→</span><div class="z-kutu"><b>Yükselteç</b><small>ORTEC 490B</small></div><span class="z-ok" aria-hidden="true">→</span><div class="z-kutu"><b>MCA</b><small>ORTEC 927</small></div><span class="z-ok" aria-hidden="true">→</span><div class="z-kutu"><b>Bilgisayar</b><small>MAESTRO</small></div></div><div class="z-bas">Yan kollar</div><ul class="z-yan"><li class=""><b>Yüksek gerilim · 659</b><span>dedektöre çalışma gerilimini verir</span></li><li class=""><b>Ön yükselteç beslemesi · 4003</b><span>ön yükseltece güç verir</span></li><li class=""><b>Darbe üreteci · 480</b><span>sınama için ön yükseltecin test girişine darbe verir</span></li><li class=""><b>NIM kasası · 4001C</b><span>NIM modüllerinin hepsine elektrik verir</span></li><li class="burada"><i>buradasın</i><b>Osiloskop</b><span>ön yükselteç ve yükselteç çıkışlarındaki darbelere bakar</span></li><li class=""><b>Dijital yol · CAEN V1725D</b><span>ön yükselteç çıkışını doğrudan sayısallaştırıp bilgisayara yollar</span></li></ul></figure>
+<p>İki yerden bakılır [genel bilgi; 3, bölüm 7.4]:</p>
+<ul>
+<li><strong>Ön yükselteç çıkışı:</strong> darbe hızlı yükselir, sonra onlarca mikrosaniyede yavaşça söner. Buna <strong>kuyruklu darbe</strong> denir. Darbenin yüksekliği dedektörde bırakılan enerjiyle orantılıdır.</li>
+<li><strong>Yükselteç çıkışı:</strong> darbe şekillendirilmiştir; birkaç mikrosaniye genişliğinde, çan biçimli, tabana düzgün dönen bir darbedir.</li>
+</ul>
+<p>Osiloskobu girişe bağlamak için çoğunlukla MCA kablosu çıkarılmaz; T bağlantısı ile sinyal bölünür [genel bilgi].</p></article><article class="sayfa metin"><div class="ust"><span>Dijital osiloskop</span><span>s. 6</span></div><h2 id="5-adım-adım-kullanım"><span class="bno">5.</span>Adım adım kullanım</h2>
+<p>Önce zincirin açık ve dedektöre yüksek gerilimin verilmiş olması gerekir; bu adımlar ilgili cihaz kılavuzlarındadır. Aşağıdaki adımlar yalnız osiloskop içindir. Menü adları Rigol kılavuzundan alınmıştır [1, s. 1-8 ile 1-19].</p>
+<ol>
+<li>Güç kablosunu <strong>topraklı</strong> prize tak ve cihazı aç. Teknik özelliklerin tam geçerli olması için cihaz 30 dakika çalıştırılmış olmalıdır [1, s. 1-8, 5-1].</li>
+<li>Önceki kullanıcının ayarlarını silmek için <strong>Storage</strong> tuşuna bas, menüden <strong>Factory</strong> seç [1, s. 1-8].</li>
+<li>Sondayla çalışacaksan sonda telafisini yap: sondayı CH1’e tak, ucunu PROBE COMP çıkışına tak, <strong>AUTO’ya</strong> bas. Kare dalganın tepesi düz değilse sondanın ayar vidasını <strong>metal olmayan bir aletle</strong> çevir [1, s. 1-9, 1-10].</li>
+<li>Sinyal kablosunu CH1 girişine tak. Nükleer darbeler seyrek olduğu için AUTO çoğu zaman sonuç vermez (AUTO yalnız 50 Hz’in üstündeki, görev oranı %1’den büyük sinyallerde çalışır [1, s. 1-13]). Bu durumda elle ayarla:
+<ol>
+<li><strong>CH1</strong> tuşu, Coupling: <strong>DC</strong>. AC bağlaşım sinyalin DC bileşenini keser [1, s. 2-4]; darbe kuyruğunu bozabilir [genel bilgi].</li>
+<li>Volt/bölme düğmesiyle darbe ekranın birkaç bölmesini kaplasın.</li>
+<li>Zaman tabanı: ön yükselteç darbesi için onlarca mikrosaniye/bölme, yükselteç çıkışı için 1–5 mikrosaniye/bölme dene [genel bilgi].</li>
+<li><strong>Trigger MENU:</strong> Mode = Edge, Source = CH1, Slope = yükselen (pozitif darbe) ya da düşen (negatif darbe), Sweep = Normal ya da Single. Seviyeyi gürültünün biraz üstüne koy [1, s. 1-19, 2-36].</li>
+</ol>
+</li>
+<li>Gürültü tetiği bozuyorsa tetik menüsündeki HF Reject/LF Reject ve Holdoff ayarlarını dene [1, s. 2-52, 4-1].</li>
+<li>Ölçmek için <strong>Measure</strong> (Vpp, Vmax, Rise Time, +Width gibi 22 otomatik ölçüm) ya da <strong>Cursor</strong> kullan [1, s. 2-88, 2-32].</li>
+<li>Tek bir darbeyi yakalamak için Sweep = Single yap ve RUN/STOP’a bas; darbe gelince ekran donar [1, s. 2-52].</li>
+<li>İşin bitince cihazı güç düğmesiyle kapat. Kapatma sırası kılavuzda ayrıca yazmıyor.</li>
+</ol>
+<h3 id="pole-zero-ayarına-bakarken-osiloskop">Pole-zero ayarına bakarken osiloskop</h3>
+<p>Yükselteç şekillendirdiği darbede bazen bir kusur bırakır: darbe taban çizgisine düzgün dönmez, altına sarkar (<strong>undershoot</strong>) ya da üstünde kalır. Bu, spektrumda tepelerin kuyruklu ve geniş çıkmasına yol açar. <strong>Pole-zero</strong> (kutup-sıfır) ayarı, yükselteç ön panelindeki bir ayar vidasıyla bu kusuru düzeltir [3, bölüm 7.4].</p>
+<p>Osiloskobun görevi şudur: yükselteç çıkışını CH1’e al, darbe tabana nasıl dönüyor izle. Sorumlunun gösterdiği ayar vidasını tornavidayla çevirirken darbenin kuyruğu taban çizgisine tam oturana kadar bak. Fazla çevirirsen darbe tabanı aşar (<strong>overshoot</strong>); bu durumda ters yöne dön [3, bölüm 7.4]. Şekillendirme süresini değiştirdiğinde pole-zero’yu yeniden kontrol et; çözünürlük kötüleşirse ilk bakılacak ayar budur [3, bölüm 7.4]. Ayar vidasını çevirmeyi sorumlu yapar ya da yanında yaparsın.</p></article></div><div class="yayma cer kalin"><article class="sayfa metin"><div class="ust"><span>Dijital osiloskop</span><span>s. 7</span></div><h2 id="6-cihaza-zarar-vermemek-için"><span class="bno">6.</span>Cihaza zarar vermemek için</h2>
+<ul>
+<li><strong>Yüksek gerilim çıkışına osiloskobu asla doğrudan bağlama.</strong> Dedektörün yüksek gerilimi birkaç kilovolttur. 1 MΩ girişin sınırı 400 V (DC + AC tepe) civarındadır; 10:1 sonda ile CAT II 300 V rms. Anlık sınır 1000 V tepedir [1, s. 5-2, 5-3, III].</li>
+<li>Cihaz yalnız ana şebekeye bağlı olmayan devrelerde ölçüm için tasarlanmıştır (Ölçüm Kategorisi I) [1, s. III].</li>
+<li><strong>Self-Cal</strong> (kendi kalibrasyonu) sırasında girişlerde kablo ya da sonda olmamalı; olursa cihaz zarar görebilir [1, s. 2-84].</li>
+<li>Gerilim kaynağına bağlıyken sonda ya da test kablosu takıp çıkarma [1, s. II].</li>
+<li>Sondanın toprak ucu cihazın toprağıyla aynı gerilimdedir; yalnız devrenin toprağına bağla [1, s. II].</li>
+<li>Doğru sigorta kullan: 2 A, T tipi, 250 V [1, s. II, 5-6].</li>
+<li>Cihazı ıslak ya da nemli ortamda, kapaksız ya da patlayıcı ortamda çalıştırma [1, s. II, III].</li>
+<li>Prob telafisi vidasını metal aletle çevirme [1, s. 1-10].</li>
+</ul></article><article class="sayfa metin"><div class="ust"><span>Dijital osiloskop</span><span>s. 8</span></div><h2 id="7-kişisel-güvenlik-ve-radyasyon"><span class="bno">7.</span>Kişisel güvenlik ve radyasyon</h2>
+<p><strong>Elektrik güvenliği:</strong> Osiloskobun güç kablosu topraklıdır; bu toprağı kesme. Yüksek gerilim (SHV) konnektörleri ile osiloskobun BNC girişlerini karıştırma. Zincirde yüksek gerilim açıkken kabloyu osiloskoptan takma ya da çıkarma [1, s. II; genel bilgi]. Ön yükselteç ve yükselteç çıkışları düşük gerilimlidir (birkaç volt), ama yine de bağlantıyı değiştirmeden önce sorumlunun onayını al.</p>
+<div class="onay-bekliyor"><b>Bu bölüm onay bekliyor.</b> Radyasyon güvenliği kuralları laboratuvar sorumlusu onayladıktan sonra burada yayımlanacak. O zamana kadar laboratuvara girmeden önce sorumluyla konuş.</div></article></div><div class="yayma cer kalin"><article class="sayfa metin"><div class="ust"><span>Dijital osiloskop</span><span>s. 9</span></div><h2 id="8-ölçümü-okumak"><span class="bno">8.</span>Ölçümü okumak</h2>
+<ul>
+<li>Ekran ızgaradır (genellikle 8 dikey, 12 yatay bölme). <strong>Genlik = bölme sayısı × volt/bölme; süre = bölme sayısı × zaman/bölme</strong> [genel bilgi]. Değerler ekranın altında yazılıdır [1, s. 1-6].</li>
+<li><strong>Ön yükselteç darbesinde</strong> hızlı yükselen kenarı, ardından yavaş sönen kuyruğu ara. Genlik enerjiyle orantılıdır.</li>
+<li><strong>Yükselteç darbesinde</strong> şekillendirilmiş, tabana düzgün dönen bir çan ara. Genlik yine enerjiyle orantılıdır; tabanın altına sarkan kuyruk pole-zero kusurudur [3, bölüm 7.4].</li>
+<li><strong>Taban çizgisinin kalınlığı</strong> gürültüdür. Ne kadar kalınsa çözünürlük o kadar kötüleşir [genel bilgi].</li>
+<li><strong>İki darbenin üst üste binmesi</strong> (pile-up) yüksek sayım hızında görülür ve spektrumu bozar [genel bilgi].</li>
+<li>Rise Time ölçümü, kenarın genliğin %10’undan %90’ına çıkış süresidir; +Width ise %50 genlikteki genişliktir [1, s. 2-94 civarı].</li>
+</ul>
+<p>Tipik genlik ve süre değerleri bu laboratuvardaki yükseltece, kazanca ve şekillendirme süresine bağlıdır. <strong>Sahada doğrulanacak:</strong> her aşamadaki tipik darbe genliği ve polaritesi ORTEC kılavuzları gelince eklenecek.</p></article><article class="sayfa metin"><div class="ust"><span>Dijital osiloskop</span><span>s. 10</span></div><h2 id="9-bir-şey-ters-giderse"><span class="bno">9.</span>Bir şey ters giderse</h2>
+<table>
+<thead>
+<tr>
+<th>Belirti</th>
+<th>Olası sebep</th>
+<th>Ne yapmalı?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ekran karanlık</td>
+<td>Güç kablosu ya da düğme</td>
+<td>Kabloyu ve düğmeyi kontrol et, yeniden aç [1, s. 4-1]</td>
+</tr>
+<tr>
+<td>Sinyal var ama çizgi yok</td>
+<td>Kablo ya da sonda bağlı değil, kanal kapalı</td>
+<td>Bağlantıyı ve CH tuşunu kontrol et; PROBE COMP ile kanalı dene [1, s. 4-1]</td>
+</tr>
+<tr>
+<td>Genlik 10 kat yanlış</td>
+<td>Sonda anahtarı ile Probe ayarı farklı</td>
+<td>İkisini eşitle [1, s. 4-1]</td>
+</tr>
+<tr>
+<td>Görüntü kayıyor, durmuyor</td>
+<td>Tetik kaynağı ya da türü yanlış</td>
+<td>Source = CH1, Mode = Edge, seviyeyi ayarla; HF/LF Reject dene [1, s. 4-1]</td>
+</tr>
+<tr>
+<td>RUN/STOP’tan sonra çizgi yok</td>
+<td>Normal/Single kipinde seviye sinyalin dışında</td>
+<td>50% tuşuna bas ya da Auto kipine al [1, s. 4-1]</td>
+</tr>
+<tr>
+<td>Çizgi merdiven gibi</td>
+<td>Zaman tabanı çok yavaş</td>
+<td>Zaman/bölmeyi küçült [1, s. 4-1]</td>
+</tr>
+</tbody>
+</table></article></div><div class="yayma cer kalin tek"><article class="sayfa metin"><div class="ust"><span>Dijital osiloskop</span><span>s. 11</span></div><h2 id="10-kaynaklar"><span class="bno">10.</span>Kaynaklar</h2>
+<ol>
+<li>RIGOL, “User’s Guide for DS1000E, DS1000D Series”, UGA07114-1110 (<code>kilavuzlar/kaynak/rigol_ds1000e_users_guide.pdf</code>); sayfa numaraları basılı numaradır (Bölüm-sayfa).</li>
+<li>Laboratuvar fotoğrafı (f16) ve L01 envanter kaydı; model okunamadı.</li>
+<li>Ankara Üniversitesi nükleer laboratuvar föyü, bölüm 7.4, “The Change In Detector Resolution With The Change Of Shaping Time And Pole Zero Cancellation” (<code>kilavuzlar/kaynak/ankara_univ_nukleer_lab_amplifier_sheet.pdf</code>).</li>
+</ol></article></div><div class="ders-alt"><a class="dug acik k" href="/nukleer-fizik-laboratuvari/kilavuzlar/d06-nai-dedektor/">← NaI(Tl) sintilasyon dedektörü ve kurşun kalesi</a><a class="dug acik k" href="/nukleer-fizik-laboratuvari/kilavuzlar/">Tüm kılavuzlar</a><a class="dug k" href="/nukleer-fizik-laboratuvari/kilavuzlar/s01-sivi-sintilasyon-sayaci/">Sıvı sintilasyon sayacı →</a></div></main><script>
+// Dar ekranda yatay kaydırılan menü ve ders patikasında etkin öğeyi görünür yap
+document.querySelectorAll('.bas nav, .yol').forEach(function (k) {
+  var e = k.querySelector('[aria-current]');
+  if (e && k.scrollWidth > k.clientWidth) k.scrollLeft = Math.max(0, e.offsetLeft - (k.clientWidth - e.offsetWidth) / 2);
+});
+</script><footer class="alt-bilgi"><span>Önizleme · içerik taslaktır, hoca onayından geçmedi.</span><span>Simülasyon eğitim amaçlıdır · kayıt tutulmaz</span></footer></body></html>

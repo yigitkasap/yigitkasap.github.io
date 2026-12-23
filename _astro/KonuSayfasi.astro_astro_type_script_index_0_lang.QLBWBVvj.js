@@ -1,0 +1,1 @@
+import{t as e}from"./ihtiyac.Be22urxX.js";e();

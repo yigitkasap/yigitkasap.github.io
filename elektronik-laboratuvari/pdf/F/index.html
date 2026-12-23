@@ -1,0 +1,236 @@
+<!DOCTYPE html><html lang="tr" data-astro-cid-tnjq6fh4><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow"><title>Formül kağıdı · Elektronik Laboratuvarı</title><link rel="stylesheet" href="/elektronik-laboratuvari/_astro/yol.H2mTwHrf.css"><link rel="stylesheet" href="/elektronik-laboratuvari/_astro/_kod_.CbGwAQp0.css"></head><body class="formul-kagidi" data-astro-cid-tnjq6fh4><section class="ders" data-astro-cid-tnjq6fh4><div class="ust" data-astro-cid-tnjq6fh4> · Bölüm 1</div><h1 data-astro-cid-tnjq6fh4>Formül kağıdı</h1><p class="oz" data-astro-cid-tnjq6fh4>Dokuz deney için bağıntılar, birimler ve direnç renkleri.</p><div class="metin" data-astro-cid-tnjq6fh4><h2 id="ortak-ölçümler">Ortak ölçümler</h2>
+<ul>
+<li><strong>Vpp = bölme × VOLTS/DIV × prob katsayısı</strong> · Vpp tepeden tepeye gerilim (V), bölme düşey kare sayısı, VOLTS/DIV düşey ölçek (V/bölme) · (osiloskop gerilim okuması)</li>
+<li><strong>Vpp = 2 × Vtepe</strong> ve <strong>Vtepe = Vpp / 2</strong> · Vpp tepeden tepeye (V), Vtepe tepe gerilimi (V) · (simetrik sinüs veya kare dalga)</li>
+<li><strong>T = yatay bölme × TIME/DIV</strong> · T periyot (s), yatay bölme bir tam dalga genişliği, TIME/DIV zaman tabanı (s/bölme) · (osiloskop zaman okuması)</li>
+<li><strong>f = 1 / T</strong> ve <strong>T = 1 / f</strong> · f frekans (Hz), T periyot (s) · (periyodik işaret)
+<ul>
+<li>Örnek: 1 MHz → 1 µs; 1 Hz → 1 s.</li>
+</ul>
+</li>
+<li><strong>φ = 360° × Δt / T</strong> · φ faz farkı (°), Δt gecikme, T periyot (aynı zaman biriminde) · (iki kanal arası faz)
+<ul>
+<li>Örnek: Δt = 0,5 ms, T = 1 ms → 180°; Δt = 5 ms, T = 10 ms → 180°.</li>
+</ul>
+</li>
+<li><strong>K = Vout,pp / Vin,pp</strong> · K gerilim kazancı (birimsiz), Vout,pp çıkış (V), Vin,pp giriş (V) · (küçük sinyal yükselteç ölçümü)</li>
+<li><strong>Yüzde fark = |ölçülen − beklenen| / |beklenen| × %100</strong> · ölçülen ve beklenen aynı birimde · (karşılaştırma hatası)</li>
+</ul>
+<h2 id="deney-1--diyot-karakteristiği"><span class="fk-d1">Deney 1 · Diyot karakteristiği</span></h2>
+<ul>
+<li><strong>V = I × R</strong> · V gerilim (V), I akım (A), R direnç (Ω) · (Ohm yasası)</li>
+<li><strong>VD = Vi − Vo</strong> · VD diyot gerilimi (V), Vi giriş (V), Vo direnç gerilimi (V) · (seri devre; silisyum için VD ≈ 0,7 V)
+<ul>
+<li>Örnek: Vi = 5 V → Vo = 4,3 V.</li>
+</ul>
+</li>
+<li><strong>I = Vo / R</strong> · I akım (A), Vo direnç gerilimi (V), R seri direnç (Ω) · (1 kΩ ile 1 V başına 1 mA)
+<ul>
+<li>Örnek: Vo = 4,3 V, R = 1 kΩ → I = 4,3 mA.</li>
+</ul>
+</li>
+<li><strong>I = IS × (exp(VD / (n × VT)) − 1)</strong> · IS ters doyma akımı (A), n idealite katsayısı (birimsiz), VT ısıl gerilim (V) · (diyot akım denklemi)</li>
+</ul>
+<h2 id="deney-2--doğrultucular"><span class="fk-d2">Deney 2 · Doğrultucular</span></h2>
+<ul>
+<li><strong>Vo ≈ max(0, Vi − 0,7 V)</strong> · Vi giriş (V), Vo çıkış (V) · (yarım dalga silisyum; ideal ortalama VDC = Vtepe / π)
+<ul>
+<li>Örnek: Vtepe = 5 V → 4,3 V gerçek tepe, 1,59 V ideal ortalama.</li>
+</ul>
+</li>
+<li><strong>τ = R × C</strong> · τ zaman sabiti (s), R yük direnci (Ω), C filtre kapasitesi (F) · (RC boşalması)
+<ul>
+<li>Örnek: C = 22 µF, R = 1 kΩ → τ = 22 ms.</li>
+</ul>
+</li>
+<li><strong>V(t) = Vtepe × exp(−t / (R × C))</strong> · V(t) anlık gerilim (V), Vtepe tepe gerilimi (V), t boşalma süresi (s) · (kondansatör boşalması)</li>
+<li><strong>ΔV ≈ Vtepe / (f × R × C)</strong> · ΔV dalgalanma (V), Vtepe doğrultulmuş tepe (V), f dolum frekansı (Hz) · (küçük dalgalanma; yarım dalgada Vtepe ≈ giriş tepesi − 0,7 V)
+<ul>
+<li>Örnek: 5 V giriş tepesi, 1 kHz, 1 kΩ, 22 µF → Vtepe ≈ 4,3 V, ΔV ≈ 0,195 V.</li>
+</ul>
+</li>
+<li><strong>Vo ≈ max(0, |Vi| − 1,4 V)</strong> · Vi giriş (V), Vo çıkış (V) · (köprü doğrultucu; ideal VDC = 2 × Vtepe / π, fç = 2 × fg)
+<ul>
+<li>Örnek: Vtepe = 5 V (giriş) → 3,6 V gerçek tepe, 3,18 V ideal ortalama.</li>
+</ul>
+</li>
+</ul>
+<h2 id="deney-3--kenetleyici-ve-katlayıcı"><span class="fk-d3">Deney 3 · Kenetleyici ve katlayıcı</span></h2>
+<ul>
+<li><strong>τ = R × C</strong> ve <strong>T / 2 = 1 / (2 × f)</strong> · τ zaman sabiti (s), T / 2 yarı periyot (s), R direnç (Ω), C kapasite (F), f frekans (Hz) · (kenetleme için τ ≫ T / 2)
+<ul>
+<li>Örnek: R = 10 kΩ, C = 2,2 µF → τ = 22 ms; f = 1 kHz → T / 2 = 0,5 ms.</li>
+</ul>
+</li>
+<li><strong>Vç ≈ Vg − (Vtepe − VD)</strong> · Vç çıkış (V), Vg anlık giriş (V), Vtepe giriş tepesi (V), VD ileri diyot düşümü (V) · (negatif kenetleyici)
+<ul>
+<li>Örnek: Vtepe = 5 V, VD ≈ 0,7 V → kayma 4,3 V, çıkış −9,3…+0,7 V, Vpp ≈ 10 V.</li>
+</ul>
+</li>
+<li><strong>Vç ≈ Vg + (Vtepe − VD)</strong> · Vç çıkış (V), Vg anlık giriş (V), Vtepe giriş tepesi (V), VD ileri diyot düşümü (V) · (pozitif kenetleyici)
+<ul>
+<li>Örnek: Vtepe = 5 V, VD ≈ 0,7 V → kayma 4,3 V, çıkış −0,7…+9,3 V, Vpp ≈ 10 V.</li>
+</ul>
+</li>
+<li><strong>Vç = VP − VM ≈ 2 × (Vtepe − VD)</strong> · VP ≈ Vtepe − VD, VM ≈ −(Vtepe − VD) düğüm gerilimleri (V) · (katlayıcı, yüksüz gerçek yaklaşım)
+<ul>
+<li>Örnek: Vtepe = 5 V, VD ≈ 0,7 V → Vç ≈ 8,6 V.</li>
+</ul>
+</li>
+</ul>
+<h2 id="deney-4--kırpıcı"><span class="fk-d4">Deney 4 · Kırpıcı</span></h2>
+<ul>
+<li><strong>Vo ≈ max(0, Vi − VG − VD)</strong> · Vi giriş (V), Vo çıkış (V), VG DC referans (V), VD diyot düşümü (V) · (referanslı seri; ideal durumda VD = 0)
+<ul>
+<li>Örnek: VG = 2 V, Vi = 5 V → Vo ≈ 2,3 V.</li>
+</ul>
+</li>
+<li><strong>Vo ≈ min(0, Vi + VD)</strong> · Vi giriş (V), Vo çıkış (V), VD diyot düşümü (V) · (ters seri 13a)
+<ul>
+<li>Örnek: Vi = −5 V → Vo ≈ −4,3 V.</li>
+</ul>
+</li>
+<li><strong>Vo ≈ min(Vi, VG + VD)</strong> · Vi giriş (V), Vo çıkış (V), VG üst referans (V), VD diyot düşümü (V) · (tek üst sınır 13b)
+<ul>
+<li>Örnek: VG = 4 V, VD ≈ 0,7 V → 4 + 0,7 = 4,7 V.</li>
+</ul>
+</li>
+<li><strong>Vo ≈ min(Vüst, max(Valt, Vi))</strong> · Vüst üst çıkış sınırı (V), Valt alt çıkış sınırı (V), Vi giriş (V) · (çift sınır 13c)
+<ul>
+<li>Örnek: Vüst = 3 + 0,7 = 3,7 V, Valt = −2 − 0,7 = −2,7 V.</li>
+</ul>
+</li>
+<li><strong>Vo ≈ max(Vi, 2,3 V)</strong> · Vi giriş (V), Vo çıkış (V), R = 10 kΩ · (iki alt sınır 13d; yüksek alt sınır belirleyicidir)
+<ul>
+<li>Örnek: +3 − 0,7 = 2,3 V alt sınırı baskındır.</li>
+</ul>
+</li>
+</ul>
+<h2 id="deney-5--jfet-karakteristikleri"><span class="fk-d5">Deney 5 · JFET karakteristikleri</span></h2>
+<ul>
+<li><strong>ID = IDSS × (1 − VGS / VP)²</strong> · ID drain akımı (A), IDSS sıfır gate doyum akımı (A), VGS gate-source (V), VP kesim gerilimi (V) · (doyum bölgesi)
+<ul>
+<li>Örnek: Grup modeli IDSS = 13,7 mA, VP = −4,2 V; VGS = −0,2 / −0,4 V → ID ≈ 12,43 / 11,21 mA.</li>
+</ul>
+</li>
+<li><strong>VDS ≥ VGS − VP</strong> · VDS drain-source gerilimi (V), VGS gate-source (V), VP kesim (V) · (doyum koşulu; IG ≈ 0 A)</li>
+<li><strong>VDS = VDD − ID × RD</strong> · VDD besleme (V), ID drain akımı (A), RD drain direnci (Ω) · (yük doğrusu; RD = 100 Ω)</li>
+<li><strong>P = ID × VDS</strong> · P güç (W), ID akım (A), VDS gerilim (V) · (JFET gücü)</li>
+</ul>
+<h2 id="deney-6--fet-yükselteci"><span class="fk-d6">Deney 6 · FET yükselteci</span></h2>
+<ul>
+<li><strong>ID = IDSS × (1 − VGS / VP)²</strong> · ID ve IDSS akım (A), VGS ≈ vs giriş (V), VP kesim (V) · (doyumda akım bağıntısı)</li>
+<li><strong>VDS ≈ A − K × vs</strong> · VDS çıkış (V), A = VDD − IDSS × RD (V), K = 2 × IDSS × RD / |VP| (birimsiz), vs küçük giriş (V) · (küçük sinyal yaklaşımı)</li>
+<li><strong>RD = K × |VP| / (2 × IDSS)</strong> · RD drain direnci (Ω), K hedef kazanç (birimsiz), VP kesim (V), IDSS doyum akımı (A) · (sıfır gate tasarımı)
+<ul>
+<li>Örnek: K = 10, VP = −4,2 V, IDSS = 13,7 mA → RD ≈ 1533 Ω.</li>
+</ul>
+</li>
+<li><strong>K = Vout,pp / Vin,pp</strong> · K gerilim kazancı (birimsiz), Vout,pp ve Vin,pp tepeden tepeye gerilimler (V) · (faz φ = 360° × Δt / T)
+<ul>
+<li>Örnek: giriş 0,5 V tepe (1 V tepe-tepe), çıkış 10 V tepe-tepe → K = 10 / 1 = 10; Δt = 0,5 ms, T = 1 ms → 180°.</li>
+<li>İkinci örnek (video): RD = 1,5 kΩ, VDD = 22,6 V; ölçülen K ≈ 5,6.</li>
+</ul>
+</li>
+</ul>
+<h2 id="deney-7--bjt-yükselteci"><span class="fk-d7">Deney 7 · BJT yükselteci</span></h2>
+<ul>
+<li><strong>β = IC / IB</strong> ve <strong>IE = IB + IC</strong> · β akım kazancı (birimsiz), IC kolektör, IB baz, IE emetör akımı (A) · (aktif bölge)</li>
+<li><strong>IB ≈ (vs − VBE) / RB</strong> ve <strong>VCE = VCC − IC × RC</strong> · vs giriş, VBE baz-emetör, VCE kolektör-emetör, VCC besleme (V), RB ve RC direnç (Ω) · (IC ≈ β × IB)</li>
+<li><strong>vç = A − K × vs</strong> · vç çıkış VCE (V), A = VCC + K × VBE (V), K = β × RC / RB (birimsiz) · (küçük sinyal; doyumda VCE ≈ 0,2 V)</li>
+<li><strong>RB = β × RC / K</strong> · RB baz direnci (Ω), β akım kazancı, RC kolektör direnci (Ω), K kazanç · (tasarım bağıntısı)
+<ul>
+<li>Örnek: 430 × 1 kΩ / 20 = 21,5 kΩ; K = 4 V / 0,2 V = 20, faz 180°.</li>
+</ul>
+</li>
+<li><strong>Offset ≈ VBE + IB × RB</strong> · VBE ≈ 0,7 V, IB baz akımı (A), RB direnç (Ω) · (DC çalışma noktası ayarı)
+<ul>
+<li>Örnek: IC = 5 mA → yaklaşık 0,95 V (uygulamada ≈ 0,96 V).</li>
+</ul>
+</li>
+</ul>
+<h2 id="deney-8--mosfet-yükselteci"><span class="fk-d8">Deney 8 · MOSFET yükselteci</span></h2>
+<ul>
+<li><strong>ID = K × (VGS − VT)²</strong> · ID akım (A), K model katsayısı (A/V²), VGS gate-source (V), VT eşik gerilimi (V; IRF510 için 2–4 V) · (doyum, VGS &gt; VT)</li>
+<li><strong>VDS ≥ VGS − VT</strong> · VDS drain-source gerilimi (V) · (doyum; omik: 0 ≤ VDS &lt; VGS − VT; kesim: VGS ≤ VT)</li>
+<li><strong>VDS = VDD − ID × RD</strong> · VDD besleme (V), ID akım (A), RD direnç (Ω) · (yük doğrusu)
+<ul>
+<li>Örnek: VDD = 15 V, RD = 1 kΩ; VDS = 7,5 V → ID = 7,5 mA (üst akım sınırı 15 mA).</li>
+</ul>
+</li>
+<li><strong>gm = dID / dVGS = 2 × K × (VGS − VT)</strong> · gm geçiş iletkenliği (S, A/V), K katsayı (A/V²) · (ΔID ≈ gm × ΔVGS, ΔVDS = −RD × ΔID)</li>
+<li><strong>Av = −gm × RD</strong> ve <strong>Kv = |Av| = 2 × K × (VGS − VT) × RD</strong> · Kv = 2 × √(K × ID) × RD (birimsiz) · (vDS ≈ A − Kv × vS; IRF510 için pozitif DC kutuplama gerekir, labda jeneratörün OFFSET düğmesiyle)
+<ul>
+<li>Örnek (temsili): Kv = 2 / 0,20 = 10; Δt = 5 ms, T = 10 ms → φ = 180°.</li>
+<li>Video ölçümü (IRF510, 1 kHz): Kv = 0,36 V / 0,2 V ≈ 1,8; faz 180°.</li>
+</ul>
+</li>
+</ul>
+<h2 id="deney-9--transistör-anahtar"><span class="fk-d9">Deney 9 · Transistör anahtar</span></h2>
+<ul>
+<li><strong>IE = IC + IB</strong> ve <strong>IC ≈ β × IB</strong> · IE emetör, IC kolektör, IB baz akımı (A), β akım kazancı (birimsiz) · (aktif bölge)</li>
+<li><strong>IB ≈ (VS − VBE) / R1</strong> ve <strong>IC,doyum ≈ (VCC − VCE,doyum) / R2</strong> · VS giriş, VCC besleme, VBE baz-emetör, VCE,doyum doyum gerilimi (V), R1 ve R2 (Ω) · (Şekil 24; doyum koşulu β × IB ≥ IC,doyum)
+<ul>
+<li>Örnek: VS = 3,5 V (OUTPUT PULSE), β = 100 → IB = 2,8 V / 10 kΩ = 0,28 mA; β × IB = 28 mA &gt; IC,doyum = 11,9 mA → doyum, LED söner.</li>
+</ul>
+</li>
+<li><strong>ILED ≈ (VCC − VLED) / R2</strong> · ILED LED akımı (A), VLED ileri LED gerilimi (V) · (Şekil 24, düşük giriş)
+<ul>
+<li>Örnek: 12 V, 1 kΩ ve 2 V LED → 10 mA.</li>
+</ul>
+</li>
+<li><strong>IB = (VS − VBE − VLED) / (R1 + (β + 1) × R2)</strong> · IE = (β + 1) × IB, VE = VLED + IE × R2, VCE = VCC − VE (V) · (Şekil 25, aktif bölge)
+<ul>
+<li>Örnek: VS = 3,5 V, β = 100, VBE = 0,7 V, R1 = 10 kΩ, R2 = 1 kΩ, VLED = 2 V → IB ≈ 7,21 µA, IE ≈ 0,73 mA, VE ≈ 2,73 V.</li>
+</ul>
+</li>
+<li><strong>DUTY = tyüksek / T × %100</strong> · tyüksek yüksek seviye süresi (s), T periyot (s) · (kare dalga görev çevrimi; T = 1 / f)
+<ul>
+<li>Örnek: 1 Hz → T = 1 s; %50 görev çevriminde tyüksek = 0,5 s.</li>
+</ul>
+</li>
+</ul>
+<h2 id="ek--ek-bağıntılar-ve-direnç-renk-kodu">Ek · Ek bağıntılar ve direnç renk kodu</h2>
+<h3 id="ek-bağıntılar">Ek bağıntılar</h3>
+<ul>
+<li><strong>Q = C × V</strong> · Q yük (C), C kapasite (F), V gerilim (V) · (Deney 2–3; yüksüz halde R → ∞ iken sızıntı yoksa kondansatör gerilimini korur)</li>
+<li><strong>Valt = −V1 − V2</strong> · V1 ve V2 girişin pozitif ve negatif tepe büyüklükleri (V) · (Deney 3, ideal negatif kenet alt tepesi)</li>
+<li><strong>VDS = VDD − IDSS × RD + 2 × IDSS × RD × vs / VP − IDSS × RD × (vs / VP)²</strong> · gerilimler V, RD Ω · (Deney 6, tam karesel açılım)</li>
+<li><strong>VS = ID × RS</strong>, <strong>VGS = VG − VS</strong>, <strong>τ = RS × CS</strong> · RS source direnci (Ω), CS bypass kapasitesi (F), τ zaman sabiti (s) · (Deney 6, source direnci eklendiğinde)</li>
+<li><strong>rπ ≈ β × 0,026 V / IC</strong> ve <strong>RB,düz = β × RC / K − rπ</strong> · rπ küçük sinyal baz-emetör direnci (Ω) · (Deney 7, giriş direnci düzeltmesi)
+<ul>
+<li>Örnek: rπ ≈ 2236 Ω; RB,düz ≈ 19,3 kΩ.</li>
+</ul>
+</li>
+<li><strong>K = μ × ε × ω / (2 × T × L)</strong> · μ hareketlilik (m²/(V·s)), ε oksit geçirgenliği (F/m), ω kanal genişliği, T oksit kalınlığı, L kanal uzunluğu (m) · (Deney 8, fiziksel MOSFET katsayısı)</li>
+<li><strong>Kv = −2 × K × RD × VT</strong> · Kv gerilim kazancı (birimsiz) · (Deney 8, negatif eşikli tip için sıfır gate civarında geçerli)</li>
+<li><strong>VS = IB × R1 + VBE + VLED + IE × R2</strong> ve <strong>IE ≈ (VCC − VCE,doyum − VLED) / R2</strong> · (Deney 9, Şekil 25 çevre denklemi ve varsayımsal doyum akımı)
+<ul>
+<li>Örnek: VCE,doyum ≈ 0,1 V varsayımıyla 9,9 mA; fakat bu örnekte 3,5 V giriş doyum için yeterli değildir.</li>
+</ul>
+</li>
+<li><strong>P = I² × R</strong> · P güç (W), I akım (A), R direnç (Ω) · (direnç üzerinde harcanan güç)</li>
+</ul>
+<h2 id="ek--direnç-renk-kodu">Ek · Direnç renk kodu</h2>
+<p>Dört bantta ilk iki renk sayı, üçüncü çarpan, dördüncü toleranstır.</p>
+<ul>
+<li><strong>R = (10 × a + b) × çarpan</strong> · a ve b ilk iki rakam, R direnç (Ω) · (dört bantlı direnç)
+<ul>
+<li>Örnek: Kahverengi-siyah-kırmızı → 10 × 100 = 1 kΩ; turuncu çarpanla 10 kΩ.</li>
+</ul>
+</li>
+<li><strong>Siyah:</strong> rakam 0 · çarpan × 1 · tolerans yok</li>
+<li><strong>Kahverengi:</strong> rakam 1 · çarpan × 10 · tolerans ±%1</li>
+<li><strong>Kırmızı:</strong> rakam 2 · çarpan × 100 · tolerans ±%2</li>
+<li><strong>Turuncu:</strong> rakam 3 · çarpan × 1 000 · tolerans yok</li>
+<li><strong>Sarı:</strong> rakam 4 · çarpan × 10 000 · tolerans yok</li>
+<li><strong>Yeşil:</strong> rakam 5 · çarpan × 100 000 · tolerans ±%0,5</li>
+<li><strong>Mavi:</strong> rakam 6 · çarpan × 1 000 000 · tolerans ±%0,25</li>
+<li><strong>Mor:</strong> rakam 7 · çarpan × 10 000 000 · tolerans ±%0,1</li>
+<li><strong>Gri:</strong> rakam 8 · çarpan × 100 000 000 · tolerans ±%0,05</li>
+<li><strong>Beyaz:</strong> rakam 9 · çarpan × 1 000 000 000 · tolerans yok</li>
+<li><strong>Altın:</strong> rakam yok · çarpan × 0,1 · tolerans ±%5</li>
+<li><strong>Gümüş:</strong> rakam yok · çarpan × 0,01 · tolerans ±%10</li>
+<li><strong>Bantsız:</strong> rakam yok · çarpan yok · tolerans ±%20</li>
+</ul>
+</div></section></body></html>

@@ -1,0 +1,221 @@
+<!DOCTYPE html><html lang="tr" data-astro-cid-tnjq6fh4><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow"><title>Deney 8 · MOSFET&#39;li yükselteç · Elektronik Laboratuvarı</title><link rel="stylesheet" href="/elektronik-laboratuvari/_astro/yol.H2mTwHrf.css"><link rel="stylesheet" href="/elektronik-laboratuvari/_astro/_kod_.CbGwAQp0.css"></head><body data-astro-cid-tnjq6fh4><section class="kapak" data-astro-cid-tnjq6fh4><div class="ust" data-astro-cid-tnjq6fh4>Elektronik Laboratuvarı · Akdeniz Üniversitesi Fizik · final çalışma notu</div><h1 data-astro-cid-tnjq6fh4>Deney 8 · MOSFET&#39;li yükselteç</h1><p data-astro-cid-tnjq6fh4>MOSFET ile yükseltme</p><p data-astro-cid-tnjq6fh4>Kaynak: ders materyalleri ve deney föyü. Kişisel çalışma notu; hoca onayından geçmedi.</p><ol data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4>MOSFET&#39;in fiziği</li><li data-astro-cid-tnjq6fh4>Şekil-21&#39;i ezberden kur</li><li data-astro-cid-tnjq6fh4>Osiloskop ve jeneratör</li><li data-astro-cid-tnjq6fh4>Kazanç, faz ve bozulma</li><li data-astro-cid-tnjq6fh4>Bozulma ve sık hatalar</li></ol></section><section class="ders" data-astro-cid-tnjq6fh4><div class="ust" data-astro-cid-tnjq6fh4>Deney 8 · Bölüm 1</div><h1 data-astro-cid-tnjq6fh4>MOSFET&#39;in fiziği</h1><p class="oz" data-astro-cid-tnjq6fh4>Kanal oluşumu, eşik ve kazanç.</p><div class="metin" data-astro-cid-tnjq6fh4><h2 id="1-oksit-ve-kanal-nasıl-çalışır"><span class="bno">1.</span>Oksit ve kanal nasıl çalışır?</h2>
+<figure class="cizim"><a href="/elektronik-laboratuvari/cizim/d8/cizim_kanal_kesit.png" target="_blank" rel="noopener"><img src="/elektronik-laboratuvari/cizim/d8/cizim_kanal_kesit.png" alt="Oksit, gate ve terslenme kanalı kesiti" loading="lazy"></a><figcaption>Oksit, gate ve terslenme kanalı kesiti</figcaption></figure>
+<blockquote>
+<p><strong>Videoda vurgulanan</strong> <em>(kaynak: 2020-21 lab videosu)</em></p>
+<ul>
+<li>Gate kutuplaması jeneratörün OFFSET düğmesiyle yapılır.</li>
+<li>En yüksek kazanç küçük genlikte (0,1 V tepe) ve 1 kHz’de elde edilir; 1 MHz ve üstünde kazanç kalmaz.</li>
+<li>IRF510 ile kazanç yaklaşık 1,8, karşılaştırma için takılan IRF530 ile yaklaşık 44 ölçüldü; iki eleman arasındaki farkı raporunuzda yorumlayın.</li>
+<li>Yükselteç olarak BJT, MOSFET’ten çok daha büyük kazanç verdiği için daha uygundur.</li>
+<li>Finalde ağırlık transistörlerde; diyot deneylerinden bir iki düşük ağırlıklı soru gelir.</li>
+</ul>
+</blockquote>
+<p>VGS eşiği aştığında oksit altında elektronlardan oluşan n kanalı belirir ve S ile D’yi bağlar.</p>
+<p>Deneyin amacı IRF510 ile gerilim yükselteci kurup kazancı, fazı ve bozulmayı incelemektir. <strong>Föyde yok, ek bilgi — elemanın fiziği.</strong> MOSFET (metal-oksit-yarıiletken alan etkili transistör), G (gate) gerilimiyle D (drain) ve S (source) arasındaki akımı denetler.</p>
+<p>VGS, gate gerilimi ile source gerilimi arasındaki farktır. Gate, yarıiletkenden ince bir yalıtkan oksit tabakasıyla ayrılır. Bu yüzden sürekli durumda gate akımı yaklaşık sıfırdır. Gate ve kanal bir kondansatör gibi davranır; yalnız gerilim değişirken yüklenme akımı akar.</p>
+<p>Pozitif gate gerilimi p tipi gövdedeki delikleri uzaklaştırır ve elektronları oksit altına çeker. Yeterli gerilimde oluşan terslenme kanalı iki n tipi bölgeyi birleştirir. Elektronlar S’den D’ye, geleneksel drain akımı ID ise D’den S’ye akar.</p>
+<h2 id="2-irf510-neden-vgs--0-vta-kesimdedir"><span class="bno">2.</span>IRF510 neden VGS = 0 V’ta kesimdedir?</h2>
+<figure class="cizim"><a href="/elektronik-laboratuvari/cizim/d8/cizim_karakteristik.png" target="_blank" rel="noopener"><img src="/elektronik-laboratuvari/cizim/d8/cizim_karakteristik.png" alt="IRF510 kanal ve akım ilişkisi" loading="lazy"></a><figcaption>IRF510 kanal ve akım ilişkisi</figcaption></figure>
+<p>VGS eşik geriliminin üzerine çıktıkça kanal güçlenir ve drain akımı karesel olarak artar.</p>
+<p>IRF510 n kanallı zenginleştirme tipidir; eşik gerilimi VT katalogda 2–4 V aralığındadır (föyde yok). VGS = 0 V iken terslenme kanalı oluşmaz ve ideal modelde ID ≈ 0 olur. Yani IRF510 sıfır gate geriliminde kesimdedir.</p>
+<p>Yükseltilmiş sinüs elde etmek için gate ucunun VT üzerine DC olarak kutuplanması gerekir; laboratuvarda bu kutuplama jeneratörün OFFSET düğmesiyle sağlanır <em>(kaynak: 2020-21 lab videosu)</em>. VDS, drain’in source’a göre gerilimi; VDD, DC besleme gerilimidir.</p>
+<ul>
+<li><strong>Kesim (VGS ≤ VT):</strong> Kanal yoktur, ID ≈ 0.</li>
+<li><strong>Omik bölge (0 ≤ VDS &lt; VGS − VT):</strong> Kanal gerilim kontrollü direnç gibi davranır.</li>
+<li><strong>Doyum (VDS ≥ VGS − VT, VGS &gt; VT):</strong> İdeal uzun kanallı modelde:</li>
+</ul>
+<p><strong>ID = K × (VGS − VT)²</strong> (K akım katsayısı, A/V²).</p>
+<h2 id="3-çalışma-noktası-ve-kazanç-nasıl-bulunur"><span class="bno">3.</span>Çalışma noktası ve kazanç nasıl bulunur?</h2>
+<figure class="cizim"><a href="/elektronik-laboratuvari/cizim/d8/cizim_ozet_fizik.png" target="_blank" rel="noopener"><img src="/elektronik-laboratuvari/cizim/d8/cizim_ozet_fizik.png" alt="Temsili VT = 3 V için ideal doyum eğrisi" loading="lazy"></a><figcaption>Temsili VT = 3 V için ideal doyum eğrisi</figcaption></figure>
+<p>Çalışma noktası üzerindeki küçük ΔVGS değişimi, eğrinin eğimi gm oranında ΔID üretir.</p>
+<p>Çalışma noktası, sinüs yokken ölçülen sabit DC gerilim ve akımdır. Geçiş iletkenliği <strong>gm = dID / dVGS = 2 × K × (VGS − VT)</strong> (birimi A/V) olur.</p>
+<p>Gate gerilimi ΔVGS kadar değiştiğinde drain akımı yaklaşık gm × ΔVGS kadar değişir. <strong>VDS = VDD − ID × RD</strong> olduğundan <strong>ΔVDS = −RD × ΔID</strong> elde edilir. İşaretli küçük sinyal kazancı <strong>Av = −gm × RD</strong>, pozitif kazanç büyüklüğü <strong>Kv = −Av</strong> olur:</p>
+<p><strong>Kv = 2 × K × (VGS − VT) × RD = 2 × √(K × ID) × RD</strong> (doyum, küçük sinyal).</p>
+<p>Source toprağa bağlı olduğundan bu düzen ortak source yükseltecidir.</p>
+<p><strong>Fakirleştirme tipi ve föy denklemleri (s. 17, denklem 8–10):</strong> Fakirleştirme tipinde VGS = 0 V iken başlangıçta kanal vardır (IDSS sıfır gate akımı) ve VT negatiftir. Föy <strong>vDS ≈ A − Kv × vS</strong>, <strong>Kv = −2 × K × RD × VT</strong> ve <strong>K = μ × ε × ω / (2 × T × L)</strong> verir (μ hareketlilik, ε dielektrik sabiti, ω genişlik, T oksit kalınlığı, L uzunluk). Bu ifade VGS = 0 V çevresinde negatif eşikli tip için geçerlidir; IRF510 pozitif eşikli olduğundan VGS = 0 V’ta kesimdedir.</p>
+<h2 id="4-sınavda-sorulabilecekler"><span class="bno">4.</span>Sınavda sorulabilecekler</h2>
+<figure class="cizim"><a href="/elektronik-laboratuvari/cizim/d8/cizim_karakteristik.png" target="_blank" rel="noopener"><img src="/elektronik-laboratuvari/cizim/d8/cizim_karakteristik.png" alt="MOSFET çalışma bölgeleri özeti" loading="lazy"></a><figcaption>MOSFET çalışma bölgeleri özeti</figcaption></figure>
+<p>Doğrusal yükseltme için çalışma noktası kesim ile omik bölge arasında, doyumda seçilir.</p>
+<ul>
+<li><strong>Gate’ten neden sürekli akım geçmez?</strong><br>
+Cevap: Yalıtkan oksit DC akımı engeller; gate gerilimi elektrik alanla kanalı denetler.</li>
+<li><strong>IRF510 neden VGS = 0 V’ta kesimdedir?</strong><br>
+Cevap: Pozitif eşikli (2–4 V) zenginleştirme tipidir; kanal ancak VGS &gt; VT iken oluşur.</li>
+<li><strong>Geçiş iletkenliği gm nedir?</strong><br>
+Cevap: Drain akımının gate gerilimine göre türevidir; doyumda gm = 2 × K × (VGS − VT) (A/V).</li>
+<li><strong>Kv pozitifken Av neden negatiftir?</strong><br>
+Cevap: Kv kazanç büyüklüğüdür; Av, 180° faz terslemesini gösteren işaretli kazançtır.</li>
+</ul>
+</div><div class="sorular" data-astro-cid-tnjq6fh4><h2 data-astro-cid-tnjq6fh4>Kendini dene</h2><ol data-astro-cid-tnjq6fh4><li class="s" data-astro-cid-tnjq6fh4><span class="sk" data-astro-cid-tnjq6fh4>IRF510&#39;da gate akımı yaklaşık sıfırken drain akımı nasıl değişir?</span><ul data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4>A) Gate&#39;ten oksit içinden akan doğru akım kanalı doğrudan besler.</li><li data-astro-cid-tnjq6fh4>B) Gate geriliminin oluşturduğu elektrik alan oksit altındaki terslenme kanalında elektron yoğunluğunu değiştirir.</li><li data-astro-cid-tnjq6fh4>C) Source ucundan gate&#39;e akan akım drain direncini azaltır.</li><li data-astro-cid-tnjq6fh4>D) Oksit tabakası ısınınca direnci düşer ve gate akımı büyür.</li></ul></li><li class="s" data-astro-cid-tnjq6fh4><span class="sk" data-astro-cid-tnjq6fh4>IRF510&#39;un tipi nedir?</span><ul data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4>A) n kanal zenginleştirme</li><li data-astro-cid-tnjq6fh4>B) p kanal</li><li data-astro-cid-tnjq6fh4>C) JFET</li><li data-astro-cid-tnjq6fh4>D) NPN</li></ul></li><li class="s" data-astro-cid-tnjq6fh4><span class="sk" data-astro-cid-tnjq6fh4>Küçük sinyal işaretli kazancı Av nedir?</span><ul data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4>A) gm / RD</li><li data-astro-cid-tnjq6fh4>B) RD / gm</li><li data-astro-cid-tnjq6fh4>C) −gm × RD</li><li data-astro-cid-tnjq6fh4>D) VT / RD</li></ul></li><li class="s" data-astro-cid-tnjq6fh4><span class="sk" data-astro-cid-tnjq6fh4>Kv ile Av ilişkisi nedir?</span><ul data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4>A) Kv = −Av</li><li data-astro-cid-tnjq6fh4>B) Kv = Av daima</li><li data-astro-cid-tnjq6fh4>C) Kv = 1 / Av</li><li data-astro-cid-tnjq6fh4>D) Kv = RD</li></ul></li><li class="s" data-astro-cid-tnjq6fh4><span class="sk" data-astro-cid-tnjq6fh4>VGS = 0 V iken IRF510 hangi bölgededir?</span><ul data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4>A) Doyum</li><li data-astro-cid-tnjq6fh4>B) Kesim</li><li data-astro-cid-tnjq6fh4>C) Omik</li><li data-astro-cid-tnjq6fh4>D) Aktif BJT</li></ul></li></ol></div></section><section class="ders" data-astro-cid-tnjq6fh4><div class="ust" data-astro-cid-tnjq6fh4>Deney 8 · Bölüm 2</div><h1 data-astro-cid-tnjq6fh4>Şekil-21&#39;i ezberden kur</h1><p class="oz" data-astro-cid-tnjq6fh4>Bağlantı sırası ve ortak toprak.</p><div class="metin" data-astro-cid-tnjq6fh4><h2 id="1-devre-şeması-ve-bağlantı-sırası"><span class="bno">1.</span>Devre şeması ve bağlantı sırası</h2>
+<figure class="cizim sema"><a href="/elektronik-laboratuvari/cizim/d8/cizim_devre.png" target="_blank" rel="noopener"><img src="/elektronik-laboratuvari/cizim/d8/cizim_devre.png" alt="Şekil-21 devre şeması ve prob noktaları" loading="lazy" style="width:487px"></a><figcaption>Şekil-21 devre şeması ve prob noktaları</figcaption></figure>
+<p>Source ortak 0 V hattındadır; RD besleme ile drain arasında, RG giriş ile gate arasındadır.</p>
+<blockquote>
+<p>S → 0 V · D → RD → +15 V · giriş → RG → G<br>
+CH1 girişte, CH2 D’de, iki klips 0 V’ta.</p>
+</blockquote>
+<p>Föy Şekil-21 değerleri: RG = 10 kΩ (kahverengi-siyah-turuncu), RD = 1 kΩ (kahverengi-siyah-kırmızı), VDD = 15 V, giriş ≈ 0,1 V sinüs. IRF510’un yazılı yüzünü kendine çevir. Bacaklar aşağıdayken soldan sağa sıralama G–D–S’dir; metal sırt D’ye bağlıdır <em>(kaynak: 2020-21 lab videosu)</em>.</p>
+<ol>
+<li>Kaynaklar kapalıyken ortak 0 V rayını seç.</li>
+<li>IRF510’u G, D, S ayrı sıralara tak; S’yi 0 V rayına bağla.</li>
+<li>RD = 1 kΩ’u D ile +15 V rayı arasına tak.</li>
+<li>RG = 10 kΩ’u G ile ayrı bir giriş sırası arasına tak.</li>
+<li>DC kaynağı 15 V’a ayarla (ekranı kayabileceğinden ayrı voltmetreyle doğrula), çıkışı kapat; artıyı +15 V’a, eksiyi 0 V’a bağla <em>(kaynak: 2020-21 lab videosu)</em>.</li>
+<li>Jeneratör OUTPUT 50Ω kırmızısını giriş sırasına, siyahını 0 V’a bağla.</li>
+<li>CH1 ucunu girişe (10 kΩ’un giriş ucu), CH2 ucunu D’ye (çıkış D–S arasından), iki klipsi S’deki ortak 0 V’a bağla <em>(kaynak: 2020-21 lab videosu)</em>.</li>
+<li>Kısa devre kontrolü yap ve gücü aç.</li>
+</ol>
+<p><strong>Toprak tuzağı:</strong> Klipsi D’ye veya +15 V’a takarsan o düğümü şebeke toprağı üzerinden 0 V’a kısa devre edersin.</p>
+<h2 id="2-gate-kutuplaması-jeneratör-offset-düğmesi"><span class="bno">2.</span>Gate kutuplaması: jeneratör OFFSET düğmesi</h2>
+<figure class="cizim"><a href="/elektronik-laboratuvari/cizim/d8/cizim_ozet_cihaz.png" target="_blank" rel="noopener"><img src="/elektronik-laboratuvari/cizim/d8/cizim_ozet_cihaz.png" alt="Jeneratör OFFSET düğmesiyle gate kutuplaması" loading="lazy"></a><figcaption>Jeneratör OFFSET düğmesiyle gate kutuplaması</figcaption></figure>
+<p>Gate’e eşik üstü DC seviye eklenmeden IRF510 kesimde kalır ve drain 15 V’ta sabit durur.</p>
+<p>Föy Şekil-21 olduğu gibi gösterilmiştir ve şemada DC gate kutuplaması yoktur. IRF510 zenginleştirme tipi olduğundan VGS = 0 V’ta kesimdedir (VT = 2–4 V). Laboratuvarda gate kutuplaması, transistörlü yükselteçlerde olduğu gibi <strong>jeneratörün OFFSET düğmesiyle</strong> girişin DC seviyesini yukarı kaydırarak yapılır <em>(kaynak: 2020-21 lab videosu)</em>.</p>
+<h2 id="3-alternatif-ayrı-dc-kaynakla-kutuplama"><span class="bno">3.</span>Alternatif: ayrı DC kaynakla kutuplama</h2>
+<figure class="cizim sema"><a href="/elektronik-laboratuvari/cizim/d8/cizim_kutuplama.png" target="_blank" rel="noopener"><img src="/elektronik-laboratuvari/cizim/d8/cizim_kutuplama.png" alt="Alternatif: ayrı DC kaynakla kutuplama" loading="lazy" style="width:529px"></a><figcaption>Alternatif: ayrı DC kaynakla kutuplama</figcaption></figure>
+<p>Kısa alternatif olarak güç kaynağının ikinci kanalından gate’e RG üzerinden DC gerilim verilebilir.</p>
+<p>Bu alternatifte jeneratör ile DC kaynağının seri toplanabilmesi ancak ikinci kanalın galvanik yalıtımlı (topraktan bağımsız) olmasıyla mümkündür.</p>
+<h2 id="4-sınavda-sorulabilecekler"><span class="bno">4.</span>Sınavda sorulabilecekler</h2>
+<figure class="cizim sema"><a href="/elektronik-laboratuvari/cizim/d8/cizim_devre.png" target="_blank" rel="noopener"><img src="/elektronik-laboratuvari/cizim/d8/cizim_devre.png" alt="Bağlantı kontrol özeti" loading="lazy" style="width:487px"></a><figcaption>Bağlantı kontrol özeti</figcaption></figure>
+<p>Tüm dönüşler ve her iki prob klipsi source ile aynı ortak 0 V hattında birleşir.</p>
+<ul>
+<li><strong>RD nerede, RG nerede?</strong><br>
+Cevap: RD +15 V ile D arasında, RG jeneratör kırmızısı ile G arasındadır; S 0 V’tadır.</li>
+<li><strong>Prob klipsi neden D’ye takılmaz?</strong><br>
+Cevap: Jeneratör siyahı ve klips ortak topraktır; D’yi 0 V’a zorlayıp devreyi bozar.</li>
+<li><strong>RG neden kullanılır?</strong><br>
+Cevap: Gate kapasitesi dolarken geçici akımı sınırlar; kararlı DC’de üzerinde yaklaşık 0 V düşer.</li>
+<li><strong>Şekil-21’de DC gate kutuplaması çizilmiş midir?</strong><br>
+Cevap: Hayır; yükseltme için eşik üstü çalışma noktası gerekir ve laboratuvarda jeneratörün OFFSET düğmesiyle sağlanır <em>(kaynak: 2020-21 lab videosu)</em>.</li>
+</ul>
+</div><div class="sorular" data-astro-cid-tnjq6fh4><h2 data-astro-cid-tnjq6fh4>Kendini dene</h2><ol data-astro-cid-tnjq6fh4><li class="s" data-astro-cid-tnjq6fh4><span class="sk" data-astro-cid-tnjq6fh4>D gerilimi 15 V&#39;ta sabit kaldı. Hangi iki gerilimi ölçerek nedeni araştırırsın?</span><ul data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4>A) Gate-source gerilimi (VGS) ve source-toprak gerilimi (S&#39;nin 0 V bağlantısı).</li><li data-astro-cid-tnjq6fh4>B) Yalnız RG üzerindeki AC tepe gerilimi ve jeneratör frekansı.</li><li data-astro-cid-tnjq6fh4>C) CH1 prob katsayısı ve osiloskopun TIME/DIV ayarı.</li><li data-astro-cid-tnjq6fh4>D) RD&#39;nin renk kodu ve metal sırtın sıcaklığı.</li></ul></li><li class="s" data-astro-cid-tnjq6fh4><span class="sk" data-astro-cid-tnjq6fh4>CH2 ucu nereye bağlanır?</span><ul data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4>A) G</li><li data-astro-cid-tnjq6fh4>B) D</li><li data-astro-cid-tnjq6fh4>C) +15 V</li><li data-astro-cid-tnjq6fh4>D) RG&#39;nin girişine</li></ul></li><li class="s" data-astro-cid-tnjq6fh4><span class="sk" data-astro-cid-tnjq6fh4>IRF510&#39;un yazılı yüzü önde ve bacakları aşağıdayken soldan sağa bacak sırası nedir?</span><ul data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4>A) G D S</li><li data-astro-cid-tnjq6fh4>B) D S G</li><li data-astro-cid-tnjq6fh4>C) S D G</li><li data-astro-cid-tnjq6fh4>D) B C E</li></ul></li><li class="s" data-astro-cid-tnjq6fh4><span class="sk" data-astro-cid-tnjq6fh4>Şekil-21&#39;de gate DC kutuplaması çizilmiş midir?</span><ul data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4>A) Evet, RD ile</li><li data-astro-cid-tnjq6fh4>B) Evet, source ile</li><li data-astro-cid-tnjq6fh4>C) Hayır</li><li data-astro-cid-tnjq6fh4>D) Evet, CH2 ile</li></ul></li><li class="s" data-astro-cid-tnjq6fh4><span class="sk" data-astro-cid-tnjq6fh4>Laboratuvarda IRF510&#39;un gate DC kutuplaması ana yöntem olarak nasıl yapılır?</span><ul data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4>A) Fonksiyon jeneratörünün OFFSET düğmesiyle girişin DC seviyesi yukarı kaydırılarak</li><li data-astro-cid-tnjq6fh4>B) Drain ile source arasına 10 kΩ bağlanarak</li><li data-astro-cid-tnjq6fh4>C) Osiloskobun AC/DC sürgüsü GND&#39;ye alınarak</li><li data-astro-cid-tnjq6fh4>D) RD direnci kısa devre edilerek</li></ul></li></ol></div></section><section class="ders" data-astro-cid-tnjq6fh4><div class="ust" data-astro-cid-tnjq6fh4>Deney 8 · Bölüm 3</div><h1 data-astro-cid-tnjq6fh4>Osiloskop ve jeneratör</h1><p class="oz" data-astro-cid-tnjq6fh4>İki kanalı doğru ayarla ve kazancı ölç.</p><div class="metin" data-astro-cid-tnjq6fh4><h2 id="1-osiloskop-ve-jeneratör-ayarları"><span class="bno">1.</span>Osiloskop ve jeneratör ayarları</h2>
+<figure class="cizim"><a href="/elektronik-laboratuvari/cizim/d8/cizim_dalga.png" target="_blank" rel="noopener"><img src="/elektronik-laboratuvari/cizim/d8/cizim_dalga.png" alt="İki kanallı giriş ve çıkış ayarı" loading="lazy"></a><figcaption>İki kanallı giriş ve çıkış ayarı</figcaption></figure>
+<p>CH1 küçük giriş sinüsünü, CH2 ters fazlı ve daha büyük drain çıkışını aynı zaman ekseninde gösterir.</p>
+<p>Önce GND konumunda iki kanalın sıfır çizgisini ayarla; ölçek değiştirince sıfır çizgisini GND ile yeniden hizala <em>(kaynak: 2020-21 lab videosu)</em>. Prob anahtarının X1’de olduğunu (X10’da okunan değer ×10) ve VARIABLE (Matrix MOS-620CH’de SWP. VAR.) düğmelerinin CAL konumunda bulunduğunu doğrula <em>(kaynak: lab cihaz fotoğrafı)</em>. İki kanalı birlikte görmek için Protek 6502A’da ALT veya CHOP, Matrix MOS-620CH’de MODE sürgüsünü DUAL konumuna al <em>(kaynak: lab cihaz fotoğrafı)</em>.</p>
+<p><strong>GW GFG-8015G</strong> jeneratöründe sinüs (<code>FUNCTION</code>) ve <code>OUTPUT 50Ω</code> seç; frekans = kadran değeri × RANGE (1 kHz için kadran 1,0 × 1K) olur <em>(kaynak: lab cihaz fotoğrafı)</em>. Genlik ekranı olmadığından genliği osiloskoptan oku. Föy yaklaşık 0,1 V giriş ister; laboratuvarda <strong>1 kHz, 0,1 V genlikli (tepe)</strong> sinüs kullanıldı <em>(kaynak: 2020-21 lab videosu)</em>.</p>
+<table>
+<thead>
+<tr>
+<th>Ölçüm aşaması</th>
+<th>CH1 (giriş)</th>
+<th>CH2 (drain)</th>
+<th>Zaman ve tetik</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>DC çalışma noktası</td>
+<td>DC, 1–2 V/bölme</td>
+<td>DC, 5 V/bölme</td>
+<td>DUAL, AUTO</td>
+</tr>
+<tr>
+<td>Lab ana ayarı (1 kHz)</td>
+<td>AC, 0,1 V/bölme</td>
+<td>AC, 1 V/bölme</td>
+<td>DUAL, SOURCE CH1, AUTO</td>
+</tr>
+<tr>
+<td>Küçük AC inceleme</td>
+<td>AC, 50 mV/bölme</td>
+<td>AC, dalgaya göre</td>
+<td>SOURCE CH1, AUTO</td>
+</tr>
+</tbody>
+</table>
+<p>Her kanalda <strong>Vpp = bölme × VOLTS/DIV × prob katsayısı</strong>. Faz farkı için GND’de iki sıfır çizgisini çakıştır; aynı yöndeki sıfır geçişleri arasındaki Δt süresini ölç.</p>
+<h2 id="2-çalışma-noktası-ve-ofset"><span class="bno">2.</span>Çalışma noktası ve ofset</h2>
+<figure class="cizim"><a href="/elektronik-laboratuvari/cizim/d8/cizim_ozet_cihaz.png" target="_blank" rel="noopener"><img src="/elektronik-laboratuvari/cizim/d8/cizim_ozet_cihaz.png" alt="3 V örnek DC ofsetli 0,1 V tepe sinüs" loading="lazy"></a><figcaption>3 V örnek DC ofsetli 0,1 V tepe sinüs</figcaption></figure>
+<p>Büyük DC ofsetli küçük sinüsü 50 mV/bölmede görmek için AC kuplajla sabit seviye kaldırılır.</p>
+<p>3 V DC ofset, 50 mV/bölme ölçeğinde 60 bölme eder ve iz ekran dışına çıkar. AC kuplaj seri kondansatörle DC bileşeni engeller, küçük sinüsü büyütmeni sağlar. ATT −20 dB gerilimi 10 kat azaltır (föyde yok); DUTY sinüste kullanılmaz <em>(kaynak: lab cihaz fotoğrafı)</em>.</p>
+<p>Laboratuvarda gate kutuplaması <strong>jeneratörün OFFSET düğmesiyle</strong> girişin DC seviyesini yukarı kaydırarak yapılır; güç kaynağı ekranı kayabileceğinden VDD ve VGS değerleri ayrı voltmetreyle doğrulanır <em>(kaynak: 2020-21 lab videosu)</em>. Kısa alternatif olarak galvanik yalıtımlı ikinci bir DC kanaldan gate’e RG üzerinden DC verilebilir.</p>
+<p>DC çalışma noktası ayarlanırken drain seviyesi CH2 DC kuplajda izlenir. Simetrik salınım için <strong>VDD / 2 = 7,5 V</strong> temsili bir başlangıçtır; kesin gate gerilimi transistöre bağlıdır.</p>
+<h2 id="3-sınavda-sorulabilecekler"><span class="bno">3.</span>Sınavda sorulabilecekler</h2>
+<figure class="cizim"><a href="/elektronik-laboratuvari/cizim/d8/cizim_dalga.png" target="_blank" rel="noopener"><img src="/elektronik-laboratuvari/cizim/d8/cizim_dalga.png" alt="Ölçüm ayarları özeti" loading="lazy"></a><figcaption>Ölçüm ayarları özeti</figcaption></figure>
+<p>Aynı zaman tabanında iki kanalın tepe-tepe yüksekliği ve faz gecikmesi doğrudan okunur.</p>
+<ul>
+<li><strong>AC kuplaj ile DC kuplaj farkı nedir?</strong><br>
+Cevap: DC kuplaj sabit ve değişken bileşeni birlikte gösterir; AC kuplaj DC seviyeyi engeller.</li>
+<li><strong>VARIABLE CAL’da olmazsa ne olur?</strong><br>
+Cevap: VOLTS/DIV ölçeği geçersizleşir ve genlik hesabı yanlış çıkar.</li>
+<li><strong>GND konumu ne işe yarar?</strong><br>
+Cevap: Girişi ayırıp ekranda 0 V referans çizgisini yerleştirmeni sağlar.</li>
+<li><strong>Neden 50 mV/bölmede AC kuplaj gerekir?</strong><br>
+Cevap: Büyük DC ofset (örneğin 3 V = 60 bölme) izi ekran dışına taşır.</li>
+</ul>
+</div><div class="sorular" data-astro-cid-tnjq6fh4><h2 data-astro-cid-tnjq6fh4>Kendini dene</h2><ol data-astro-cid-tnjq6fh4><li class="s" data-astro-cid-tnjq6fh4><span class="sk" data-astro-cid-tnjq6fh4>Faz farkını ölçmeden önce iki kanalın sıfır çizgisi neden GND konumunda aynı yatay çizgiye hizalanır?</span><ul data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4>A) Genlik katsayısını 10× yapmak için.</li><li data-astro-cid-tnjq6fh4>B) İki dalganın aynı yöndeki sıfır geçişleri arasındaki Δt süresini doğru okumak için.</li><li data-astro-cid-tnjq6fh4>C) Jeneratörün DC ofsetini artırmak için.</li><li data-astro-cid-tnjq6fh4>D) CH2&#39;yi terslemek için.</li></ul></li><li class="s" data-astro-cid-tnjq6fh4><span class="sk" data-astro-cid-tnjq6fh4>DC çalışma noktası hangi kuplajla görülür?</span><ul data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4>A) AC</li><li data-astro-cid-tnjq6fh4>B) DC</li><li data-astro-cid-tnjq6fh4>C) GND</li><li data-astro-cid-tnjq6fh4>D) ALT</li></ul></li><li class="s" data-astro-cid-tnjq6fh4><span class="sk" data-astro-cid-tnjq6fh4>GFG-8015G jeneratöründe giriş sinüsünün genliği nereden okunur?</span><ul data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4>A) Jeneratör ekranından</li><li data-astro-cid-tnjq6fh4>B) DUTY düğmesinden</li><li data-astro-cid-tnjq6fh4>C) Osiloskopta bölme × VOLTS/DIV × prob katsayısı ile</li><li data-astro-cid-tnjq6fh4>D) Tetik LEVEL düğmesinden</li></ul></li><li class="s" data-astro-cid-tnjq6fh4><span class="sk" data-astro-cid-tnjq6fh4>DC ofseti büyükken (örneğin 3 V) küçük AC sinüsü 50 mV/bölmede nasıl ölçersin?</span><ul data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4>A) GND kuplajla</li><li data-astro-cid-tnjq6fh4>B) AC kuplaj, 50 mV/bölme ile</li><li data-astro-cid-tnjq6fh4>C) DC kuplaj, 50 mV/bölme ile</li><li data-astro-cid-tnjq6fh4>D) X-Y modunda</li></ul></li><li class="s" data-astro-cid-tnjq6fh4><span class="sk" data-astro-cid-tnjq6fh4>GW GFG-8015G jeneratöründe 1 kHz çıkış elde etmek için frekans kadranı ve RANGE düğmesi nasıl ayarlanır?</span><ul data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4>A) Kadran 1,0 ve RANGE 1K</li><li data-astro-cid-tnjq6fh4>B) Kadran 1,0 ve RANGE 100</li><li data-astro-cid-tnjq6fh4>C) Kadran 0,2 ve RANGE 10K</li><li data-astro-cid-tnjq6fh4>D) Kadran 2,0 ve RANGE 100K</li></ul></li></ol></div></section><section class="ders" data-astro-cid-tnjq6fh4><div class="ust" data-astro-cid-tnjq6fh4>Deney 8 · Bölüm 4</div><h1 data-astro-cid-tnjq6fh4>Kazanç, faz ve bozulma</h1><p class="oz" data-astro-cid-tnjq6fh4>Örnek hesap ve sınav tekrarı.</p><div class="metin" data-astro-cid-tnjq6fh4><h2 id="1-beklenen-ekran-ve-hesap"><span class="bno">1.</span>Beklenen ekran ve hesap</h2>
+<figure class="cizim"><a href="/elektronik-laboratuvari/cizim/d8/cizim_olcum.png" target="_blank" rel="noopener"><img src="/elektronik-laboratuvari/cizim/d8/cizim_olcum.png" alt="Temsili giriş ve çıkış ölçümü" loading="lazy"></a><figcaption>Temsili giriş ve çıkış ölçümü</figcaption></figure>
+<p>Giriş yükselirken drain akımı artar, RD düşümü büyür ve çıkış dalgası 180° ters fazlı düşer.</p>
+<p>Föy giriş/çıkış genliklerini, faz farkını ve giriş ≈ 1 V’a artırılırken çıkış değişimini ister. Kutuplamasız IRF510’da D ≈ 15 V sabit kalır. Uygun DC kutuplamayla iki dalga yaklaşık 180° ters fazlıdır.</p>
+<p><strong>Gerçek lab ölçümü (1 kHz, 0,1 V tepe = 0,20 V tepe-tepe sinüs)</strong> <em>(kaynak: 2020-21 lab videosu)</em>:</p>
+<ul>
+<li><strong>IRF510:</strong> Çıkış <strong>0,36 V tepe-tepe</strong> → kazanç <strong>Kv ≈ 1,8</strong>, faz <strong>180°</strong>. Frekans <strong>100 kHz</strong>’e çıkınca kazanç ≈ <strong>1,7</strong>, <strong>1 MHz ve üstünde</strong> kazanç kalmıyor.</li>
+<li><strong>Karşılaştırma (IRF530):</strong> Aynı devrede IRF530 takıldığında çıkış <strong>8,8 V tepe-tepe</strong> → kazanç <strong>Kv ≈ 44</strong>, faz <strong>180°</strong>. En yüksek kazanç küçük genlikte (0,1 V) ve 1 kHz’de görülür; yükselteç olarak BJT çok daha büyük kazanç verdiği için MOSFET’ten daha uygundur.</li>
+</ul>
+<p><strong>Temsili ölçüm (föyde yok, 1× prob):</strong> CH1 50 mV/bölmede 4 bölme, CH2 1 V/bölmede 2 bölme olsun.</p>
+<ul>
+<li><strong>Vin,pp</strong> = 4 × 0,05 V = 0,20 V (tepe 0,10 V) · <strong>Vout,pp</strong> = 2 × 1 V = 2 V (tepe 1 V).</li>
+<li><strong>Genlik oranı (kazanç büyüklüğü):</strong> <strong>Kv = Vout,pp / Vin,pp = 2 V / 0,20 V = 10</strong> · <strong>İşaretli kazanç:</strong> <strong>Av ≈ −10</strong> (ters faz).</li>
+<li><strong>Frekans ve faz (2 ms/bölme):</strong> Periyot T = 5 × 2 ms = 10 ms → <strong>f = 1 / 0,010 s = 100 Hz</strong>. Sıfır geçişleri arası Δt = 2,5 × 2 ms = 5 ms → <strong>faz = 360° × 5 ms / 10 ms = 180°</strong>.</li>
+<li><strong>Çalışma noktası (VD = 7,5 V):</strong> <strong>ID = (15 − 7,5) V / 1000 Ω = 7,5 mA</strong> (dirençle sınırlı en büyük ID = 15 V / 1000 Ω = 15 mA).</li>
+</ul>
+<h2 id="2-sınavda-sorulabilecekler"><span class="bno">2.</span>Sınavda sorulabilecekler</h2>
+<figure class="cizim"><a href="/elektronik-laboratuvari/cizim/d8/cizim_ozet_olcum.png" target="_blank" rel="noopener"><img src="/elektronik-laboratuvari/cizim/d8/cizim_ozet_olcum.png" alt="Kazanç ve faz özeti" loading="lazy"></a><figcaption>Kazanç ve faz özeti</figcaption></figure>
+<p>Çıkış genliği girişin Kv katı olurken tepeler yarım periyot kaymış görünür.</p>
+<ul>
+<li><strong>Neden çıkış ters fazlıdır?</strong><br>
+Cevap: ID artınca RD düşümü artar; VDS = VDD − ID × RD olduğundan giriş yükselirken çıkış düşer.</li>
+<li><strong>Giriş büyütüldüğünde ne olur?</strong><br>
+Cevap: Kare yasa asimetrik bozulma yaratır; kesim ve omik sınırlarda tepeler kırpılır.</li>
+<li><strong>Föyün kazanç formülü nedir?</strong><br>
+Cevap: Kv = −2 × K × RD × VT; K = μ × ε × ω / (2 × T × L) (sıfır VGS, negatif eşikli tip için).</li>
+<li><strong>IRF510 ile IRF530 arasında laboratuvarda nasıl bir fark gözlendi?</strong><br>
+Cevap: 1 kHz, 0,1 V tepe girişte IRF510 ile Kv ≈ 1,8 (0,36 V tepe-tepe), IRF530 ile Kv ≈ 44 (8,8 V tepe-tepe) ölçüldü <em>(kaynak: 2020-21 lab videosu)</em>.</li>
+</ul>
+</div><div class="sorular" data-astro-cid-tnjq6fh4><h2 data-astro-cid-tnjq6fh4>Kendini dene</h2><ol data-astro-cid-tnjq6fh4><li class="s" data-astro-cid-tnjq6fh4><span class="sk" data-astro-cid-tnjq6fh4>0,2 Vpp giriş, 2 Vpp çıkış kazancı?</span><ul data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4>A) 0,1</li><li data-astro-cid-tnjq6fh4>B) 10</li><li data-astro-cid-tnjq6fh4>C) 20</li><li data-astro-cid-tnjq6fh4>D) 2</li></ul></li><li class="s" data-astro-cid-tnjq6fh4><span class="sk" data-astro-cid-tnjq6fh4>T=10 ms, Δt=5 ms faz farkı?</span><ul data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4>A) 90°</li><li data-astro-cid-tnjq6fh4>B) 360°</li><li data-astro-cid-tnjq6fh4>C) 180°</li><li data-astro-cid-tnjq6fh4>D) 0°</li></ul></li><li class="s" data-astro-cid-tnjq6fh4><span class="sk" data-astro-cid-tnjq6fh4>Kesimde drain yaklaşık?</span><ul data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4>A) 0 V</li><li data-astro-cid-tnjq6fh4>B) 15 V</li><li data-astro-cid-tnjq6fh4>C) −15 V</li><li data-astro-cid-tnjq6fh4>D) VT</li></ul></li><li class="s" data-astro-cid-tnjq6fh4><span class="sk" data-astro-cid-tnjq6fh4>Drain DC 7,5 V ise ID?</span><ul data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4>A) 15 mA</li><li data-astro-cid-tnjq6fh4>B) 0 mA</li><li data-astro-cid-tnjq6fh4>C) 7,5 mA</li><li data-astro-cid-tnjq6fh4>D) 75 mA</li></ul></li><li class="s" data-astro-cid-tnjq6fh4><span class="sk" data-astro-cid-tnjq6fh4>Laboratuvarda 1 kHz, 0,1 V tepe sinüs girişle IRF510 ve IRF530 için ölçülen kazançlar nasıl karşılaştırılır?</span><ul data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4>A) IRF510 yaklaşık 1,8 kazanç verirken IRF530 yaklaşık 44 kazanç verir</li><li data-astro-cid-tnjq6fh4>B) İkisi de tam 10 kazanç verir</li><li data-astro-cid-tnjq6fh4>C) IRF510 44 kazanç verirken IRF530 yükseltme yapmaz</li><li data-astro-cid-tnjq6fh4>D) 1 MHz&#39;de ikisinin de kazancı iki katına çıkar</li></ul></li></ol></div></section><section class="ders" data-astro-cid-tnjq6fh4><div class="ust" data-astro-cid-tnjq6fh4>Deney 8 · Bölüm 5</div><h1 data-astro-cid-tnjq6fh4>Bozulma ve sık hatalar</h1><p class="oz" data-astro-cid-tnjq6fh4>Büyük sinyalde çalışma bölgeleri ve hata teşhisi.</p><div class="metin" data-astro-cid-tnjq6fh4><h2 id="1-bozulma-ve-hata-teşhisi"><span class="bno">1.</span>Bozulma ve hata teşhisi</h2>
+<figure class="cizim"><a href="/elektronik-laboratuvari/cizim/d8/cizim_bozulma.png" target="_blank" rel="noopener"><img src="/elektronik-laboratuvari/cizim/d8/cizim_bozulma.png" alt="Büyük sinyalde asimetrik bozulma ve kırpılma" loading="lazy"></a><figcaption>Büyük sinyalde asimetrik bozulma ve kırpılma</figcaption></figure>
+<p>Giriş genliği büyüdükçe çıkış üst tepesi 15 V’ta kesime, alt tepesi 0 V’a yakın omik bölgeye çarpıp düzleşir.</p>
+<p><strong>Bozulmanın nedeni (föyde yok, ek bilgi):</strong> ID ile VGS arasındaki karesel ilişki büyük sinyalde iki yarıyı eşit büyütmez. Negatif giriş yarısında kesime gidilince çıkışın üst tepesi 15 V’a, pozitif yarıda omik bölgeye geçilince alt tepesi 0 V’a yaklaşır. Tepeler düzleşir (kırpılma) ve harmonikler oluşur.</p>
+<p><strong>Lab gözlemi</strong> <em>(kaynak: 2020-21 lab videosu)</em>: Karşılaştırma için takılan IRF530’da giriş 1 V’a doğru artırılınca çıkış üstten ve alttan kırpıldı, kazanç düştü (50 mV girişte kazanç ≈ 30). IRF510’da ise kazanç düşük olduğundan 1 V’a kadar kırpılma olmadan kazanç değişmedi.</p>
+<table>
+<thead>
+<tr>
+<th>Belirti</th>
+<th>Olası neden</th>
+<th>Kontrol</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Çıkış 15 V’ta düz</td>
+<td>Kesim (kutuplama yok) veya S kopuk</td>
+<td>CH2 DC seviyesi, VGS (OFFSET) ve S toprağı</td>
+</tr>
+<tr>
+<td>Ters faz görünmüyor</td>
+<td>CH2 tersleme açık veya tetik/prob hatası</td>
+<td>Protek 6502A’da CH2 INVERT, Matrix MOS-620CH’de CH2 INV kapalı <em>(kaynak: lab cihaz fotoğrafı)</em>; CH1 girişte, CH2 D’de</td>
+</tr>
+<tr>
+<td>Kazanç düşük / faz kayık</td>
+<td>Büyük sinyal kırpılması veya yüksek f</td>
+<td>Girişi küçült; RG–gate kapasitesi etkisi (1 MHz ve üstünde kazanç kalmaz)</td>
+</tr>
+<tr>
+<td>Çalışma noktası kayık</td>
+<td>Yanlış VDD veya metal sırt kısa devresi</td>
+<td>DC kaynağı 15 V’u voltmetreyle doğrula, metal sırt yalıtımı</td>
+</tr>
+</tbody>
+</table>
+<p>Girişi yavaşça ≈ 1 V’a artırırken her adımda Vpp değerlerini kaydet (Vpp ile tepeyi karıştırma). Yüzde fark = |ölçülen − teorik| / |teorik| × %100; gerçek K ve ölçüm olmadan hesaplanmaz.</p>
+<h2 id="2-sınavda-sorulabilecekler"><span class="bno">2.</span>Sınavda sorulabilecekler</h2>
+<figure class="cizim"><a href="/elektronik-laboratuvari/cizim/d8/cizim_ozet_hata.png" target="_blank" rel="noopener"><img src="/elektronik-laboratuvari/cizim/d8/cizim_ozet_hata.png" alt="İdealize kırpılma modeli, temsili VT = 3 V" loading="lazy"></a><figcaption>İdealize kırpılma modeli, temsili VT = 3 V</figcaption></figure>
+<p>Çalışma noktası sınırlarına yaklaştıkça sinüs tepeleri kesilerek doğrusal yükseltme bozulur.</p>
+<ul>
+<li><strong>Neden büyük girişte doğrusal yükseltme sona erer?</strong><br>
+Cevap: Drain akımı VGS ile karesel değişir ve çıkış besleme/omik sınırlarına ulaşır.</li>
+<li><strong>Gate kapasitesi yüksek frekansta ne yapar?</strong><br>
+Cevap: RG üzerinden dolup boşalması geciktiğinden gate sinyali zayıflayabilir ve faz kayar.</li>
+<li><strong>Çıkış 15 V’ta sabitse ne düşünülür?</strong><br>
+Cevap: MOSFET kesimde olabilir; önce VGS ve source toprak bağlantısı ölçülür.</li>
+</ul>
+</div><div class="sorular" data-astro-cid-tnjq6fh4><h2 data-astro-cid-tnjq6fh4>Kendini dene</h2><ol data-astro-cid-tnjq6fh4><li class="s" data-astro-cid-tnjq6fh4><span class="sk" data-astro-cid-tnjq6fh4>Büyük genlikli giriş sinüsünde çıkış neden asimetrik bozulur ve tepeleri düzleşir?</span><ul data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4>A) ID ile VGS ilişkisi kareseldir ve çıkış kesim (15 V) ile omik bölge (0 V) sınırlarına çarpar.</li><li data-astro-cid-tnjq6fh4>B) RD direnci giriş genliği arttıkça sıfırlanır.</li><li data-astro-cid-tnjq6fh4>C) Osiloskop AC kuplajı dalgayı her zaman kare dalgaya çevirir.</li><li data-astro-cid-tnjq6fh4>D) Yalıtkan oksit büyük sinyalde kısa devre olur.</li></ul></li><li class="s" data-astro-cid-tnjq6fh4><span class="sk" data-astro-cid-tnjq6fh4>Girişin negatif yarısında kesime ulaşılırsa çıkış gerilimi neye yaklaşır?</span><ul data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4>A) 15 V&#39;a yaklaşır</li><li data-astro-cid-tnjq6fh4>B) 0 V&#39;a yaklaşır</li><li data-astro-cid-tnjq6fh4>C) −15 V olur</li><li data-astro-cid-tnjq6fh4>D) Daima 7,5 V kalır</li></ul></li><li class="s" data-astro-cid-tnjq6fh4><span class="sk" data-astro-cid-tnjq6fh4>Yüksek frekansta kazancı ne azaltabilir?</span><ul data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4>A) RD&#39;nin rengi</li><li data-astro-cid-tnjq6fh4>B) RG üzerinden dolup boşalan gate kapasitesi</li><li data-astro-cid-tnjq6fh4>C) DC ray etiketi</li><li data-astro-cid-tnjq6fh4>D) LED</li></ul></li><li class="s" data-astro-cid-tnjq6fh4><span class="sk" data-astro-cid-tnjq6fh4>Büyük sinyalde ölçülen genlik oranı için ne doğrudur?</span><ul data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4>A) Her zaman gm × RD&#39;ye eşittir</li><li data-astro-cid-tnjq6fh4>B) Her zaman 1&#39;dir</li><li data-astro-cid-tnjq6fh4>C) Doğrusal küçük sinyal kazancından farklı olabilir</li><li data-astro-cid-tnjq6fh4>D) Her zaman 0&#39;dır</li></ul></li><li class="s" data-astro-cid-tnjq6fh4><span class="sk" data-astro-cid-tnjq6fh4>Laboratuvarda giriş genliği 1 V&#39;a doğru artırıldığında IRF530 ile IRF510 arasında ne fark gözlendi?</span><ul data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4>A) IRF530&#39;da çıkış üstten ve alttan kırpılıp kazanç düştü; IRF510&#39;da 1 V&#39;a kadar kazanç değişmedi</li><li data-astro-cid-tnjq6fh4>B) IRF510 hemen kırpıldı; IRF530&#39;da hiç bozulma olmadı</li><li data-astro-cid-tnjq6fh4>C) İkisinde de çıkış 15 V&#39;ta sabit kaldı</li><li data-astro-cid-tnjq6fh4>D) İkisinde de faz farkı 0° oldu</li></ul></li></ol></div></section><section class="anahtar metin" data-astro-cid-tnjq6fh4><h1 style="font:800 22pt/1.1 var(--yazi)" data-astro-cid-tnjq6fh4>Cevap anahtarı ve açıklamalar</h1><div data-astro-cid-tnjq6fh4><h2 data-astro-cid-tnjq6fh4>Bölüm 1: MOSFET&#39;in fiziği</h2><ol data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4><strong data-astro-cid-tnjq6fh4>B)</strong> Gate geriliminin oluşturduğu elektrik alan oksit altındaki terslenme kanalında elektron yoğunluğunu değiştirir.. Yalıtkan oksit DC gate akımını engeller; pozitif gate gerilimi elektrik alanıyla elektronları yüzeye çekerek kanalın iletkenliğini denetler.</li><li data-astro-cid-tnjq6fh4><strong data-astro-cid-tnjq6fh4>A)</strong> n kanal zenginleştirme. Pozitif eşikli n kanallı zenginleştirme tipi MOSFET&#39;tir.</li><li data-astro-cid-tnjq6fh4><strong data-astro-cid-tnjq6fh4>C)</strong> −gm × RD. Drain akımındaki artış RD düşümünü büyütüp çıkışı düşürdüğünden Av = −gm × RD olur.</li><li data-astro-cid-tnjq6fh4><strong data-astro-cid-tnjq6fh4>A)</strong> Kv = −Av. Kv pozitif kazanç büyüklüğüdür; Denklem 8 eksi işaretini Kv&#39;nin dışına koyar.</li><li data-astro-cid-tnjq6fh4><strong data-astro-cid-tnjq6fh4>B)</strong> Kesim. Pozitif eşikli (2–4 V) zenginleştirme tipi olduğundan VGS = 0 V&#39;ta kanal oluşmaz ve kesimdedir.</li></ol></div><div data-astro-cid-tnjq6fh4><h2 data-astro-cid-tnjq6fh4>Bölüm 2: Şekil-21&#39;i ezberden kur</h2><ol data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4><strong data-astro-cid-tnjq6fh4>A)</strong> Gate-source gerilimi (VGS) ve source-toprak gerilimi (S&#39;nin 0 V bağlantısı).. D ≈ 15 V ise ID ≈ 0 demektir (kesim); gate&#39;in eşik (2–4 V) üstünde kutuplanıp kutuplanmadığını (VGS) ve S&#39;nin 0 V&#39;a bağlı olup olmadığını ölçmek nedeni buldurur.</li><li data-astro-cid-tnjq6fh4><strong data-astro-cid-tnjq6fh4>B)</strong> D. Çıkış VDS ölçülür; S ortak toprakta olduğundan CH2 ucu D&#39;ye gider.</li><li data-astro-cid-tnjq6fh4><strong data-astro-cid-tnjq6fh4>A)</strong> G D S. Yazılı yüz kendine dönük, bacaklar aşağıdayken soldan sağa G–D–S&#39;dir.</li><li data-astro-cid-tnjq6fh4><strong data-astro-cid-tnjq6fh4>C)</strong> Hayır. Şekilde DC gate kutuplaması yoktur; laboratuvarda jeneratörün OFFSET düğmesiyle sağlanır (kaynak: 2020-21 lab videosu).</li><li data-astro-cid-tnjq6fh4><strong data-astro-cid-tnjq6fh4>A)</strong> Fonksiyon jeneratörünün OFFSET düğmesiyle girişin DC seviyesi yukarı kaydırılarak. Transistörlü yükselteçlerde olduğu gibi jeneratörün OFFSET düğmesiyle çalışma noktası ayarlanır (kaynak: 2020-21 lab videosu).</li></ol></div><div data-astro-cid-tnjq6fh4><h2 data-astro-cid-tnjq6fh4>Bölüm 3: Osiloskop ve jeneratör</h2><ol data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4><strong data-astro-cid-tnjq6fh4>B)</strong> İki dalganın aynı yöndeki sıfır geçişleri arasındaki Δt süresini doğru okumak için.. Ortak yatay sıfır çizgisi, giriş ve çıkışın karşılık gelen sıfır geçişleri arasındaki süre farkını (Δt) hatasız okumanı sağlar.</li><li data-astro-cid-tnjq6fh4><strong data-astro-cid-tnjq6fh4>B)</strong> DC. Sabit DC seviye yalnız DC kuplajda korunur.</li><li data-astro-cid-tnjq6fh4><strong data-astro-cid-tnjq6fh4>C)</strong> Osiloskopta bölme × VOLTS/DIV × prob katsayısı ile. Jeneratörün genlik ekranı olmadığından genlik osiloskoptan okunur.</li><li data-astro-cid-tnjq6fh4><strong data-astro-cid-tnjq6fh4>B)</strong> AC kuplaj, 50 mV/bölme ile. 3 V ofset 50 mV/bölmede 60 bölme edip izi ekran dışına atar; AC kuplaj sabit bileşeni engeller.</li><li data-astro-cid-tnjq6fh4><strong data-astro-cid-tnjq6fh4>A)</strong> Kadran 1,0 ve RANGE 1K. Çıkış frekansı kadran değeri × RANGE çarpımıdır; 1,0 × 1K = 1 kHz olur (kaynak: lab cihaz fotoğrafı).</li></ol></div><div data-astro-cid-tnjq6fh4><h2 data-astro-cid-tnjq6fh4>Bölüm 4: Kazanç, faz ve bozulma</h2><ol data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4><strong data-astro-cid-tnjq6fh4>B)</strong> 10. 2 / 0,2 = 10.</li><li data-astro-cid-tnjq6fh4><strong data-astro-cid-tnjq6fh4>C)</strong> 180°. 360 × 5 / 10 = 180°.</li><li data-astro-cid-tnjq6fh4><strong data-astro-cid-tnjq6fh4>B)</strong> 15 V. ID≈0 olduğundan RD&#39;de gerilim düşümü yoktur.</li><li data-astro-cid-tnjq6fh4><strong data-astro-cid-tnjq6fh4>C)</strong> 7,5 mA. (15−7,5) V / 1000 Ω = 0,0075 A.</li><li data-astro-cid-tnjq6fh4><strong data-astro-cid-tnjq6fh4>A)</strong> IRF510 yaklaşık 1,8 kazanç verirken IRF530 yaklaşık 44 kazanç verir. Videoda 0,20 V tepe-tepe girişte IRF510 ile 0,36 V tepe-tepe (Kv ≈ 1,8), IRF530 ile 8,8 V tepe-tepe (Kv ≈ 44) ölçüldü; 1 MHz ve üstünde kazanç kalmıyor (kaynak: 2020-21 lab videosu).</li></ol></div><div data-astro-cid-tnjq6fh4><h2 data-astro-cid-tnjq6fh4>Bölüm 5: Bozulma ve sık hatalar</h2><ol data-astro-cid-tnjq6fh4><li data-astro-cid-tnjq6fh4><strong data-astro-cid-tnjq6fh4>A)</strong> ID ile VGS ilişkisi kareseldir ve çıkış kesim (15 V) ile omik bölge (0 V) sınırlarına çarpar.. Kare yasa iki yarıyı eşit büyütmez; kesime girilince üst tepe 15 V&#39;ta, omik bölgede alt tepe 0 V&#39;a yakın düzleşir (kırpılma).</li><li data-astro-cid-tnjq6fh4><strong data-astro-cid-tnjq6fh4>A)</strong> 15 V&#39;a yaklaşır. Drain akımı kesilince RD üzerindeki gerilim düşümü yok olur ve D beslemeye (15 V) yaklaşır.</li><li data-astro-cid-tnjq6fh4><strong data-astro-cid-tnjq6fh4>B)</strong> RG üzerinden dolup boşalan gate kapasitesi. RG ve gate kapasitesi yüksek frekansta gate&#39;e ulaşan sinyali zayıflatabilir ve faz kaydırabilir.</li><li data-astro-cid-tnjq6fh4><strong data-astro-cid-tnjq6fh4>C)</strong> Doğrusal küçük sinyal kazancından farklı olabilir. Karesel karakteristik ve kırpılma büyük sinyalde genlik oranını değiştirir.</li><li data-astro-cid-tnjq6fh4><strong data-astro-cid-tnjq6fh4>A)</strong> IRF530&#39;da çıkış üstten ve alttan kırpılıp kazanç düştü; IRF510&#39;da 1 V&#39;a kadar kazanç değişmedi. Kazancı çok daha büyük olan IRF530 giriş büyüyünce üstten ve alttan kırpıldı; düşük kazançlı IRF510&#39;da 1 V&#39;a kadar kazanç değişmedi (kaynak: 2020-21 lab videosu).</li></ol></div></section></body></html>

@@ -1,0 +1,199 @@
+<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow"><meta name="description" content="Ölçüm modüllerini tek yerde toplayan ve hepsine elektrik veren kasa."><title>Kılavuz · NIM kasası ve güç kaynağı · Nükleer Fizik Laboratuvarı</title><link rel="stylesheet" href="/nukleer-fizik-laboratuvari/_astro/yazi.SN_6mmTx.css"><link rel="stylesheet" href="/nukleer-fizik-laboratuvari/_astro/Sayfa.yapDw-Qb.css"></head><body><svg class="gizli-svg" aria-hidden="true"><defs><filter id="el" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".022" numOctaves="2" seed="7"></feTurbulence><feDisplacementMap in="SourceGraphic" scale="3.2" xChannelSelector="R" yChannelSelector="G"></feDisplacementMap></filter><filter id="el2" x="-3%" y="-10%" width="106%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".03" numOctaves="1" seed="3"></feTurbulence><feDisplacementMap in="SourceGraphic" scale="1.6" xChannelSelector="R" yChannelSelector="G"></feDisplacementMap></filter></defs></svg><nav class="site-serit" aria-label="Fizik siteleri"><div><a href="/">Dersler</a><a href="/elektronik-laboratuvari/">Elektronik Lab</a><a href="/optik-laboratuvari/">Optik Lab</a><a href="/nukleer-fizik-laboratuvari/" aria-current="true">Nükleer Lab</a><a href="/devre-simulatoru/">Devre Simülatörü</a></div></nav><header class="bas"><a class="ad" href="/nukleer-fizik-laboratuvari/">Nükleer Fizik Laboratuvarı<small>Akdeniz Üniversitesi</small></a><nav aria-label="Ana menü"><a href="/nukleer-fizik-laboratuvari/laboratuvar/">Laboratuvarı gez</a><a href="/nukleer-fizik-laboratuvari/dersler/">Öğren</a><a href="/nukleer-fizik-laboratuvari/olcum/">Ölçüm yap</a><a href="/nukleer-fizik-laboratuvari/gorevler/">Görevler</a><a href="/nukleer-fizik-laboratuvari/basvuru/" aria-current="page">Başvuru</a></nav><span class="soz" title="Sözlük yakında">Sözlükte ara…</span></header><main><div class="ders-bas"><div class="ust">Kılavuz · Ölçüm zinciri · E01 · ORTEC 4001C (güç kaynağı 4002D aday) · 10 dk · taslak</div><h1>NIM kasası ve güç kaynağı</h1><p>Ölçüm modüllerini tek yerde toplayan ve hepsine elektrik veren kasa.</p><p class="kesinlik">Model kesin değil (fotoğraftan tahmin); cihazın etiketi okununca kılavuz düzeltilecek.</p></div><div class="yayma cer kalin"><article class="sayfa metin"><div class="ust"><span>NIM kasası ve güç kaynağı</span><span>s. 1</span></div><h2 id="bu-kılavuzda">Bu kılavuzda</h2>
+<ul>
+<li>NIM kasası nedir, neden var?</li>
+<li>Ön panel, arka panel ve güç kaynağı</li>
+<li>Kasayı açmak, modül takmak, kapatmak</li>
+<li>Kasaya ve modüllere zarar vermemek için</li>
+<li>Elektrik güvenliği</li>
+</ul>
+<p>Bu kılavuz, NIM standardına (herkese açık devlet belgesi) ve laboratuvar fotoğraflarına dayanıyor. ORTEC’in 4001C ve güç kaynağı kılavuzları henüz elimizde değil; o yüzden cihaza özel değerler eksik ve kutularla işaretli. Güç kaynağının modeli (4002D) de fotoğraftan tahmin edilen <strong>adaydır</strong>.</p></article><article class="sayfa metin"><div class="ust"><span>NIM kasası ve güç kaynağı</span><span>s. 2</span></div><h2 id="1-bu-cihaz-ne-yapar"><span class="bno">1.</span>Bu cihaz ne yapar?</h2>
+<p>Bu laboratuvardaki ölçüm elektroniği (yüksek gerilim kaynağı, yükselteç, çok kanallı analizör, darbe üreteci) ayrı ayrı küçük kutular hâlinde değil, <strong>modül</strong> adı verilen ince çekmeceler olarak üretilir. Bu modüllerin hepsi <strong>NIM kasası</strong>na (İngilizcesi <em>bin</em>) takılır.</p>
+<p>Kasa iki iş yapar:</p>
+<ol>
+<li>Modülleri <strong>fiziksel olarak</strong> yan yana, aynı ölçüde tutar.</li>
+<li>Arka duvarındaki konnektörlerden modüllere <strong>elektrik verir</strong>. Her modülün kendi fişi ve transformatörü yoktur; elektriği kasanın güç kaynağından alır.</li>
+</ol>
+<p>NIM, “Nuclear Instrument Module” (nükleer cihaz modülü) demektir. Bu bir marka değil, bir <strong>standarttır</strong>: Amerika’da 1960’larda yazılan kurallar sayesinde bir üreticinin modülü başka bir üreticinin kasasına takılabilir [1]. Laboratuvarda ORTEC modüllerinin hepsi aynı ORTEC 4001C kasasında duruyor [2].</p></article></div><div class="yayma cer kalin"><article class="sayfa metin"><div class="ust"><span>NIM kasası ve güç kaynağı</span><span>s. 3</span></div><h2 id="2-i̇çinde-ne-oluyor"><span class="bno">2.</span>İçinde ne oluyor?</h2>
+<p>Modüllerin içindeki devreler (yükselteçler, analog devreler) şebeke elektriğiyle çalışmaz. Onlara düşük gerilimli, düzgün bir doğru akım (dc) gerekir. Kasanın güç kaynağı şebekeden gelen alternatif akımı (ac) alıp bunu birkaç sabit doğru gerilime çevirir. NIM standardına göre kasanın arka barasında şu gerilimler bulunur [1, Böl. 4.2, 7.1]:</p>
+<table>
+<thead>
+<tr>
+<th>Gerilim</th>
+<th>Standardın istediği akım kapasitesi [1, Böl. 7.1.2]</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>±6 V dc</td>
+<td>0–5 A</td>
+</tr>
+<tr>
+<td>±12 V dc</td>
+<td>0–2 A</td>
+</tr>
+<tr>
+<td>±24 V dc</td>
+<td>0–1 A</td>
+</tr>
+<tr>
+<td>117 V ac (ayrıca)</td>
+<td>en az 0,5 A</td>
+</tr>
+</tbody>
+</table>
+<p>Bunlar <strong>standardın</strong> genel şartlarıdır; senin kasanın gerçek kapasitesi ORTEC kılavuzundan okunmalı (aşağıdaki kutuya bak). Standart, güç kaynağının çıkış gürültüsü için de sınır koyar: temiz gerilim, hassas ölçüm için şarttır, çünkü gerilimdeki küçük dalgalanma yükseltecin çıkışında sahte sinyal olarak görünür [1, Böl. 7.1.2, taranmış sayfadan okundu, doğrulanmalı].</p>
+<p><strong>Isı.</strong> Güç harcayan her devre ısınır. Standart, modüllerin içinden dikey hava akışı geçmesini ve kasa ile güç kaynağında yeterli havalandırma bulunmasını şart koşar; gerekirse fan, ara parçası ya da yönlendirici kullanılır [1, Böl. 5.2 ve 6.2]. Kasa kapalı bir dolaba tıkılırsa içindeki modüller aşırı ısınır.</p>
+<p><strong>Boyut.</strong> Kasa 12 bağlantı yuvası içerir. Bir modül “tek genişlikli” ise bir yuva kaplar; daha geniş modüller birkaç yuva kaplar. Toplam genişlik 12 birimi geçemez [1, Böl. 5.1, 6.3]. Panel yüksekliği yaklaşık 222 mm’dir [1, Böl. 5.1].</p></article><article class="sayfa metin"><div class="ust"><span>NIM kasası ve güç kaynağı</span><span>s. 4</span></div><h2 id="3-cihazı-tanı-düğmeler-ve-bağlantılar"><span class="bno">3.</span>Cihazı tanı: düğmeler ve bağlantılar</h2>
+<table>
+<thead>
+<tr>
+<th>Parça</th>
+<th>Ne işe yarar?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Açma/kapama anahtarı (ön panel)</td>
+<td>Güç kaynağını ve dolayısıyla bütün modülleri açar/kapatır [3]</td>
+</tr>
+<tr>
+<td>POWER lambası</td>
+<td>Güç kaynağının çalıştığını gösterir [3]</td>
+</tr>
+<tr>
+<td>TEMP lambası</td>
+<td>Sıcaklık uyarısı; yanıyorsa kasa fazla ısınmıştır [3]. Lambanın tam anlamı ORTEC kılavuzunda yazılıdır.</td>
+</tr>
+<tr>
+<td>±6 / ±12 / ±24 V test uçları (ön panel)</td>
+<td>Kasanın verdiği gerilimleri multimetreyle ölçmek için [3]</td>
+</tr>
+<tr>
+<td>Modül yuvaları (12 adet)</td>
+<td>Modüllerin arkadaki konnektörünün oturduğu yerler [1]</td>
+</tr>
+<tr>
+<td>Arka panel, güç kaynağı etiketi</td>
+<td>Güç kaynağının watt değeri etiketinde yazar; fotoğrafta “1?0 W” okunuyor, ortadaki rakam 5 ya da 6 [3]</td>
+</tr>
+<tr>
+<td>Şebeke kablosu</td>
+<td>Güç kaynağının fişi</td>
+</tr>
+</tbody>
+</table>
+<p>Bu laboratuvardaki kasa, beyaz tekerlekli rafın alt katında, pencere tarafında, sağ duvarın yanında duruyor [3]. İçinde soldan sağa şu modüller var: yüksek gerilim (659), yükselteç (490B), çok kanallı analizör (927), darbe üreteci (480); ön yükselteç besleme modülü (4003) de aynı kasadadır [3].</p>
+<blockquote>
+<p><strong>ORTEC kılavuzu bekleniyor.</strong> Bu bölümün ayrıntıları (4001C ve 4002D’nin tam ön/arka panel düzeni, güç kaynağının gerçek watt ve amper sınırları, TEMP lambasının hangi sıcaklıkta yandığı, sigorta değeri, fan ayarı) üreticinin kılavuzu indirilince eklenecek.</p>
+</blockquote></article></div><div class="yayma cer kalin"><article class="sayfa metin"><div class="ust"><span>NIM kasası ve güç kaynağı</span><span>s. 5</span></div><h2 id="4-ölçüm-zincirindeki-yeri"><span class="bno">4.</span>Ölçüm zincirindeki yeri</h2>
+<p>Kasa bir “ölçüm adımı” değil, zincirin <strong>elektrik kaynağıdır</strong>. Sinyal kasanın içinde yan yana duran modüller arasında kablolarla ilerler; kasa hepsine güç verir.</p>
+<figure class="zincir" aria-label="Ölçüm zinciri şeması"><div class="z-bas">Sinyalin yolu</div><div class="z-ana"><div class="z-kutu"><b>Dedektör</b><small>HPGe</small></div><span class="z-ok" aria-hidden="true">→</span><div class="z-kutu"><b>Ön yükselteç</b><small>dedektörle birlikte</small></div><span class="z-ok" aria-hidden="true">→</span><div class="z-kutu"><b>Yükselteç</b><small>ORTEC 490B</small></div><span class="z-ok" aria-hidden="true">→</span><div class="z-kutu"><b>MCA</b><small>ORTEC 927</small></div><span class="z-ok" aria-hidden="true">→</span><div class="z-kutu"><b>Bilgisayar</b><small>MAESTRO</small></div></div><div class="z-bas">Yan kollar</div><ul class="z-yan"><li class=""><b>Yüksek gerilim · 659</b><span>dedektöre çalışma gerilimini verir</span></li><li class=""><b>Ön yükselteç beslemesi · 4003</b><span>ön yükseltece güç verir</span></li><li class=""><b>Darbe üreteci · 480</b><span>sınama için ön yükseltecin test girişine darbe verir</span></li><li class="burada"><i>buradasın</i><b>NIM kasası · 4001C</b><span>NIM modüllerinin hepsine elektrik verir</span></li><li class=""><b>Osiloskop</b><span>ön yükselteç ve yükselteç çıkışlarındaki darbelere bakar</span></li><li class=""><b>Dijital yol · CAEN V1725D</b><span>ön yükselteç çıkışını doğrudan sayısallaştırıp bilgisayara yollar</span></li></ul></figure>
+<p>Kasa kapalıysa bütün zincir susar. Kasa açıkken bile yüksek gerilimi (659) ayrıca ve <strong>en son</strong> açarsın; ayrıntısı ilgili kılavuzda.</p></article><article class="sayfa metin"><div class="ust"><span>NIM kasası ve güç kaynağı</span><span>s. 6</span></div><h2 id="5-adım-adım-kullanım"><span class="bno">5.</span>Adım adım kullanım</h2>
+<p>Ölçüme başlarken:</p>
+<ol>
+<li>Kasanın arkası ve yanları açık mı, önünde hava akışını kesecek bir şey var mı, bak [1, Böl. 6.2].</li>
+<li>Modüllerin hepsinin kasaya tam oturduğunu ve ön panel vidalarının sıkıldığını gözle kontrol et.</li>
+<li>Yüksek gerilim modülünün (659) çıkışının <strong>sıfırda ve kapalı</strong> olduğundan emin ol (ayrıntı E03 kılavuzunda).</li>
+<li>Kasanın açma anahtarını aç. POWER lambasının yandığını, TEMP lambasının yanmadığını doğrula [3].</li>
+<li>Birkaç dakika bekle; modüllerin ısınıp oturması için bu süre iyi bir alışkanlıktır. NIM standardı kararlılık ölçümlerini 60 dakikalık ısınmadan sonra tanımlar [1, Böl. 7.2.2]. Hassas ölçümde kasayı ölçümden en az bir süre önce açık tut. Sahada doğrulanacak: laboratuvarda hangi bekleme süresi uygulanıyor.</li>
+</ol>
+<p>Ölçüm bitince:</p>
+<ol>
+<li>Önce <strong>yüksek gerilimi</strong> E03 kılavuzundaki sırayla yavaşça sıfıra indir ve kapat.</li>
+<li>Bilgisayarda MAESTRO’yu kapatmadan önce spektrumu kaydet.</li>
+<li>En son kasanın anahtarını kapat.</li>
+</ol>
+<p>Modül takmak ya da çıkarmak gerekirse: kasayı <strong>kapat</strong>, fişini çek, ardından modülü yuvaya düz ve yavaşça sür. Bu genel iyi uygulamadır [genel bilgi]; ORTEC’in resmi tarifi kılavuz gelince buraya eklenecek. Modülü sertçe itme: arkadaki konnektör pimleri eğilebilir. Çalışan bir kasada modül takıp çıkarma.</p></article></div><div class="yayma cer kalin"><article class="sayfa metin"><div class="ust"><span>NIM kasası ve güç kaynağı</span><span>s. 7</span></div><h2 id="6-cihaza-zarar-vermemek-için"><span class="bno">6.</span>Cihaza zarar vermemek için</h2>
+<ul>
+<li><strong>Havalandırma deliklerini kapatma.</strong> Kasanın üstüne kâğıt, kutu, ceket koyma; arkasını duvara tamamen yaslama [1, Böl. 6.2].</li>
+<li><strong>Boş yuvaları</strong> ellerinle karıştırma; takılı olmayan yuvanın arkasındaki konnektörde gerilim bulunur (genel bilgi; bkz. 7. bölüm).</li>
+<li><strong>Güç kaynağının kapasitesini aşma.</strong> Her modül belli bir akım çeker; kasadaki toplam yük güç kaynağının sınırından fazla olursa kaynak aşırı ısınır ya da kendini kapatır. Sınırlar ORTEC kılavuzundadır, o yüzden yeni modül eklemeden önce sorumluya sor.</li>
+<li><strong>Şebeke gerilimi.</strong> NIM standardı 117 V, 60 Hz ABD şebekesi için yazılmıştır [1, Böl. 7.1.1]. Türkiye şebekesi 230 V, 50 Hz’dir. Kasanın 230 V ile çalışmaya uygun olduğunu etiketinden ya da kılavuzdan doğrulamadan başka bir kasayı ya da güç kaynağını takma. Sahada doğrulanacak: 4001C/4002D’nin giriş gerilimi aralığı.</li>
+<li>Kasayı yerinden oynatma, raftan düşürme; içi ağır transformatör barındırır.</li>
+</ul></article><article class="sayfa metin"><div class="ust"><span>NIM kasası ve güç kaynağı</span><span>s. 8</span></div><h2 id="7-kişisel-güvenlik-ve-radyasyon"><span class="bno">7.</span>Kişisel güvenlik ve radyasyon</h2>
+<p><strong>Elektrik.</strong> Kasanın içi şebeke gerilimiyle çalışan bir güç kaynağı içerir ve güç kaynağında yüklü kondansatörler kapatıldıktan sonra da bir süre gerilim tutabilir (genel bilgi). Bu yüzden:</p>
+<ul>
+<li>Kasanın kapağını ya da güç kaynağının kasasını <strong>kendin açma</strong>; bu iş yalnız yetkili kişinindir.</li>
+<li>Ön panelin test uçlarına yalnız multimetre probuyla dokun; uçları kısa devre yapma.</li>
+<li>Islak elle, sıvı yakınında kasayla uğraşma.</li>
+<li>Kablolarda sıyrılma ya da fişte ısınma görürsen kasayı kapat, fişi çek, sorumluya haber ver.</li>
+</ul>
+<div class="onay-bekliyor"><b>Bu bölüm onay bekliyor.</b> Radyasyon güvenliği kuralları laboratuvar sorumlusu onayladıktan sonra burada yayımlanacak. O zamana kadar laboratuvara girmeden önce sorumluyla konuş.</div></article></div><div class="yayma cer kalin"><article class="sayfa metin"><div class="ust"><span>NIM kasası ve güç kaynağı</span><span>s. 9</span></div><h2 id="8-ölçümü-okumak"><span class="bno">8.</span>Ölçümü okumak</h2>
+<p>Kasa ölçüm yapmaz; yalnız “sağlıklı mı?” diye bakılır:</p>
+<table>
+<thead>
+<tr>
+<th>Gösterge</th>
+<th>Normal</th>
+<th>Anlamı</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>POWER lambası</td>
+<td>Yanık</td>
+<td>Güç kaynağı çalışıyor [3]</td>
+</tr>
+<tr>
+<td>TEMP lambası</td>
+<td>Sönük</td>
+<td>Sıcaklık sorunu yok [3]</td>
+</tr>
+<tr>
+<td>±6, ±12, ±24 V test uçları</td>
+<td>Etiketteki gerilime yakın</td>
+<td>Güç kaynağı yük altında düzgün veriyor</td>
+</tr>
+</tbody>
+</table>
+<p>Test uçlarında multimetreyle okunan gerilim, etiket değerinden belirgin biçimde sapıyorsa (kaç volt sapma kabul edilir ORTEC kılavuzunda yazılı) ölçüm yapma ve sorumluya bildir.</p>
+<blockquote>
+<p><strong>ORTEC kılavuzu bekleniyor.</strong> Bu bölümün ayrıntıları (test uçlarında izin verilen gerilim aralıkları, gürültü ve dalgalanma sınırları) üreticinin kılavuzu indirilince eklenecek.</p>
+</blockquote></article><article class="sayfa metin"><div class="ust"><span>NIM kasası ve güç kaynağı</span><span>s. 10</span></div><h2 id="9-bir-şey-ters-giderse"><span class="bno">9.</span>Bir şey ters giderse</h2>
+<table>
+<thead>
+<tr>
+<th>Belirti</th>
+<th>Olası sebep</th>
+<th>Ne yapmalı?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>POWER lambası yanmıyor</td>
+<td>Fiş çıkmış, prizde elektrik yok, güç kaynağı arızalı</td>
+<td>Fişi ve prizi kontrol et; düzelmezse sorumluya bildir</td>
+</tr>
+<tr>
+<td>TEMP lambası yanıyor</td>
+<td>Havalandırma tıkalı, fazla yük, fan arızası</td>
+<td>Kasayı kapat, soğumaya bırak, deliklerin açık olduğuna bak, sorumluya bildir</td>
+</tr>
+<tr>
+<td>Modüllerin lambaları yanmıyor ama kasa açık</td>
+<td>Modül tam oturmamış ya da güç kaynağı yük altında düşmüş</td>
+<td>Kasayı kapat; modülü kendin takıp çıkarmadan sorumluya sor</td>
+</tr>
+<tr>
+<td>Spektrumda ani gürültü, tabanda dalgalanma</td>
+<td>Güç gürültüsü, gevşek kablo, kasaya yakın başka bir cihaz</td>
+<td>Kabloları kontrol et; sorumluya bildir</td>
+</tr>
+<tr>
+<td>Kasadan yanık kokusu, duman</td>
+<td>Ciddi arıza</td>
+<td>Hemen kasayı kapat, fişi çek, odadakilere haber ver</td>
+</tr>
+</tbody>
+</table></article></div><div class="yayma cer kalin tek"><article class="sayfa metin"><div class="ust"><span>NIM kasası ve güç kaynağı</span><span>s. 11</span></div><h2 id="10-kaynaklar"><span class="bno">10.</span>Kaynaklar</h2>
+<ol>
+<li><em>Standard NIM Instrumentation System</em>, U.S. NIM Committee, DOE/ER-0457T, Mayıs 1990 (OSTI kaydı 7120327). Dosya: <code>kilavuzlar/kaynak/nim_doe_er_0457t_standart.pdf</code>. Taranmış PDF; sayısal değerler gözle doğrulanmalı.</li>
+<li>ORTEC 4001C NIM bin kılavuzu: henüz elimizde değil (indirilecek).</li>
+<li>Laboratuvar fotoğrafları (E01 envanter kaydı: ön panelde POWER/TEMP lambaları, anahtar, test uçları; arka etiket).</li>
+</ol></article></div><div class="ders-alt"><span></span><a class="dug acik k" href="/nukleer-fizik-laboratuvari/kilavuzlar/">Tüm kılavuzlar</a><a class="dug k" href="/nukleer-fizik-laboratuvari/kilavuzlar/e03-yuksek-gerilim/">Dedektör yüksek gerilim kaynağı →</a></div></main><script>
+// Dar ekranda yatay kaydırılan menü ve ders patikasında etkin öğeyi görünür yap
+document.querySelectorAll('.bas nav, .yol').forEach(function (k) {
+  var e = k.querySelector('[aria-current]');
+  if (e && k.scrollWidth > k.clientWidth) k.scrollLeft = Math.max(0, e.offsetLeft - (k.clientWidth - e.offsetWidth) / 2);
+});
+</script><footer class="alt-bilgi"><span>Önizleme · içerik taslaktır, hoca onayından geçmedi.</span><span>Simülasyon eğitim amaçlıdır · kayıt tutulmaz</span></footer></body></html>
