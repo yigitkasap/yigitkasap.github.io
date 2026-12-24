@@ -1,0 +1,198 @@
+<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow"><meta name="description" content="Deneyi tek kartla yap: ışın yayıcıyı kur, cam ve akrilikte saçakları gözle; sonra filtre, mercek ve ekranla 2X'i ölç, λ'yı iki yolla hesapla."><title>Uygulama · Deney 3 · Lazer, girişim ve dalga boyu · Optik Laboratuvarı</title><link rel="stylesheet" href="/dersler/optik-laboratuvari/_astro/yol.B_aiHM96.css"><style>header.bas:after{filter:none;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 6' preserveAspectRatio='none' fill='none' stroke='%2323262e' stroke-width='2'%3E%3Cpath vector-effect='non-scaling-stroke' d='M0 3C12 3 16 2.2 30 2.4S52 3.8 66 3.4S90 3 100 3'/%3E%3C/svg%3E") 0 0/100% 100% no-repeat;border:0;height:6px;bottom:-2px}.ders-menu{max-width:1440px;padding:0 var(--kenar);margin:0 auto}.ders-menu>div{border-bottom:1px solid var(--cizgi);gap:0 22px;display:flex;position:relative}.ders-menu a{min-height:42px;font:500 16.5px/1 var(--ui);white-space:nowrap;flex:none;align-items:center;text-decoration:none;display:inline-flex;position:relative}.ders-menu a:hover{text-underline-offset:4px;text-decoration:underline}.ders-menu a[aria-current]{font-weight:700}.ders-menu a[aria-current]:after{content:"";background:var(--hardal);border-radius:2px;height:3px;position:absolute;bottom:3px;left:-3px;right:-3px}.ders-menu .ders-ad{font:700 17.5px/1 var(--yazi);padding-right:22px}.ders-menu .ders-ad:before{content:"";border-right:1px solid #8d8674;position:absolute;top:11px;bottom:11px;right:0}.ders-menu .kisa{display:none}.ders-menu .soz{font:italic 400 16.5px/1 var(--yazi);color:var(--soluk);align-self:center;margin-left:auto}@media (width<=900px){.ders-menu .soz,.ders-menu .uzun{display:none}.ders-menu .kisa{display:inline}}@media (width<=767px){.ders-menu>div{margin:0 calc(var(--kenar) * -1);padding:0 calc(var(--kenar) + 24px) 0 var(--kenar);scrollbar-width:none;gap:0 20px;overflow:auto hidden;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 36px),#0000);mask-image:linear-gradient(90deg,#000 calc(100% - 36px),#0000)}.ders-menu>div::-webkit-scrollbar{display:none}.ders-menu a{min-height:44px}.ders-menu .ders-ad{padding-right:18px}}@media (pointer:coarse){.ders-menu a{min-height:44px}}@media print{.ders-menu{display:none}}
+</style></head><body><svg class="gizli-svg" aria-hidden="true"><defs><filter id="el" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".022" numOctaves="2" seed="7"></feTurbulence><feDisplacementMap in="SourceGraphic" scale="3.2" xChannelSelector="R" yChannelSelector="G"></feDisplacementMap></filter></defs></svg><header class="bas"><a class="ad" href="/dersler/">Fizik Dersleri<small>Akdeniz Üniversitesi · Fizik</small></a><nav aria-label="Ana menü"><a href="/dersler/">Dersler</a></nav></header><nav class="ders-menu" aria-label="Optik menüsü"><div><a class="ders-ad" href="/dersler/optik-laboratuvari/"><span class="uzun">Optik</span><span class="kisa" aria-hidden="true">Optik</span></a><a href="/dersler/optik-laboratuvari/" aria-current="page">Lab dersleri</a><a href="/dersler/optik-laboratuvari/optik/">Optik dersleri</a><a href="/dersler/optik-laboratuvari/laboratuvar/">Laboratuvarı gez</a></div></nav><script>
+// Dar ekranda yatay kaydırılan ders menüsünde ve patikada etkin öğeyi görünür yap
+addEventListener('DOMContentLoaded', function () {
+  document.querySelectorAll('.ders-menu>div, .yol').forEach(function (k) {
+    var e = k.querySelector('[aria-current]');
+    // zaten görünüyorsa kaydırma, dersin adı kesilmesin (36: sağdaki solma payı)
+    if (e && e.offsetLeft + e.offsetWidth > k.clientWidth - 36) k.scrollLeft = Math.max(0, e.offsetLeft - (k.clientWidth - e.offsetWidth) / 2);
+  });
+});
+</script><main><nav class="yol" aria-label="Bölümler"><div class="grup"><span>Deney 1</span><a href="/dersler/optik-laboratuvari/ders/deney1/01-yansima-yasasi/" title="Deney 1 · Yansıma yasası">1</a><a href="/dersler/optik-laboratuvari/ders/deney1/02-duzlem-aynada-goruntu/" title="Deney 1 · Düzlem aynada görüntü">2</a><a href="/dersler/optik-laboratuvari/ders/deney1/03-kirilma-ve-snell/" title="Deney 1 · Kırılma ve Snell yasası">3</a><a href="/dersler/optik-laboratuvari/ders/deney1/04-tersinirlik/" title="Deney 1 · Tersinirlik: ışının yolunu geri izlemek">4</a><a href="/dersler/optik-laboratuvari/ders/deney1/05-dispersiyon-ve-tam-ic-yansima/" title="Deney 1 · Dispersiyon ve tam iç yansıma">5</a><a href="/dersler/optik-laboratuvari/ders/deney1/06-isik-ve-renk-hata-kaynaklari/" title="Deney 1 · Işık, renk ve deneyin hata kaynakları">6</a></div><div class="grup"><span>Deney 2</span><a href="/dersler/optik-laboratuvari/ders/deney2/01-kirinim-ve-kirinim-agi/" title="Deney 2 · Kırınım ve kırınım ağı">1</a><a href="/dersler/optik-laboratuvari/ders/deney2/02-yarik-desenleri/" title="Deney 2 · Yarık desenleri: çapraz yarık ve dairesel açıklıklar">2</a><a href="/dersler/optik-laboratuvari/ders/deney2/03-young-girisimi/" title="Deney 2 · Young girişimi: yol farkı, şiddet ve saçak aralığı">3</a><a href="/dersler/optik-laboratuvari/ders/deney2/04-dalga-boyu-olcumu/" title="Deney 2 · Çift yarıkla dalga boyu ölçümü">4</a><a href="/dersler/optik-laboratuvari/ders/deney2/05-beyaz-isik-ve-hata-kaynaklari/" title="Deney 2 · Beyaz ışıkta saçaklar ve hata kaynakları">5</a></div><div class="grup"><span>Deney 3</span><a href="/dersler/optik-laboratuvari/ders/deney3/01-lazer-nasil-calisir/" title="Deney 3 · Lazer nasıl çalışır?">1</a><a href="/dersler/optik-laboratuvari/ders/deney3/02-cam-levhada-girisim/" title="Deney 3 · Cam levhada girişim">2</a><a href="/dersler/optik-laboratuvari/ders/deney3/03-kirinim-filtresiyle-dalga-boyu/" title="Deney 3 · Kırınım filtresiyle dalga boyu">3</a><a href="/dersler/optik-laboratuvari/ders/deney3/04-olcum-hata-kaynaklari/" title="Deney 3 · Ölçümler ve hata kaynakları">4</a></div><div class="grup"><span>Deney 4</span><a href="/dersler/optik-laboratuvari/ders/deney4/01-ince-mercek-ve-isaret-kurali/" title="Deney 4 · İnce mercek ve işaret kuralı">1</a><a href="/dersler/optik-laboratuvari/ders/deney4/02-yakinsak-mercekte-odak/" title="Deney 4 · Yakınsak mercekte odak uzaklığı">2</a><a href="/dersler/optik-laboratuvari/ders/deney4/03-grafik-de-ab-bc-kollari/" title="Deney 4 · x′ = f(x) eğrisi: DE, AB ve BC kolları">3</a><a href="/dersler/optik-laboratuvari/ders/deney4/04-iraksak-mercek/" title="Deney 4 · Iraksak mercek: yardımcı mercekle ölçüm">4</a><a href="/dersler/optik-laboratuvari/ders/deney4/05-hata-kaynaklari/" title="Deney 4 · Hata kaynakları ve sapma hesabı">5</a></div><div class="grup"><span>Deney 5</span><a href="/dersler/optik-laboratuvari/ders/deney5/01-kuresel-ayna-kavramlari/" title="Deney 5 · Küresel ayna kavramları">1</a><a href="/dersler/optik-laboratuvari/ders/deney5/02-ayna-denklemi-isaret-kurali/" title="Deney 5 · Ayna denklemi ve işaret kuralı">2</a><a href="/dersler/optik-laboratuvari/ders/deney5/03-grafik-ve-kollar/" title="Deney 5 · x' = f(x) grafiği ve kolları">3</a><a href="/dersler/optik-laboratuvari/ders/deney5/04-cukur-ayna-r-ve-ab-kolu/" title="Deney 5 · Çukur ayna: R ve AB kolu">4</a><a href="/dersler/optik-laboratuvari/ders/deney5/05-cukur-ayna-cd-kolu/" title="Deney 5 · Çukur ayna: CD kolu">5</a><a href="/dersler/optik-laboratuvari/ders/deney5/06-tumsek-ayna-otokolimasyon/" title="Deney 5 · Tümsek ayna: otokolimasyon">6</a><a href="/dersler/optik-laboratuvari/ders/deney5/07-tumsek-ayna-ab-ve-bc/" title="Deney 5 · Tümsek ayna: AB ve BC kolları">7</a><a href="/dersler/optik-laboratuvari/ders/deney5/08-hata-kaynaklari/" title="Deney 5 · Hata kaynakları">8</a><a href="/dersler/optik-laboratuvari/ders/deney5/09-sinav-sorulari/" title="Deney 5 · Örnek sorular">9</a></div><div class="grup"><span>Deney 6</span><a href="/dersler/optik-laboratuvari/ders/deney6/01-ince-mercek-temelleri/" title="Deney 6 · İnce mercek temelleri ve görüntü türleri">1</a><a href="/dersler/optik-laboratuvari/ders/deney6/02-projektor/" title="Deney 6 · Projektör: gerçek görüntü">2</a><a href="/dersler/optik-laboratuvari/ders/deney6/03-buyutec-acisal-buyutme/" title="Deney 6 · Büyüteç ve açısal büyütme: M = 25/f">3</a><a href="/dersler/optik-laboratuvari/ders/deney6/04-teleskop/" title="Deney 6 · Teleskop: M = f1/f2">4</a><a href="/dersler/optik-laboratuvari/ders/deney6/05-mikroskop/" title="Deney 6 · Mikroskop: iki aşamalı büyütme">5</a><a href="/dersler/optik-laboratuvari/ders/deney6/06-hata-kaynaklari-ve-sinav/" title="Deney 6 · Kuram ve ölçüm, hata kaynakları, özet">6</a></div><div class="grup"><span>Deney 7-A</span><a href="/dersler/optik-laboratuvari/ders/deney7a/01-kutuplanma-ve-polarizor/" title="Deney 7-A · Işığın kutuplanması ve polarizör">1</a><a href="/dersler/optik-laboratuvari/ders/deney7a/02-malus-yasasi/" title="Deney 7-A · Malus yasası: iki polarizör">2</a><a href="/dersler/optik-laboratuvari/ders/deney7a/03-yansimayla-kutuplanma-brewster/" title="Deney 7-A · Yansımayla kutuplanma ve Brewster açısı">3</a><a href="/dersler/optik-laboratuvari/ders/deney7a/04-plastik-cetvel-cift-kirilim/" title="Deney 7-A · Plastik cetvel: gerilme çift kırılması">4</a></div><div class="grup"><span>Deney 7-B</span><a href="/dersler/optik-laboratuvari/ders/deney7b/01-optik-aktivite-ve-ozgul-dondurme/" title="Deney 7-B · Optik aktivite ve özgül döndürme">1</a><a href="/dersler/optik-laboratuvari/ders/deney7b/02-polarimetre-yari-golge/" title="Deney 7-B · Polarimetre: yarı gölge ve sıfır ayarı">2</a><a href="/dersler/optik-laboratuvari/ders/deney7b/03-olcum-ve-dogrusal-uydurma/" title="Deney 7-B · Ölçüm, θ–c grafiği ve doğrusal uydurma">3</a><a href="/dersler/optik-laboratuvari/ders/deney7b/04-hata-kaynaklari-ve-foy-sorulari/" title="Deney 7-B · Hata kaynakları ve föy soruları">4</a></div><div class="grup"><span>Deney 8</span><a href="/dersler/optik-laboratuvari/ders/deney8/01-girisim-ve-esevrelilik/" title="Deney 8 · Girişim, eşevrelilik ve yol farkı">1</a><a href="/dersler/optik-laboratuvari/ders/deney8/02-michelson-duzenegi-ve-dairesel-sacaklar/" title="Deney 8 · Michelson düzeneği ve dairesel saçaklar">2</a><a href="/dersler/optik-laboratuvari/ders/deney8/03-sacak-sayma-ve-dalga-boyu/" title="Deney 8 · Saçak sayarak dalga boyu: λ = 2 dm / m">3</a><a href="/dersler/optik-laboratuvari/ders/deney8/04-fabry-perot-airy/" title="Deney 8 · Fabry-Perot interferometresi ve Airy fonksiyonu">4</a><a href="/dersler/optik-laboratuvari/ders/deney8/05-kutuplanma-ve-girisim/" title="Deney 8 · Kutuplanma ve girişim: iki polarizör 90° iken saçak yok">5</a><a href="/dersler/optik-laboratuvari/ders/deney8/06-hata-kaynaklari-ve-sinav/" title="Deney 8 · Hata kaynakları, rapor ve genel tekrar">6</a></div><div class="grup"><span>Uygulama</span><a href="/dersler/optik-laboratuvari/ders/uygulama/06-deney1-geometrik-optik/" title="Uygulama · Deney 1 · Temel geometrik optik">1</a><a href="/dersler/optik-laboratuvari/ders/uygulama/07-deney2-kirinim-young/" title="Uygulama · Deney 2 · Kırınım ve Young deneyi">2</a><a href="/dersler/optik-laboratuvari/ders/uygulama/08-deney3-lazer-dalga-boyu/" title="Uygulama · Deney 3 · Lazer, girişim ve dalga boyu" aria-current="page">3</a><a href="/dersler/optik-laboratuvari/ders/uygulama/09-deney4-mercekler/" title="Uygulama · Deney 4 · Yakınsak ve ıraksak mercekler">4</a><a href="/dersler/optik-laboratuvari/ders/uygulama/01-deney5-aynalar/" title="Uygulama · Deney 5 · Çukur ve tümsek aynalar">5</a><a href="/dersler/optik-laboratuvari/ders/uygulama/02-deney6-optik-aletler/" title="Uygulama · Deney 6 · Optik aletler">6</a><a href="/dersler/optik-laboratuvari/ders/uygulama/03-deney7a-kutuplanma/" title="Uygulama · Deney 7-A · Kutuplanma ve Brewster açısı">7</a><a href="/dersler/optik-laboratuvari/ders/uygulama/04-deney7b-polarimetre/" title="Uygulama · Deney 7-B · Polarimetre">8</a><a href="/dersler/optik-laboratuvari/ders/uygulama/05-deney8-interferometre/" title="Uygulama · Deney 8 · Michelson ve Fabry-Perot">9</a></div></nav><div class="ders-bas"><div class="ust">Uygulama · Bölüm 3 / 9 · 20 dk</div><h1>Deney 3 · Lazer, girişim ve dalga boyu</h1><p>Deneyi tek kartla yap: ışın yayıcıyı kur, cam ve akrilikte saçakları gözle; sonra filtre, mercek ve ekranla 2X&#39;i ölç, λ&#39;yı iki yolla hesapla.</p></div><div class="yayma cer kalin"><article class="sayfa metin"><div class="ust"><span>Uygulama · Deney 3 · Lazer, girişim ve dalga boyu</span><span>s. 1</span></div><h2 id="1-çizim-iki-düzenek"><span class="bno">1.</span>Çizim: iki düzenek</h2>
+<figure class="cizim"><img src="/dersler/optik-laboratuvari/cizim/deney3/cizim_07_duzenek.png" alt="A: lazer, 18 mm ve 48 mm'lik merceklerden ışın yayıcı, eğik cam levha; yansıyan ışık lazerin yanındaki ekrana döner. B: lazer, kırınım filtresi, mercek, odak düzleminde ekran; iki birinci mertebe noktasının arası 2X'tir. Çizim şematiktir, uzaklıklar ölçekli değildir." loading="lazy"><figcaption>A: lazer, 18 mm ve 48 mm'lik merceklerden ışın yayıcı, eğik cam levha; yansıyan ışık lazerin yanındaki ekrana döner. B: lazer, kırınım filtresi, mercek, odak düzleminde ekran; iki birinci mertebe noktasının arası 2X'tir. Çizim şematiktir, uzaklıklar ölçekli değildir.</figcaption></figure>
+<p>Deneyin iki bölümü vardır. A’da cam levhanın iki yüzünden yansıyan ışığın girişimini <strong>gözlersin</strong>. B’de kırınım filtresiyle lazerin dalga boyu λ’yı <strong>ölçersin</strong>. Sayısal sonuç B’den gelir.</p></article><article class="sayfa metin"><div class="ust"><span>Uygulama · Deney 3 · Lazer, girişim ve dalga boyu</span><span>s. 2</span></div><h2 id="2-malzeme-ve-güvenlik"><span class="bno">2.</span>Malzeme ve güvenlik</h2>
+<ul>
+<li>Lazer. Bu kartta He-Ne, 632,8 nm kabul edildi. Türünü ve dalga boyunu <strong>cihazın etiketinden</strong> yaz.</li>
+<li>Optik ray, mercek ve ekran taşıyıcıları</li>
+<li>Mercekler: 18 mm, 48 mm, 75 mm, 150 mm</li>
+<li>Cam levha, akrilik levha ve levhayı eğmek için küçük bir cisim</li>
+<li>Kırınım filtresi: 600 çizgi/mm</li>
+<li>Ekran, milimetre bölmeli cetvel</li>
+</ul>
+<p><strong>Güvenlik:</strong> Demete ve parlak yüzeylerden yansıyan ışığa bakma. Saat ve yüzüğü çıkar. Gözünü ray yüksekliğine indirme. Parça değiştirirken demeti kapat. A bölümünde camdan dönen ışığın nereye gittiğini elinde bir kâğıtla izle.</p></article></div><div class="yayma cer kalin"><article class="sayfa metin"><div class="ust"><span>Uygulama · Deney 3 · Lazer, girişim ve dalga boyu</span><span>s. 3</span></div><h2 id="3-yapılış-a-cam-levhada-girişim"><span class="bno">3.</span>Yapılış A: cam levhada girişim</h2>
+<ol>
+<li><strong>Işın yayıcıyı kur.</strong> Lazerin önüne önce 18 mm’lik merceği, onun ardına, lazerden uzak yana 48 mm’lik merceği koy. Aralarını 18 + 48 = 66 mm yap.</li>
+<li><strong>Paralelliği denetle.</strong> Demetin yoluna mat bir ekran koy, önce yakında sonra uzakta tut. Demete değil, ekrandaki lekeye bak. İki lekenin çapı aynıysa demet paraleldir. Değilse demeti kapat, ikinci merceği biraz oynat.</li>
+<li><strong>Camı yerleştir.</strong> Cam levhayı taşıyıcıya tak. Taşıyıcının altına küçük cismi koyarak cama küçük bir eğim ver.</li>
+<li><strong>Yansımayı ekrana düşür.</strong> Eğimi, camdan dönen ışık lazerin yanındaki ekrana gelinceye kadar ayarla. Saçakları ara.</li>
+<li><strong>Camı kaydır.</strong> Saçakların nasıl kaydığını yaz. Düzensiz saçaklar camın kalınlığındaki çok küçük değişimlerden gelir.</li>
+<li><strong>İkinci merceği yavaşça oynat.</strong> Demet hafifçe ıraksayınca saçakların nasıl değiştiğini yaz.</li>
+<li><strong>Eğimi azalt.</strong> Saçak aralığını ve hareketini gözle. Beklenen: saçaklar kayar, seyrekleşir ve genişler.</li>
+<li><strong>Akriliği dene.</strong> Camı akrilikle değiştir, 3–7. adımları yinele. İki levhanın kalınlığını ölç; yoksa farkı yorumlayamazsın.</li>
+</ol></article><article class="sayfa metin"><div class="ust"><span>Uygulama · Deney 3 · Lazer, girişim ve dalga boyu</span><span>s. 4</span></div><h2 id="4-yapılış-b-dalga-boyu-ölçümü"><span class="bno">4.</span>Yapılış B: dalga boyu ölçümü</h2>
+<ol>
+<li><strong>Işın yayıcıyı kaldır.</strong> İnce demet doğrudan kullanılır.</li>
+<li><strong>Filtre ve merceği tak.</strong> Bir taşıyıcının bir yüzüne kırınım filtresini, öbür yüzüne 48 mm’lik merceği tuttur. Filtre <strong>lazer tarafında</strong> olsun.</li>
+<li><strong>Ekranı odak düzlemine koy.</strong> Mercek–ekran uzaklığı, merceğin odak uzaklığı f kadar olmalı: ilk mercekte 48 mm. Uzaklığı cetvelle ölç, merceğin ortasından başla.</li>
+<li><strong>Netliği ayarla.</strong> Noktalar en küçük olunca dur. Bulduğun yer f’den belirgin biçimde farklıysa not et.</li>
+<li><strong>Noktaları tanı.</strong> Ortadaki parlak nokta m = 0, iki yanındaki ilk noktalar m = +1 ve m = −1’dir.</li>
+<li><strong>Dikliği denetle.</strong> Merkezden iki yana uzaklıkları karşılaştır. Eşit değilse ekranı ve filtreyi demete dik yap.</li>
+<li><strong>2X’i ölç.</strong> İki birinci mertebe noktasının <strong>ortaları</strong> arasını oku. En az üç kez yinele, ortalamasını al, ikiye böl.</li>
+<li><strong>Merceği değiştir.</strong> 75 mm ve 150 mm’lik merceklerle yinele. Her seferinde ekranı yeni f uzaklığına taşı.</li>
+</ol></article></div><div class="yayma cer kalin"><article class="sayfa metin"><div class="ust"><span>Uygulama · Deney 3 · Lazer, girişim ve dalga boyu</span><span>s. 5</span></div><h2 id="5-kâğıda-çizilecek-tablolar"><span class="bno">5.</span>Kâğıda çizilecek tablolar</h2>
+<p><strong>Tablo A. Girişim gözlemleri</strong></p>
+<table>
+<thead>
+<tr>
+<th>Değişiklik</th>
+<th>Camda saçaklar</th>
+<th>Akrilikte saçaklar</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Levha kaydırıldı</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>İkinci mercek oynatıldı</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Eğim azaltıldı</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Levha kalınlığı t (mm)</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Tablo B. Dalga boyu</strong> (d = 1667 nm, m = 1)</p>
+<table>
+<thead>
+<tr>
+<th>f (cm)</th>
+<th>2X (cm) 1.</th>
+<th>2X (cm) 2.</th>
+<th>2X (cm) 3.</th>
+<th>X (cm)</th>
+<th>λ küçük açı (nm)</th>
+<th>λ yaklaşımsız (nm)</th>
+<th>% hata</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>4,8</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>7,5</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>15</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>Tablonun altına ΔX, Δf ve etiketteki λ değerini yaz.</p></article><article class="sayfa metin"><div class="ust"><span>Uygulama · Deney 3 · Lazer, girişim ve dalga boyu</span><span>s. 6</span></div><h2 id="6-hesap"><span class="bno">6.</span>Hesap</h2>
+<p><strong>1) Yarık aralığı.</strong> Filtrede 1 mm’de 600 çizgi vardır:</p>
+<span class="formul">d = 1/600 mm = 1667 nm</span>
+<p><strong>2) Küçük açı yaklaşımı.</strong> X birinci maksimumun merkeze uzaklığı, f odak uzaklığı, m mertebedir:</p>
+<span class="formul">λ = X d / (f m)</span>
+<p><strong>3) Yaklaşımsız hesap.</strong> Bu düzenekte asıl güvenilecek sonuç budur, çünkü açı 20° dolayındadır:</p>
+<span class="formul">tan θ = X / f, λ = d sin θ / m</span>
+<p><strong>4) Çözülmüş örnek.</strong> f = 15 cm, 2X = 12,0 cm olsun.</p>
+<ul>
+<li>X = 12,0 / 2 = 6,0 cm ve X / f = 0,40</li>
+<li>Küçük açı: λ = 1666,7 × 0,40 = 667 nm</li>
+<li>Yaklaşımsız: θ = arctan 0,40 = 21,8°, sin θ = 0,3714, λ = 1666,7 × 0,3714 = 619 nm</li>
+</ul>
+<p>Hesap makinesinin <strong>derece</strong> kipinde olduğundan emin ol.</p>
+<p><strong>5) Yüzde hata.</strong></p>
+<span class="formul">% hata = |deney − teori| / teori × 100</span>
+<p>|619 − 632,8| / 632,8 × 100 = %2,2.</p>
+<p><strong>6) Belirsizlik.</strong> En kötü durumu bulmak için bağıl belirsizlikleri topluyoruz. Yaklaşımsız hesapta toplam cos²θ ile çarpılır:</p>
+<span class="formul">Δλ / λ = cos²θ (ΔX / X + Δf / f)</span>
+<p>ΔX = 0,5 mm ve Δf = 1 mm varsayılırsa: 0,5/60 + 1/150 = 0,0150. cos²θ = 0,862 ile 0,0129 olur. Δλ = 619 × 0,0129 = 8 nm. Sonuç: <strong>λ = 619 ± 8 nm</strong>.</p></article></div><div class="yayma cer kalin"><article class="sayfa metin"><div class="ust"><span>Uygulama · Deney 3 · Lazer, girişim ve dalga boyu</span><span>s. 7</span></div><h2 id="7-beklenen-değerler-yorum-ve-sonuç"><span class="bno">7.</span>Beklenen değerler, yorum ve sonuç</h2>
+<p>He-Ne lazeri için beklenen 2X ve bir laboratuvar grubunun ölçümü:</p>
+<table>
+<thead>
+<tr>
+<th>f (cm)</th>
+<th>beklenen 2X (cm)</th>
+<th>grubun X değeri (cm)</th>
+<th>küçük açı λ (nm)</th>
+<th>yaklaşımsız λ (nm)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>4,8</td>
+<td>3,94</td>
+<td>1,7</td>
+<td>590</td>
+<td>556</td>
+</tr>
+<tr>
+<td>7,5</td>
+<td>6,16</td>
+<td>3,0</td>
+<td>667</td>
+<td>619</td>
+</tr>
+<tr>
+<td>15</td>
+<td>12,31</td>
+<td>6,0</td>
+<td>667</td>
+<td>619</td>
+</tr>
+</tbody>
+</table>
+<p>Beklenen 2X değerini ölçümden önce bilmek işe yarar: çok farklı bir sayı okursan yanlış noktaya bakıyor ya da ekranı yanlış yere koymuş olabilirsin. Ama okuduğunu bu değere uydurma.</p>
+<p>Grubun 48 mm’lik sonucu %12,1 küçüktür. Ekranın odak düzleminde olmaması bunun bir nedeni olabilir.</p>
+<p><strong>Doldurulacak cümleler:</strong></p>
+<ul>
+<li>“Eğim azaltıldığında saçaklar ………… ; yol farkı 2 n t cos θt (n kırılma indisi, t kalınlık, θt levha içindeki kırılma açısı) eğimle değiştiği için bu beklenir.”</li>
+<li>“Camda ve akrilikte saçaklar ………… bakımından farklıydı; levha kalınlıkları ……… mm ve ……… mm ölçüldü.”</li>
+<li>“Yaklaşımsız hesapla λ = ……… ± ……… nm bulundu; etiketteki ……… nm değerinden %……… farklıdır.”</li>
+<li>“Üç mercekle bulunan λ değerleri ………… . λ lazerin özelliğidir ve merceğe bağlı değildir; farklar ölçümden gelir.”</li>
+<li>“Sapmanın başlıca nedeni ………… olabilir; bu etki λ’yı ………… gösterir.”</li>
+</ul></article><article class="sayfa metin"><div class="ust"><span>Uygulama · Deney 3 · Lazer, girişim ve dalga boyu</span><span>s. 8</span></div><h2 id="8-sık-yapılan-hatalar"><span class="bno">8.</span>Sık yapılan hatalar</h2>
+<ul>
+<li><strong>2X’i ikiye bölmemek:</strong> X / f iki katına çıkar. f = 15 cm’de küçük açı hesabı 667 yerine 1333 nm verir.</li>
+<li><strong>Birim karıştırmak:</strong> X ve f aynı birimde olmalı. Biri cm, öteki mm ise X / f oranı on kat şaşar.</li>
+<li><strong>d yerine 600 yazmak:</strong> d = 1/600 mm’dir, 600 nm değildir.</li>
+<li><strong>Merceği değiştirip ekranı taşımamak:</strong> Noktalar bulanıklaşır, f ile ekran uzaklığı uyuşmaz.</li>
+<li><strong>Ekranı merceğe fazla yaklaştırmak:</strong> Filtre merceğe bitişikken X küçülür, λ küçük çıkar. Etki kısa odakta en büyüktür.</li>
+<li><strong>Küçük açı sonucunu kesin saymak:</strong> Yaklaşım λ’yı bu açılarda %6–8 büyük gösterir. Tekrarlamak bunu düzeltmez.</li>
+<li><strong>İkinci mertebeyi birinci sanmak:</strong> Merkezden sonraki <strong>ilk</strong> noktayı al. İkinci nokta kullanılıyorsa m = 2 yazılır.</li>
+<li><strong>“λ mercekle değişti” diye yazmak:</strong> Değişen λ değil, ölçüm hatasıdır.</li>
+<li><strong>A bölümünde saçak görememek:</strong> Yansıyan ışık ekrana düşmüyor olabilir ya da saçaklar çok sıktır. Eğimi azalt, demeti biraz aç.</li>
+<li><strong>Faz atlamasını unutmak:</strong> Ön yüzde yarım dalga boyluk atlama vardır. 2 n t cos θt = m λ koşulu bu yüzden karanlık saçak verir.</li>
+</ul></article></div><div class="ders-alt"><a class="dug acik k" href="/dersler/optik-laboratuvari/ders/uygulama/07-deney2-kirinim-young/">← Bölüm 2</a><span class="not">Ölçümler bir laboratuvar grubundan; beklenen değerler hesaplandı.</span><a class="dug k" href="/dersler/optik-laboratuvari/ders/uygulama/09-deney4-mercekler/">Bölüm 4: Deney 4 · Yakınsak ve ıraksak mercekler →</a></div></main><footer class="alt-bilgi"><span>Ölçümü olmayan değerler temsilîdir ve ilgili yerde belirtilir.</span><span>Kişisel çalışma notu · resmî ders kaynağı değildir</span></footer></body></html><script type="module">var e=document.createElement(`dialog`);e.className=`cizim-buyuk`,e.setAttribute(`aria-label`,`Büyütülmüş çizim`),e.innerHTML=`<button type="button" class="kapat">Kapat</button><div class="alan" tabindex="0"></div>`,document.body.appendChild(e);var t=e.querySelector(`.alan`),n=new Image;e.querySelector(`.kapat`).addEventListener(`click`,()=>e.close()),e.addEventListener(`click`,t=>{t.target===e&&e.close()}),document.querySelectorAll(`.metin .cizim img`).forEach(r=>{let i=document.createElement(`button`);i.type=`button`,i.className=`buyut`,i.setAttribute(`aria-label`,`Çizimi büyüt: `+r.alt),r.replaceWith(i),i.appendChild(r);let a=document.createElement(`span`);a.className=`buyut-ipucu`,a.textContent=`Büyüt`,i.appendChild(a),i.addEventListener(`click`,()=>{n.src=r.currentSrc||r.src,n.alt=r.alt,t.replaceChildren(n),e.showModal(),n.style.width=Math.max(t.clientWidth,Math.round((r.naturalWidth||1600)/2))+`px`,t.scrollTo(0,0)})}),document.querySelectorAll(`.test`).forEach(e=>{let t=`optik-test:`+e.dataset.test,n=e.querySelector(`.test-puan`),r=[...e.querySelectorAll(`.soru`)],i={};try{i=JSON.parse(localStorage.getItem(t)||`{}`)}catch{}let a=(e,t)=>{let n=e/t;return n>=.85?`çok iyi`:n>=.65?`iyi, yanlışlarını oku`:n>=.4?`orta: dersi bir daha oku`:`zayıf: dersi baştan oku`},o=()=>{let e=r.length,t=Object.keys(i).length,o=Object.entries(i).filter(([e,t])=>+r[+e].dataset.dogru===t).length;n.textContent=t===0?`${e} soru · cevaplamadın`:`${o} / ${t} doğru${t<e?` (${e-t} soru kaldı)`:` · anlama: ${a(o,e)}`}`},s=(e,t)=>{let n=+e.dataset.dogru;e.querySelectorAll(`.secenek`).forEach((e,r)=>{e.disabled=!0,e.classList.toggle(`dogru`,r===n),e.classList.toggle(`yanlis`,r===t&&t!==n)}),e.classList.add(t===n?`bildi`:`bilemedi`),e.querySelector(`.aciklama`).hidden=!1};r.forEach((e,n)=>{e.querySelectorAll(`.secenek`).forEach(r=>r.addEventListener(`click`,()=>{n in i||(i[n]=+r.dataset.i,localStorage.setItem(t,JSON.stringify(i)),s(e,i[n]),o())})),n in i&&s(e,i[n])}),e.querySelector(`.test-sifirla`).addEventListener(`click`,()=>{i={},localStorage.removeItem(t),r.forEach(e=>{e.classList.remove(`bildi`,`bilemedi`),e.querySelector(`.aciklama`).hidden=!0,e.querySelectorAll(`.secenek`).forEach(e=>{e.disabled=!1,e.classList.remove(`dogru`,`yanlis`)})}),o()}),o()});</script>

@@ -1,0 +1,307 @@
+<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow"><meta name="description" content="Işını tablanın merkezine hizala; yansımayı iki yanda ölç, aynadaki görüntüyü çizimle bul, akriliğin indisini sin–sin grafiğinden çıkar, ters yönü, kritik açıyı ve renkleri gözle."><title>Uygulama · Deney 1 · Temel geometrik optik · Optik Laboratuvarı</title><link rel="stylesheet" href="/dersler/optik-laboratuvari/_astro/yol.B_aiHM96.css"><style>header.bas:after{filter:none;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 6' preserveAspectRatio='none' fill='none' stroke='%2323262e' stroke-width='2'%3E%3Cpath vector-effect='non-scaling-stroke' d='M0 3C12 3 16 2.2 30 2.4S52 3.8 66 3.4S90 3 100 3'/%3E%3C/svg%3E") 0 0/100% 100% no-repeat;border:0;height:6px;bottom:-2px}.ders-menu{max-width:1440px;padding:0 var(--kenar);margin:0 auto}.ders-menu>div{border-bottom:1px solid var(--cizgi);gap:0 22px;display:flex;position:relative}.ders-menu a{min-height:42px;font:500 16.5px/1 var(--ui);white-space:nowrap;flex:none;align-items:center;text-decoration:none;display:inline-flex;position:relative}.ders-menu a:hover{text-underline-offset:4px;text-decoration:underline}.ders-menu a[aria-current]{font-weight:700}.ders-menu a[aria-current]:after{content:"";background:var(--hardal);border-radius:2px;height:3px;position:absolute;bottom:3px;left:-3px;right:-3px}.ders-menu .ders-ad{font:700 17.5px/1 var(--yazi);padding-right:22px}.ders-menu .ders-ad:before{content:"";border-right:1px solid #8d8674;position:absolute;top:11px;bottom:11px;right:0}.ders-menu .kisa{display:none}.ders-menu .soz{font:italic 400 16.5px/1 var(--yazi);color:var(--soluk);align-self:center;margin-left:auto}@media (width<=900px){.ders-menu .soz,.ders-menu .uzun{display:none}.ders-menu .kisa{display:inline}}@media (width<=767px){.ders-menu>div{margin:0 calc(var(--kenar) * -1);padding:0 calc(var(--kenar) + 24px) 0 var(--kenar);scrollbar-width:none;gap:0 20px;overflow:auto hidden;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 36px),#0000);mask-image:linear-gradient(90deg,#000 calc(100% - 36px),#0000)}.ders-menu>div::-webkit-scrollbar{display:none}.ders-menu a{min-height:44px}.ders-menu .ders-ad{padding-right:18px}}@media (pointer:coarse){.ders-menu a{min-height:44px}}@media print{.ders-menu{display:none}}
+</style></head><body><svg class="gizli-svg" aria-hidden="true"><defs><filter id="el" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".022" numOctaves="2" seed="7"></feTurbulence><feDisplacementMap in="SourceGraphic" scale="3.2" xChannelSelector="R" yChannelSelector="G"></feDisplacementMap></filter></defs></svg><header class="bas"><a class="ad" href="/dersler/">Fizik Dersleri<small>Akdeniz Üniversitesi · Fizik</small></a><nav aria-label="Ana menü"><a href="/dersler/">Dersler</a></nav></header><nav class="ders-menu" aria-label="Optik menüsü"><div><a class="ders-ad" href="/dersler/optik-laboratuvari/"><span class="uzun">Optik</span><span class="kisa" aria-hidden="true">Optik</span></a><a href="/dersler/optik-laboratuvari/" aria-current="page">Lab dersleri</a><a href="/dersler/optik-laboratuvari/optik/">Optik dersleri</a><a href="/dersler/optik-laboratuvari/laboratuvar/">Laboratuvarı gez</a></div></nav><script>
+// Dar ekranda yatay kaydırılan ders menüsünde ve patikada etkin öğeyi görünür yap
+addEventListener('DOMContentLoaded', function () {
+  document.querySelectorAll('.ders-menu>div, .yol').forEach(function (k) {
+    var e = k.querySelector('[aria-current]');
+    // zaten görünüyorsa kaydırma, dersin adı kesilmesin (36: sağdaki solma payı)
+    if (e && e.offsetLeft + e.offsetWidth > k.clientWidth - 36) k.scrollLeft = Math.max(0, e.offsetLeft - (k.clientWidth - e.offsetWidth) / 2);
+  });
+});
+</script><main><nav class="yol" aria-label="Bölümler"><div class="grup"><span>Deney 1</span><a href="/dersler/optik-laboratuvari/ders/deney1/01-yansima-yasasi/" title="Deney 1 · Yansıma yasası">1</a><a href="/dersler/optik-laboratuvari/ders/deney1/02-duzlem-aynada-goruntu/" title="Deney 1 · Düzlem aynada görüntü">2</a><a href="/dersler/optik-laboratuvari/ders/deney1/03-kirilma-ve-snell/" title="Deney 1 · Kırılma ve Snell yasası">3</a><a href="/dersler/optik-laboratuvari/ders/deney1/04-tersinirlik/" title="Deney 1 · Tersinirlik: ışının yolunu geri izlemek">4</a><a href="/dersler/optik-laboratuvari/ders/deney1/05-dispersiyon-ve-tam-ic-yansima/" title="Deney 1 · Dispersiyon ve tam iç yansıma">5</a><a href="/dersler/optik-laboratuvari/ders/deney1/06-isik-ve-renk-hata-kaynaklari/" title="Deney 1 · Işık, renk ve deneyin hata kaynakları">6</a></div><div class="grup"><span>Deney 2</span><a href="/dersler/optik-laboratuvari/ders/deney2/01-kirinim-ve-kirinim-agi/" title="Deney 2 · Kırınım ve kırınım ağı">1</a><a href="/dersler/optik-laboratuvari/ders/deney2/02-yarik-desenleri/" title="Deney 2 · Yarık desenleri: çapraz yarık ve dairesel açıklıklar">2</a><a href="/dersler/optik-laboratuvari/ders/deney2/03-young-girisimi/" title="Deney 2 · Young girişimi: yol farkı, şiddet ve saçak aralığı">3</a><a href="/dersler/optik-laboratuvari/ders/deney2/04-dalga-boyu-olcumu/" title="Deney 2 · Çift yarıkla dalga boyu ölçümü">4</a><a href="/dersler/optik-laboratuvari/ders/deney2/05-beyaz-isik-ve-hata-kaynaklari/" title="Deney 2 · Beyaz ışıkta saçaklar ve hata kaynakları">5</a></div><div class="grup"><span>Deney 3</span><a href="/dersler/optik-laboratuvari/ders/deney3/01-lazer-nasil-calisir/" title="Deney 3 · Lazer nasıl çalışır?">1</a><a href="/dersler/optik-laboratuvari/ders/deney3/02-cam-levhada-girisim/" title="Deney 3 · Cam levhada girişim">2</a><a href="/dersler/optik-laboratuvari/ders/deney3/03-kirinim-filtresiyle-dalga-boyu/" title="Deney 3 · Kırınım filtresiyle dalga boyu">3</a><a href="/dersler/optik-laboratuvari/ders/deney3/04-olcum-hata-kaynaklari/" title="Deney 3 · Ölçümler ve hata kaynakları">4</a></div><div class="grup"><span>Deney 4</span><a href="/dersler/optik-laboratuvari/ders/deney4/01-ince-mercek-ve-isaret-kurali/" title="Deney 4 · İnce mercek ve işaret kuralı">1</a><a href="/dersler/optik-laboratuvari/ders/deney4/02-yakinsak-mercekte-odak/" title="Deney 4 · Yakınsak mercekte odak uzaklığı">2</a><a href="/dersler/optik-laboratuvari/ders/deney4/03-grafik-de-ab-bc-kollari/" title="Deney 4 · x′ = f(x) eğrisi: DE, AB ve BC kolları">3</a><a href="/dersler/optik-laboratuvari/ders/deney4/04-iraksak-mercek/" title="Deney 4 · Iraksak mercek: yardımcı mercekle ölçüm">4</a><a href="/dersler/optik-laboratuvari/ders/deney4/05-hata-kaynaklari/" title="Deney 4 · Hata kaynakları ve sapma hesabı">5</a></div><div class="grup"><span>Deney 5</span><a href="/dersler/optik-laboratuvari/ders/deney5/01-kuresel-ayna-kavramlari/" title="Deney 5 · Küresel ayna kavramları">1</a><a href="/dersler/optik-laboratuvari/ders/deney5/02-ayna-denklemi-isaret-kurali/" title="Deney 5 · Ayna denklemi ve işaret kuralı">2</a><a href="/dersler/optik-laboratuvari/ders/deney5/03-grafik-ve-kollar/" title="Deney 5 · x' = f(x) grafiği ve kolları">3</a><a href="/dersler/optik-laboratuvari/ders/deney5/04-cukur-ayna-r-ve-ab-kolu/" title="Deney 5 · Çukur ayna: R ve AB kolu">4</a><a href="/dersler/optik-laboratuvari/ders/deney5/05-cukur-ayna-cd-kolu/" title="Deney 5 · Çukur ayna: CD kolu">5</a><a href="/dersler/optik-laboratuvari/ders/deney5/06-tumsek-ayna-otokolimasyon/" title="Deney 5 · Tümsek ayna: otokolimasyon">6</a><a href="/dersler/optik-laboratuvari/ders/deney5/07-tumsek-ayna-ab-ve-bc/" title="Deney 5 · Tümsek ayna: AB ve BC kolları">7</a><a href="/dersler/optik-laboratuvari/ders/deney5/08-hata-kaynaklari/" title="Deney 5 · Hata kaynakları">8</a><a href="/dersler/optik-laboratuvari/ders/deney5/09-sinav-sorulari/" title="Deney 5 · Örnek sorular">9</a></div><div class="grup"><span>Deney 6</span><a href="/dersler/optik-laboratuvari/ders/deney6/01-ince-mercek-temelleri/" title="Deney 6 · İnce mercek temelleri ve görüntü türleri">1</a><a href="/dersler/optik-laboratuvari/ders/deney6/02-projektor/" title="Deney 6 · Projektör: gerçek görüntü">2</a><a href="/dersler/optik-laboratuvari/ders/deney6/03-buyutec-acisal-buyutme/" title="Deney 6 · Büyüteç ve açısal büyütme: M = 25/f">3</a><a href="/dersler/optik-laboratuvari/ders/deney6/04-teleskop/" title="Deney 6 · Teleskop: M = f1/f2">4</a><a href="/dersler/optik-laboratuvari/ders/deney6/05-mikroskop/" title="Deney 6 · Mikroskop: iki aşamalı büyütme">5</a><a href="/dersler/optik-laboratuvari/ders/deney6/06-hata-kaynaklari-ve-sinav/" title="Deney 6 · Kuram ve ölçüm, hata kaynakları, özet">6</a></div><div class="grup"><span>Deney 7-A</span><a href="/dersler/optik-laboratuvari/ders/deney7a/01-kutuplanma-ve-polarizor/" title="Deney 7-A · Işığın kutuplanması ve polarizör">1</a><a href="/dersler/optik-laboratuvari/ders/deney7a/02-malus-yasasi/" title="Deney 7-A · Malus yasası: iki polarizör">2</a><a href="/dersler/optik-laboratuvari/ders/deney7a/03-yansimayla-kutuplanma-brewster/" title="Deney 7-A · Yansımayla kutuplanma ve Brewster açısı">3</a><a href="/dersler/optik-laboratuvari/ders/deney7a/04-plastik-cetvel-cift-kirilim/" title="Deney 7-A · Plastik cetvel: gerilme çift kırılması">4</a></div><div class="grup"><span>Deney 7-B</span><a href="/dersler/optik-laboratuvari/ders/deney7b/01-optik-aktivite-ve-ozgul-dondurme/" title="Deney 7-B · Optik aktivite ve özgül döndürme">1</a><a href="/dersler/optik-laboratuvari/ders/deney7b/02-polarimetre-yari-golge/" title="Deney 7-B · Polarimetre: yarı gölge ve sıfır ayarı">2</a><a href="/dersler/optik-laboratuvari/ders/deney7b/03-olcum-ve-dogrusal-uydurma/" title="Deney 7-B · Ölçüm, θ–c grafiği ve doğrusal uydurma">3</a><a href="/dersler/optik-laboratuvari/ders/deney7b/04-hata-kaynaklari-ve-foy-sorulari/" title="Deney 7-B · Hata kaynakları ve föy soruları">4</a></div><div class="grup"><span>Deney 8</span><a href="/dersler/optik-laboratuvari/ders/deney8/01-girisim-ve-esevrelilik/" title="Deney 8 · Girişim, eşevrelilik ve yol farkı">1</a><a href="/dersler/optik-laboratuvari/ders/deney8/02-michelson-duzenegi-ve-dairesel-sacaklar/" title="Deney 8 · Michelson düzeneği ve dairesel saçaklar">2</a><a href="/dersler/optik-laboratuvari/ders/deney8/03-sacak-sayma-ve-dalga-boyu/" title="Deney 8 · Saçak sayarak dalga boyu: λ = 2 dm / m">3</a><a href="/dersler/optik-laboratuvari/ders/deney8/04-fabry-perot-airy/" title="Deney 8 · Fabry-Perot interferometresi ve Airy fonksiyonu">4</a><a href="/dersler/optik-laboratuvari/ders/deney8/05-kutuplanma-ve-girisim/" title="Deney 8 · Kutuplanma ve girişim: iki polarizör 90° iken saçak yok">5</a><a href="/dersler/optik-laboratuvari/ders/deney8/06-hata-kaynaklari-ve-sinav/" title="Deney 8 · Hata kaynakları, rapor ve genel tekrar">6</a></div><div class="grup"><span>Uygulama</span><a href="/dersler/optik-laboratuvari/ders/uygulama/06-deney1-geometrik-optik/" title="Uygulama · Deney 1 · Temel geometrik optik" aria-current="page">1</a><a href="/dersler/optik-laboratuvari/ders/uygulama/07-deney2-kirinim-young/" title="Uygulama · Deney 2 · Kırınım ve Young deneyi">2</a><a href="/dersler/optik-laboratuvari/ders/uygulama/08-deney3-lazer-dalga-boyu/" title="Uygulama · Deney 3 · Lazer, girişim ve dalga boyu">3</a><a href="/dersler/optik-laboratuvari/ders/uygulama/09-deney4-mercekler/" title="Uygulama · Deney 4 · Yakınsak ve ıraksak mercekler">4</a><a href="/dersler/optik-laboratuvari/ders/uygulama/01-deney5-aynalar/" title="Uygulama · Deney 5 · Çukur ve tümsek aynalar">5</a><a href="/dersler/optik-laboratuvari/ders/uygulama/02-deney6-optik-aletler/" title="Uygulama · Deney 6 · Optik aletler">6</a><a href="/dersler/optik-laboratuvari/ders/uygulama/03-deney7a-kutuplanma/" title="Uygulama · Deney 7-A · Kutuplanma ve Brewster açısı">7</a><a href="/dersler/optik-laboratuvari/ders/uygulama/04-deney7b-polarimetre/" title="Uygulama · Deney 7-B · Polarimetre">8</a><a href="/dersler/optik-laboratuvari/ders/uygulama/05-deney8-interferometre/" title="Uygulama · Deney 8 · Michelson ve Fabry-Perot">9</a></div></nav><div class="ders-bas"><div class="ust">Uygulama · Bölüm 1 / 9 · 20 dk</div><h1>Deney 1 · Temel geometrik optik</h1><p>Işını tablanın merkezine hizala; yansımayı iki yanda ölç, aynadaki görüntüyü çizimle bul, akriliğin indisini sin–sin grafiğinden çıkar, ters yönü, kritik açıyı ve renkleri gözle.</p></div><div class="yayma cer kalin"><article class="sayfa metin"><div class="ust"><span>Uygulama · Deney 1 · Temel geometrik optik</span><span>s. 1</span></div><h2 id="1-çizim-doğru-ve-yanlış-hizalama"><span class="bno">1.</span>Çizim: doğru ve yanlış hizalama</h2>
+<figure class="cizim"><img src="/dersler/optik-laboratuvari/cizim/deney1/cizim_03_yarim_silindir.png" alt="(a) Doğru kurulum: ışın düz yüzün merkezine gelir, eğri yüzden sapmadan çıkar. (b) Yanlış kurulum: ışın merkezi ıskalar ve eğri yüzde bir daha kırılır." loading="lazy"><figcaption>(a) Doğru kurulum: ışın düz yüzün merkezine gelir, eğri yüzden sapmadan çıkar. (b) Yanlış kurulum: ışın merkezi ıskalar ve eğri yüzde bir daha kırılır.</figcaption></figure>
+<p>Deneyin bütün bölümleri aynı hizalamaya dayanır: ışın tablanın <strong>merkezinden</strong> geçer ve açılar <strong>normalden</strong>, yani 0° çizgisinden okunur. Normal, yüzeye dik doğrudur.</p></article><article class="sayfa metin"><div class="ust"><span>Uygulama · Deney 1 · Temel geometrik optik</span><span>s. 2</span></div><h2 id="2-malzeme"><span class="bno">2.</span>Malzeme</h2>
+<ul>
+<li>Işık kaynağı ve ince ışın elde etmek için yarık plakası</li>
+<li>Derece ölçekli, dönen ışın tablası</li>
+<li>Düzlem ayna</li>
+<li>Akrilik yarım silindir (silindirik mercek)</li>
+<li>Ekran</li>
+<li>Kırmızı, yeşil ve mavi filtre</li>
+<li>Beyaz kâğıt, sivri kalem, cetvel, grafik kâğıdı, hesap makinesi</li>
+</ul>
+<p>Odayı karart. Soluk yansımalar ve renkler aydınlıkta seçilmez.</p>
+<p><strong>Başlamadan hizala:</strong> Yarıkla tek ışın elde et. Işın 0° çizgisinin bir ucundan girip merkezden geçmeli ve öbür uçtan çıkmalıdır. Tablayı çevirince ışın hâlâ merkezden geçiyorsa hizalama iyidir.</p></article></div><div class="yayma cer kalin"><article class="sayfa metin"><div class="ust"><span>Uygulama · Deney 1 · Temel geometrik optik</span><span>s. 3</span></div><h2 id="3-adım-adım-yapılış"><span class="bno">3.</span>Adım adım yapılış</h2>
+<p><strong>A. Yansıma</strong></p>
+<ol>
+<li>Aynanın yansıtan yüzünü, merkezden geçen ve 0° çizgisine dik olan çizgiye oturt. Işın 0°’de kendi üzerine dönmelidir.</li>
+<li>Tablayı 10°’lik adımlarla döndür, yansıma açısını 0° çizgisinden oku.</li>
+<li>0°’ye dön, öbür yana döndürerek yinele.</li>
+</ol>
+<p><strong>B. Düzlem aynada görüntü</strong></p>
+<ol>
+<li>Tablaya kâğıt ser, aynayı koy, yansıtan yüzün çizgisini çiz.</li>
+<li>Yarık plakasıyla en az üç ince ışını aynaya eğik gönder. Gelen ve yansıyan her ışının üzerine iki nokta koy, noktaları ışın ışın numarala.</li>
+<li>Kâğıdı al, doğruları çiz. Gelen ışınları geriye uzat: cismin yeri. Yansıyan ışınları aynanın arkasına uzat: görüntünün yeri.</li>
+<li>Ayna çizgisine dik uzaklıkları ölç: cisim için d2, görüntü için d1.</li>
+<li>Aynanın yerini değiştirip yinele.</li>
+</ol>
+<p><strong>C. Kırılma</strong></p>
+<ol>
+<li>Yarım silindirin düz yüzünü merkez çizgisine oturt, düz yüz kaynağa baksın.</li>
+<li>0°’de ışın hiç sapmadan geçmelidir. Sapıyorsa silindiri kaydırarak düzelt.</li>
+<li>Gelme açısını 10°’den 80°’ye kadar 10°’lik adımlarla artır, her adımda kırılma açısını oku.</li>
+<li>Öbür yanda yinele. 90° satırına ölçüm yazma; ışın akriliğe girmez.</li>
+</ol>
+<p><strong>D. Tersinirlik</strong></p>
+<ol>
+<li>C’deki gelme ve kırılma açılarını tersinirlik tablosunun “Gelme 1” ve “Kırılma 1” sütunlarına yaz. “Kırılma 1” değerlerini “Gelme 2” sütununa da geçir.</li>
+<li>Silindiri oynatmadan tablayı 180° döndür. Işık eğri yüzden girsin.</li>
+<li>Yeni gelme açılarını ayarla, havadaki kırılma açılarını oku. C’deki gelme açılarını bulmalısın.</li>
+</ol>
+<p><strong>E. Dispersiyon ve tam iç yansıma</strong></p>
+<ol>
+<li>Işık eğri yüzden girerken 0°’den başla, açıyı yavaşça büyüt. Kırılan ışını ekranda izle.</li>
+<li>Renklenmenin ilk görüldüğü ve en belirgin olduğu açıları yaz.</li>
+<li>Renkler ayrıyken kırmızının ve mavinin havadaki açısını oku. Gelen ışının ölçekte gösterdiği gelme açısını da yaz; bu, iki renk için ortak olan akrilikteki açıdır.</li>
+<li>Açıyı büyütmeyi sürdür. Kırılan ışının düz yüzeyi sıyırdığı, yani kırılma açısının 90° olduğu gelme açısı kritik açıdır (θc). Beyaz ışıkta tek bir renge bak: renkler sırayla kaybolur.</li>
+<li>Zayıf yansıyan ışını küçük açılarda da ekranla ara.</li>
+</ol>
+<p><strong>F. Işık ve renk</strong></p>
+<ol>
+<li>Filtrelerle kırmızı, yeşil ve mavi birer ışın elde et, bunları yarım silindirle bir noktada kesiştir. Ekranı o noktaya yaklaştır, rengi yaz.</li>
+<li>Beyaz ışığı yeşil filtreden geçir. Geçen ve yansıyan ışığın rengini yaz.</li>
+<li>Arkasına kırmızı filtre ekle, yeniden bak.</li>
+<li>Yalnız yeşil filtreyi bırak, kaynağın önüne mavi filtre koy, yeniden bak.</li>
+</ol></article><article class="sayfa metin"><div class="ust"><span>Uygulama · Deney 1 · Temel geometrik optik</span><span>s. 4</span></div><h2 id="4-boş-tablolar"><span class="bno">4.</span>Boş tablolar</h2>
+<p><strong>Yansıma ve kırılma</strong></p>
+<table>
+<thead>
+<tr>
+<th>Gelme (°)</th>
+<th>Yansıma 1 (°)</th>
+<th>Yansıma 2 (°)</th>
+<th>Kırılma sağ (°)</th>
+<th>Kırılma sol (°)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>10</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>20</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>30</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>40</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>50</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>60</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>70</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>80</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Düzlem ayna</strong></p>
+<table>
+<thead>
+<tr>
+<th>Deneme</th>
+<th>d1 (cm)</th>
+<th>d2 (cm)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Tersinirlik</strong></p>
+<table>
+<thead>
+<tr>
+<th>Gelme 1 (°)</th>
+<th>Kırılma 1 (°)</th>
+<th>Gelme 2 (°)</th>
+<th>Kırılma 2 (°)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Dispersiyon ve kritik açı</strong></p>
+<table>
+<thead>
+<tr>
+<th>Nicelik</th>
+<th>Kırmızı</th>
+<th>Mavi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>θhava (°)</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>θakrilik (°)</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>n</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>θc = ……… °</p></article></div><div class="yayma cer kalin"><article class="sayfa metin"><div class="ust"><span>Uygulama · Deney 1 · Temel geometrik optik</span><span>s. 5</span></div><h2 id="5-hesap-ve-grafik"><span class="bno">5.</span>Hesap ve grafik</h2>
+<p><strong>1) Kırılma indisi, tek nokta.</strong> Havanın indisi 1 alınır:</p>
+<span class="formul">n = sin θgelme / sin θkırılma</span>
+<p>Örnek: 60° → 35° için n = 0,866 / 0,574 = 1,51.</p>
+<p><strong>2) Grafik.</strong> Yatay eksene x = sin θkırılma, düşey eksene y = sin θgelme yaz. Noktaları işaretle. Orijinden geçen, noktaların arasından dengeli giden tek doğru çiz. Doğru üzerinde uzak iki nokta seç:</p>
+<span class="formul">n = Δy / Δx</span>
+<p>Sağ ve sol yan için ayrı doğru çiz, iki eğimin ortalamasını al.</p>
+<p><strong>3) Tersinirlik grafiği.</strong> Eksenler aynı kalırsa gelme açısı akriliktedir ve eğim 1/n olur. İndis için eğimin tersini al: 1/0,67 ≈ 1,49.</p>
+<p><strong>4) Kritik açıdan indis.</strong></p>
+<span class="formul">n = 1 / sin θc</span>
+<p>θc = 42° için n = 1/0,669 = 1,49.</p>
+<p><strong>5) Dispersiyon.</strong></p>
+<span class="formul">n = sin θhava / sin θakrilik</span>
+<p><strong>6) Hata.</strong> En kötü durumu bulmak için bağıl hataları topluyoruz. Δθ radyan yazılır (1° = 0,01745 rad):</p>
+<span class="formul">Δn/n = Δθ / tan θgelme + Δθ / tan θkırılma</span>
+<p>60° ve 35°’de Δθ = 1° için Δn/n = 0,010 + 0,025 = 0,035 ve Δn = 1,51 × 0,035 = 0,05.</p>
+<p><strong>7) Yüzde hata.</strong></p>
+<span class="formul">% hata = |deney − teori| / teori × 100</span></article><article class="sayfa metin"><div class="ust"><span>Uygulama · Deney 1 · Temel geometrik optik</span><span>s. 6</span></div><h2 id="6-beklenen-değerler"><span class="bno">6.</span>Beklenen değerler</h2>
+<table>
+<thead>
+<tr>
+<th>Ölçüm</th>
+<th>Beklenen</th>
+<th>Bir grubun bulduğu</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Yansıma</td>
+<td>iki açı eşit</td>
+<td>bir yanda eşit, öbür yanda 40°’den sonra 2–3° sapma</td>
+</tr>
+<tr>
+<td>Düzlem ayna</td>
+<td>d1 = d2</td>
+<td>d1 = 12,8 cm, d2 = 13,5 cm (%5,2)</td>
+</tr>
+<tr>
+<td>Kırılma</td>
+<td>n ≈ 1,49</td>
+<td>sağ 1,53, sol 1,49, ortalama 1,51 ± 0,04 (%1,3)</td>
+</tr>
+<tr>
+<td>Tersinirlik</td>
+<td>n ≈ 1,49, eğim ≈ 0,67</td>
+<td>n = 1,49</td>
+</tr>
+<tr>
+<td>Dispersiyon</td>
+<td>n(mavi) &gt; n(kırmızı)</td>
+<td>kırmızı 1,599, mavi 1,605 (%7 yüksek, sıra doğru)</td>
+</tr>
+<tr>
+<td>Kritik açı</td>
+<td>θc ≈ 42°</td>
+<td>kaydedilmedi</td>
+</tr>
+</tbody>
+</table>
+<p>n = 1,49 için ara denetim değerleri: 20° → 13,3°, 30° → 19,6°, 40° → 25,6°, 60° → 35,5°. Okuman bunlardan 2°’den çok ayrılıyorsa hizalamayı yeniden yap.</p>
+<p>Renk bölümünde beklenen: şiddetleri dengeli üç ışığın kesişmesi beyaz; yeşil filtreden geçen ışık yeşil; yeşil ve kırmızı filtre art arda ise ideal durumda karanlık. Gerçek filtreler ideal olmadığından çok sönük bir ışık kalabilir.</p></article></div><div class="yayma cer kalin"><article class="sayfa metin"><div class="ust"><span>Uygulama · Deney 1 · Temel geometrik optik</span><span>s. 7</span></div><h2 id="7-yorum-ve-sonuç"><span class="bno">7.</span>Yorum ve sonuç</h2>
+<p>Raporda doldurulacak cümleler:</p>
+<ul>
+<li>“Gelme ve yansıma açıları ……… ° içinde eşit bulundu; yansıma yasası doğrulandı.”</li>
+<li>“Görüntü uzaklığı d1 = ……… cm, cisim uzaklığı d2 = ……… cm; fark %……… . Görüntü sanaldır, çünkü yalnız ışınların uzantıları kesişir.”</li>
+<li>“sin θgelme – sin θkırılma grafiği orijinden geçen bir doğrudur; eğimden n = ……… ± ……… bulundu, 1,49 değerinden farkı %……… .”</li>
+<li>“Ters yönde n = ……… bulundu; kırılma yasası iki yönde de geçerlidir.”</li>
+<li>“Kritik açı ……… ° ölçüldü; üstünde kırılan ışın görülmedi.”</li>
+<li>“Mavi ışığın indisi kırmızınınkinden ……… bulundu.”</li>
+</ul>
+<p>Sonuç yazarken üç şeyi ayır: ne ölçtün, beklenenle ne kadar uyuştu, fark neden olabilir. Bilinen değer hata aralığının içindeyse ölçüm uyumludur. Dışındaysa bunu açıkça yaz ve sistematik bir neden ara.</p></article><article class="sayfa metin"><div class="ust"><span>Uygulama · Deney 1 · Temel geometrik optik</span><span>s. 8</span></div><h2 id="8-hata-listesi"><span class="bno">8.</span>Hata listesi</h2>
+<ul>
+<li><strong>Açıyı yüzeyden okumak:</strong> 60° yerine 30° yazılır. Her açıyı 0° çizgisinden oku.</li>
+<li><strong>Işının merkezden kaçması:</strong> eğri yüzde ikinci kırılma olur. Her bölümden önce hizalamayı denetle.</li>
+<li><strong>Yüzeyin dönük durması:</strong> sağ ve sol yan farklı çıkar. İki yanın ortalamasını al.</li>
+<li><strong>Silindirin dönüşte kayması:</strong> tersinirlik ölçümü bozulur. Tablayı döndür, silindire dokunma.</li>
+<li><strong>Kalın ışın:</strong> kenarını değil ortasını oku, yarığı daralt.</li>
+<li><strong>Açıların oranını almak:</strong> 60/35 = 1,71 indis değildir. Sinüslerin oranını al.</li>
+<li><strong>Hesap makinesinin radyanda kalması:</strong> sin 30° = 0,5 çıkmıyorsa ayarı düzelt.</li>
+<li><strong>Ters grafikte eğimi n sanmak:</strong> 0,67 indis değil, 1/n’dir.</li>
+<li><strong>Tam iç yansımayı havadan denemek:</strong> ışık düz yüze akriliğin içinden gelmelidir.</li>
+<li><strong>Ayna çizgisini yanlış yüze çizmek:</strong> d1 ile d2 arasında kaymanın iki katı fark oluşur.</li>
+<li><strong>Dispersiyon değerlerine fazla güvenmek:</strong> tek konumdan gelen indis hatalı olabilir; sırayı ve değeri ayrı yorumla.</li>
+</ul></article></div><div class="ders-alt"><span></span><span class="not">Ölçümler bir laboratuvar grubundan; beklenen değerler hesaplandı.</span><a class="dug k" href="/dersler/optik-laboratuvari/ders/uygulama/07-deney2-kirinim-young/">Bölüm 2: Deney 2 · Kırınım ve Young deneyi →</a></div></main><footer class="alt-bilgi"><span>Ölçümü olmayan değerler temsilîdir ve ilgili yerde belirtilir.</span><span>Kişisel çalışma notu · resmî ders kaynağı değildir</span></footer></body></html><script type="module">var e=document.createElement(`dialog`);e.className=`cizim-buyuk`,e.setAttribute(`aria-label`,`Büyütülmüş çizim`),e.innerHTML=`<button type="button" class="kapat">Kapat</button><div class="alan" tabindex="0"></div>`,document.body.appendChild(e);var t=e.querySelector(`.alan`),n=new Image;e.querySelector(`.kapat`).addEventListener(`click`,()=>e.close()),e.addEventListener(`click`,t=>{t.target===e&&e.close()}),document.querySelectorAll(`.metin .cizim img`).forEach(r=>{let i=document.createElement(`button`);i.type=`button`,i.className=`buyut`,i.setAttribute(`aria-label`,`Çizimi büyüt: `+r.alt),r.replaceWith(i),i.appendChild(r);let a=document.createElement(`span`);a.className=`buyut-ipucu`,a.textContent=`Büyüt`,i.appendChild(a),i.addEventListener(`click`,()=>{n.src=r.currentSrc||r.src,n.alt=r.alt,t.replaceChildren(n),e.showModal(),n.style.width=Math.max(t.clientWidth,Math.round((r.naturalWidth||1600)/2))+`px`,t.scrollTo(0,0)})}),document.querySelectorAll(`.test`).forEach(e=>{let t=`optik-test:`+e.dataset.test,n=e.querySelector(`.test-puan`),r=[...e.querySelectorAll(`.soru`)],i={};try{i=JSON.parse(localStorage.getItem(t)||`{}`)}catch{}let a=(e,t)=>{let n=e/t;return n>=.85?`çok iyi`:n>=.65?`iyi, yanlışlarını oku`:n>=.4?`orta: dersi bir daha oku`:`zayıf: dersi baştan oku`},o=()=>{let e=r.length,t=Object.keys(i).length,o=Object.entries(i).filter(([e,t])=>+r[+e].dataset.dogru===t).length;n.textContent=t===0?`${e} soru · cevaplamadın`:`${o} / ${t} doğru${t<e?` (${e-t} soru kaldı)`:` · anlama: ${a(o,e)}`}`},s=(e,t)=>{let n=+e.dataset.dogru;e.querySelectorAll(`.secenek`).forEach((e,r)=>{e.disabled=!0,e.classList.toggle(`dogru`,r===n),e.classList.toggle(`yanlis`,r===t&&t!==n)}),e.classList.add(t===n?`bildi`:`bilemedi`),e.querySelector(`.aciklama`).hidden=!1};r.forEach((e,n)=>{e.querySelectorAll(`.secenek`).forEach(r=>r.addEventListener(`click`,()=>{n in i||(i[n]=+r.dataset.i,localStorage.setItem(t,JSON.stringify(i)),s(e,i[n]),o())})),n in i&&s(e,i[n])}),e.querySelector(`.test-sifirla`).addEventListener(`click`,()=>{i={},localStorage.removeItem(t),r.forEach(e=>{e.classList.remove(`bildi`,`bilemedi`),e.querySelector(`.aciklama`).hidden=!0,e.querySelectorAll(`.secenek`).forEach(e=>{e.disabled=!1,e.classList.remove(`dogru`,`yanlis`)})}),o()}),o()});</script>

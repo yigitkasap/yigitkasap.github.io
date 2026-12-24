@@ -1,0 +1,216 @@
+<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow"><meta name="description" content="Yakınsak merceğin odağını iki yoldan bul, DE ve AB kollarını ölç, BC'yi gözle. Iraksak merceğin odağını yardımcı mercekle bul, CD kolunu ölç, sapmayı yorumla."><title>Uygulama · Deney 4 · Yakınsak ve ıraksak mercekler · Optik Laboratuvarı</title><link rel="stylesheet" href="/dersler/optik-laboratuvari/_astro/yol.B_aiHM96.css"><style>header.bas:after{filter:none;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 6' preserveAspectRatio='none' fill='none' stroke='%2323262e' stroke-width='2'%3E%3Cpath vector-effect='non-scaling-stroke' d='M0 3C12 3 16 2.2 30 2.4S52 3.8 66 3.4S90 3 100 3'/%3E%3C/svg%3E") 0 0/100% 100% no-repeat;border:0;height:6px;bottom:-2px}.ders-menu{max-width:1440px;padding:0 var(--kenar);margin:0 auto}.ders-menu>div{border-bottom:1px solid var(--cizgi);gap:0 22px;display:flex;position:relative}.ders-menu a{min-height:42px;font:500 16.5px/1 var(--ui);white-space:nowrap;flex:none;align-items:center;text-decoration:none;display:inline-flex;position:relative}.ders-menu a:hover{text-underline-offset:4px;text-decoration:underline}.ders-menu a[aria-current]{font-weight:700}.ders-menu a[aria-current]:after{content:"";background:var(--hardal);border-radius:2px;height:3px;position:absolute;bottom:3px;left:-3px;right:-3px}.ders-menu .ders-ad{font:700 17.5px/1 var(--yazi);padding-right:22px}.ders-menu .ders-ad:before{content:"";border-right:1px solid #8d8674;position:absolute;top:11px;bottom:11px;right:0}.ders-menu .kisa{display:none}.ders-menu .soz{font:italic 400 16.5px/1 var(--yazi);color:var(--soluk);align-self:center;margin-left:auto}@media (width<=900px){.ders-menu .soz,.ders-menu .uzun{display:none}.ders-menu .kisa{display:inline}}@media (width<=767px){.ders-menu>div{margin:0 calc(var(--kenar) * -1);padding:0 calc(var(--kenar) + 24px) 0 var(--kenar);scrollbar-width:none;gap:0 20px;overflow:auto hidden;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 36px),#0000);mask-image:linear-gradient(90deg,#000 calc(100% - 36px),#0000)}.ders-menu>div::-webkit-scrollbar{display:none}.ders-menu a{min-height:44px}.ders-menu .ders-ad{padding-right:18px}}@media (pointer:coarse){.ders-menu a{min-height:44px}}@media print{.ders-menu{display:none}}
+</style></head><body><svg class="gizli-svg" aria-hidden="true"><defs><filter id="el" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".022" numOctaves="2" seed="7"></feTurbulence><feDisplacementMap in="SourceGraphic" scale="3.2" xChannelSelector="R" yChannelSelector="G"></feDisplacementMap></filter></defs></svg><header class="bas"><a class="ad" href="/dersler/">Fizik Dersleri<small>Akdeniz Üniversitesi · Fizik</small></a><nav aria-label="Ana menü"><a href="/dersler/">Dersler</a></nav></header><nav class="ders-menu" aria-label="Optik menüsü"><div><a class="ders-ad" href="/dersler/optik-laboratuvari/"><span class="uzun">Optik</span><span class="kisa" aria-hidden="true">Optik</span></a><a href="/dersler/optik-laboratuvari/" aria-current="page">Lab dersleri</a><a href="/dersler/optik-laboratuvari/optik/">Optik dersleri</a><a href="/dersler/optik-laboratuvari/laboratuvar/">Laboratuvarı gez</a></div></nav><script>
+// Dar ekranda yatay kaydırılan ders menüsünde ve patikada etkin öğeyi görünür yap
+addEventListener('DOMContentLoaded', function () {
+  document.querySelectorAll('.ders-menu>div, .yol').forEach(function (k) {
+    var e = k.querySelector('[aria-current]');
+    // zaten görünüyorsa kaydırma, dersin adı kesilmesin (36: sağdaki solma payı)
+    if (e && e.offsetLeft + e.offsetWidth > k.clientWidth - 36) k.scrollLeft = Math.max(0, e.offsetLeft - (k.clientWidth - e.offsetWidth) / 2);
+  });
+});
+</script><main><nav class="yol" aria-label="Bölümler"><div class="grup"><span>Deney 1</span><a href="/dersler/optik-laboratuvari/ders/deney1/01-yansima-yasasi/" title="Deney 1 · Yansıma yasası">1</a><a href="/dersler/optik-laboratuvari/ders/deney1/02-duzlem-aynada-goruntu/" title="Deney 1 · Düzlem aynada görüntü">2</a><a href="/dersler/optik-laboratuvari/ders/deney1/03-kirilma-ve-snell/" title="Deney 1 · Kırılma ve Snell yasası">3</a><a href="/dersler/optik-laboratuvari/ders/deney1/04-tersinirlik/" title="Deney 1 · Tersinirlik: ışının yolunu geri izlemek">4</a><a href="/dersler/optik-laboratuvari/ders/deney1/05-dispersiyon-ve-tam-ic-yansima/" title="Deney 1 · Dispersiyon ve tam iç yansıma">5</a><a href="/dersler/optik-laboratuvari/ders/deney1/06-isik-ve-renk-hata-kaynaklari/" title="Deney 1 · Işık, renk ve deneyin hata kaynakları">6</a></div><div class="grup"><span>Deney 2</span><a href="/dersler/optik-laboratuvari/ders/deney2/01-kirinim-ve-kirinim-agi/" title="Deney 2 · Kırınım ve kırınım ağı">1</a><a href="/dersler/optik-laboratuvari/ders/deney2/02-yarik-desenleri/" title="Deney 2 · Yarık desenleri: çapraz yarık ve dairesel açıklıklar">2</a><a href="/dersler/optik-laboratuvari/ders/deney2/03-young-girisimi/" title="Deney 2 · Young girişimi: yol farkı, şiddet ve saçak aralığı">3</a><a href="/dersler/optik-laboratuvari/ders/deney2/04-dalga-boyu-olcumu/" title="Deney 2 · Çift yarıkla dalga boyu ölçümü">4</a><a href="/dersler/optik-laboratuvari/ders/deney2/05-beyaz-isik-ve-hata-kaynaklari/" title="Deney 2 · Beyaz ışıkta saçaklar ve hata kaynakları">5</a></div><div class="grup"><span>Deney 3</span><a href="/dersler/optik-laboratuvari/ders/deney3/01-lazer-nasil-calisir/" title="Deney 3 · Lazer nasıl çalışır?">1</a><a href="/dersler/optik-laboratuvari/ders/deney3/02-cam-levhada-girisim/" title="Deney 3 · Cam levhada girişim">2</a><a href="/dersler/optik-laboratuvari/ders/deney3/03-kirinim-filtresiyle-dalga-boyu/" title="Deney 3 · Kırınım filtresiyle dalga boyu">3</a><a href="/dersler/optik-laboratuvari/ders/deney3/04-olcum-hata-kaynaklari/" title="Deney 3 · Ölçümler ve hata kaynakları">4</a></div><div class="grup"><span>Deney 4</span><a href="/dersler/optik-laboratuvari/ders/deney4/01-ince-mercek-ve-isaret-kurali/" title="Deney 4 · İnce mercek ve işaret kuralı">1</a><a href="/dersler/optik-laboratuvari/ders/deney4/02-yakinsak-mercekte-odak/" title="Deney 4 · Yakınsak mercekte odak uzaklığı">2</a><a href="/dersler/optik-laboratuvari/ders/deney4/03-grafik-de-ab-bc-kollari/" title="Deney 4 · x′ = f(x) eğrisi: DE, AB ve BC kolları">3</a><a href="/dersler/optik-laboratuvari/ders/deney4/04-iraksak-mercek/" title="Deney 4 · Iraksak mercek: yardımcı mercekle ölçüm">4</a><a href="/dersler/optik-laboratuvari/ders/deney4/05-hata-kaynaklari/" title="Deney 4 · Hata kaynakları ve sapma hesabı">5</a></div><div class="grup"><span>Deney 5</span><a href="/dersler/optik-laboratuvari/ders/deney5/01-kuresel-ayna-kavramlari/" title="Deney 5 · Küresel ayna kavramları">1</a><a href="/dersler/optik-laboratuvari/ders/deney5/02-ayna-denklemi-isaret-kurali/" title="Deney 5 · Ayna denklemi ve işaret kuralı">2</a><a href="/dersler/optik-laboratuvari/ders/deney5/03-grafik-ve-kollar/" title="Deney 5 · x' = f(x) grafiği ve kolları">3</a><a href="/dersler/optik-laboratuvari/ders/deney5/04-cukur-ayna-r-ve-ab-kolu/" title="Deney 5 · Çukur ayna: R ve AB kolu">4</a><a href="/dersler/optik-laboratuvari/ders/deney5/05-cukur-ayna-cd-kolu/" title="Deney 5 · Çukur ayna: CD kolu">5</a><a href="/dersler/optik-laboratuvari/ders/deney5/06-tumsek-ayna-otokolimasyon/" title="Deney 5 · Tümsek ayna: otokolimasyon">6</a><a href="/dersler/optik-laboratuvari/ders/deney5/07-tumsek-ayna-ab-ve-bc/" title="Deney 5 · Tümsek ayna: AB ve BC kolları">7</a><a href="/dersler/optik-laboratuvari/ders/deney5/08-hata-kaynaklari/" title="Deney 5 · Hata kaynakları">8</a><a href="/dersler/optik-laboratuvari/ders/deney5/09-sinav-sorulari/" title="Deney 5 · Örnek sorular">9</a></div><div class="grup"><span>Deney 6</span><a href="/dersler/optik-laboratuvari/ders/deney6/01-ince-mercek-temelleri/" title="Deney 6 · İnce mercek temelleri ve görüntü türleri">1</a><a href="/dersler/optik-laboratuvari/ders/deney6/02-projektor/" title="Deney 6 · Projektör: gerçek görüntü">2</a><a href="/dersler/optik-laboratuvari/ders/deney6/03-buyutec-acisal-buyutme/" title="Deney 6 · Büyüteç ve açısal büyütme: M = 25/f">3</a><a href="/dersler/optik-laboratuvari/ders/deney6/04-teleskop/" title="Deney 6 · Teleskop: M = f1/f2">4</a><a href="/dersler/optik-laboratuvari/ders/deney6/05-mikroskop/" title="Deney 6 · Mikroskop: iki aşamalı büyütme">5</a><a href="/dersler/optik-laboratuvari/ders/deney6/06-hata-kaynaklari-ve-sinav/" title="Deney 6 · Kuram ve ölçüm, hata kaynakları, özet">6</a></div><div class="grup"><span>Deney 7-A</span><a href="/dersler/optik-laboratuvari/ders/deney7a/01-kutuplanma-ve-polarizor/" title="Deney 7-A · Işığın kutuplanması ve polarizör">1</a><a href="/dersler/optik-laboratuvari/ders/deney7a/02-malus-yasasi/" title="Deney 7-A · Malus yasası: iki polarizör">2</a><a href="/dersler/optik-laboratuvari/ders/deney7a/03-yansimayla-kutuplanma-brewster/" title="Deney 7-A · Yansımayla kutuplanma ve Brewster açısı">3</a><a href="/dersler/optik-laboratuvari/ders/deney7a/04-plastik-cetvel-cift-kirilim/" title="Deney 7-A · Plastik cetvel: gerilme çift kırılması">4</a></div><div class="grup"><span>Deney 7-B</span><a href="/dersler/optik-laboratuvari/ders/deney7b/01-optik-aktivite-ve-ozgul-dondurme/" title="Deney 7-B · Optik aktivite ve özgül döndürme">1</a><a href="/dersler/optik-laboratuvari/ders/deney7b/02-polarimetre-yari-golge/" title="Deney 7-B · Polarimetre: yarı gölge ve sıfır ayarı">2</a><a href="/dersler/optik-laboratuvari/ders/deney7b/03-olcum-ve-dogrusal-uydurma/" title="Deney 7-B · Ölçüm, θ–c grafiği ve doğrusal uydurma">3</a><a href="/dersler/optik-laboratuvari/ders/deney7b/04-hata-kaynaklari-ve-foy-sorulari/" title="Deney 7-B · Hata kaynakları ve föy soruları">4</a></div><div class="grup"><span>Deney 8</span><a href="/dersler/optik-laboratuvari/ders/deney8/01-girisim-ve-esevrelilik/" title="Deney 8 · Girişim, eşevrelilik ve yol farkı">1</a><a href="/dersler/optik-laboratuvari/ders/deney8/02-michelson-duzenegi-ve-dairesel-sacaklar/" title="Deney 8 · Michelson düzeneği ve dairesel saçaklar">2</a><a href="/dersler/optik-laboratuvari/ders/deney8/03-sacak-sayma-ve-dalga-boyu/" title="Deney 8 · Saçak sayarak dalga boyu: λ = 2 dm / m">3</a><a href="/dersler/optik-laboratuvari/ders/deney8/04-fabry-perot-airy/" title="Deney 8 · Fabry-Perot interferometresi ve Airy fonksiyonu">4</a><a href="/dersler/optik-laboratuvari/ders/deney8/05-kutuplanma-ve-girisim/" title="Deney 8 · Kutuplanma ve girişim: iki polarizör 90° iken saçak yok">5</a><a href="/dersler/optik-laboratuvari/ders/deney8/06-hata-kaynaklari-ve-sinav/" title="Deney 8 · Hata kaynakları, rapor ve genel tekrar">6</a></div><div class="grup"><span>Uygulama</span><a href="/dersler/optik-laboratuvari/ders/uygulama/06-deney1-geometrik-optik/" title="Uygulama · Deney 1 · Temel geometrik optik">1</a><a href="/dersler/optik-laboratuvari/ders/uygulama/07-deney2-kirinim-young/" title="Uygulama · Deney 2 · Kırınım ve Young deneyi">2</a><a href="/dersler/optik-laboratuvari/ders/uygulama/08-deney3-lazer-dalga-boyu/" title="Uygulama · Deney 3 · Lazer, girişim ve dalga boyu">3</a><a href="/dersler/optik-laboratuvari/ders/uygulama/09-deney4-mercekler/" title="Uygulama · Deney 4 · Yakınsak ve ıraksak mercekler" aria-current="page">4</a><a href="/dersler/optik-laboratuvari/ders/uygulama/01-deney5-aynalar/" title="Uygulama · Deney 5 · Çukur ve tümsek aynalar">5</a><a href="/dersler/optik-laboratuvari/ders/uygulama/02-deney6-optik-aletler/" title="Uygulama · Deney 6 · Optik aletler">6</a><a href="/dersler/optik-laboratuvari/ders/uygulama/03-deney7a-kutuplanma/" title="Uygulama · Deney 7-A · Kutuplanma ve Brewster açısı">7</a><a href="/dersler/optik-laboratuvari/ders/uygulama/04-deney7b-polarimetre/" title="Uygulama · Deney 7-B · Polarimetre">8</a><a href="/dersler/optik-laboratuvari/ders/uygulama/05-deney8-interferometre/" title="Uygulama · Deney 8 · Michelson ve Fabry-Perot">9</a></div></nav><div class="ders-bas"><div class="ust">Uygulama · Bölüm 4 / 9 · 20 dk</div><h1>Deney 4 · Yakınsak ve ıraksak mercekler</h1><p>Yakınsak merceğin odağını iki yoldan bul, DE ve AB kollarını ölç, BC&#39;yi gözle. Iraksak merceğin odağını yardımcı mercekle bul, CD kolunu ölç, sapmayı yorumla.</p></div><div class="yayma cer kalin"><article class="sayfa metin"><div class="ust"><span>Uygulama · Deney 4 · Yakınsak ve ıraksak mercekler</span><span>s. 1</span></div><h2 id="1-çizim-ölçülecek-uzaklıklar"><span class="bno">1.</span>Çizim: ölçülecek uzaklıklar</h2>
+<figure class="cizim"><img src="/dersler/optik-laboratuvari/cizim/deney4/cizim_02_odak_yontemleri.png" alt="Yakınsak mercekte iki ölçüm. Üstte cisim 15 cm uzakta, görüntü ekranda ters ve büyük. Altta cisim ve görüntü merceğe eşit uzaklıkta (2f), boyları aynı. x cisim–mercek, −x′ mercek–ekran uzaklığıdır." loading="lazy"><figcaption>Yakınsak mercekte iki ölçüm. Üstte cisim 15 cm uzakta, görüntü ekranda ters ve büyük. Altta cisim ve görüntü merceğe eşit uzaklıkta (2f), boyları aynı. x cisim–mercek, −x′ mercek–ekran uzaklığıdır.</figcaption></figure>
+<p>Amaç, bir yakınsak ve bir ıraksak merceğin <strong>odak uzaklığını</strong> (f) bulmaktır. Odak uzaklığı, paralel gelen ışınların toplandığı ya da uzantılarının buluştuğu noktanın merceğe uzaklığıdır.</p>
+<p><strong>İşaret kuralı:</strong> gerçek cisim x &gt; 0, sanal cisim x &lt; 0, gerçek görüntü x′ &lt; 0, sanal görüntü x′ &gt; 0. Yakınsak mercekte f &gt; 0, ıraksakta f &lt; 0. Ders kitabındaki s′ = −x′dür.</p>
+<span class="formul">1/f = 1/x − 1/x′</span></article><article class="sayfa metin"><div class="ust"><span>Uygulama · Deney 4 · Yakınsak ve ıraksak mercekler</span><span>s. 2</span></div><h2 id="2-malzeme"><span class="bno">2.</span>Malzeme</h2>
+<ul>
+<li>Optik bank (cetvelli ray) ve kayan tutucular</li>
+<li>Işık kaynağı ve ışıklı cisim (ok ya da harf biçiminde bir şekil)</li>
+<li>İncelenecek yakınsak mercek</li>
+<li>Yardımcı yakınsak mercek (M1)</li>
+<li>İncelenecek ıraksak mercek (M2)</li>
+<li>Yakın ekran; 2–3 m uzakta bir duvar ya da ikinci ekran</li>
+<li>Varsa sonsuza ayarlı dürbün (yalnız paralel ışınlardan net görüntü verir)</li>
+<li>Cetvel, kalem, milimetrik kâğıt</li>
+</ul>
+<p>Başlamadan önce bütün parçaların ortasını aynı yüksekliğe getir. Tutucudaki çizginin merceğin ortasıyla çakışıp çakışmadığına bak; çakışmıyorsa farkı not et.</p></article></div><div class="yayma cer kalin"><article class="sayfa metin"><div class="ust"><span>Uygulama · Deney 4 · Yakınsak ve ıraksak mercekler</span><span>s. 3</span></div><h2 id="3-yapılış-yakınsak-mercek"><span class="bno">3.</span>Yapılış: yakınsak mercek</h2>
+<p><strong>A. Uzaklık yöntemi</strong></p>
+<ol>
+<li>Raya sırayla ışık kaynağı, cisim, mercek ve ekranı diz.</li>
+<li>Cismi mercekten yaklaşık 20 cm uzağa koy.</li>
+<li>Ekranı kaydır, görüntü en net olunca dur. Ekranı iki yana oynatıp bulanıklaşma sınırlarının ortasını al.</li>
+<li>x ve −x′ uzaklıklarını yaz, f’yi hemen hesapla.</li>
+<li>Birkaç cisim konumu için tekrarla.</li>
+</ol>
+<p><strong>B. Eşit uzaklık yöntemi</strong></p>
+<ol start="6">
+<li>Cismi yerinde bırak. Merceği ve ekranı ayrı ayrı kaydırarak görüntüyü ara. Görüntü net ve cisimle aynı boyda olunca dur.</li>
+<li>İki uzaklığın eşit olduğunu denetle. Bu uzaklığın yarısı f’dir.</li>
+</ol>
+<p><strong>C. DE kolu (gerçek cisim, gerçek görüntü)</strong></p>
+<ol start="8">
+<li>Cismi odağın dışında beş ayrı yere koy: birkaçı 2f’den yakın, birkaçı uzak. Her birinde ekranı netle, x ve −x′yü yaz.</li>
+</ol>
+<p><strong>D. AB kolu (sanal cisim)</strong></p>
+<ol start="9">
+<li>İncelenen merceği raydan al, yerine yardımcı merceği (M1) koy. M1 ile cismin net görüntüsünü ekrana düşür. Ekranın yerini rayda işaretle: bu A′ noktasıdır. En az üç kez bulup ortalamasını al.</li>
+<li>Cisme ve M1’e artık dokunma.</li>
+<li>İncelenen merceği M1 ile A′ arasına koy. Mercek–A′ uzaklığı −x’tir.</li>
+<li>Ekranı merceğe doğru getir, yeni net görüntüyü bul. Mercek–ekran uzaklığı −x′dür. Beş mercek konumu için tekrarla.</li>
+</ol>
+<p><strong>E. BC kolu (gözlem)</strong></p>
+<ol start="13">
+<li>Cismi odağın içine al. Ekranda görüntü aramayı dene, çıkmadığını gör. Mercekten cisme bak: görüntü düz ve büyüktür. Gözlemini yaz.</li>
+</ol></article><article class="sayfa metin"><div class="ust"><span>Uygulama · Deney 4 · Yakınsak ve ıraksak mercekler</span><span>s. 4</span></div><h2 id="4-yapılış-ıraksak-mercek"><span class="bno">4.</span>Yapılış: ıraksak mercek</h2>
+<figure class="cizim"><img src="/dersler/optik-laboratuvari/cizim/deney4/cizim_04_yardimci_mercek.png" alt="Cisim, yardımcı mercek M1 ve ıraksak mercek M2. M2 yokken ışınlar A′ noktasında toplanır. M2, A′den odak uzaklığı kadar öndeyken ışınlar paralel çıkar." loading="lazy"><figcaption>Cisim, yardımcı mercek M1 ve ıraksak mercek M2. M2 yokken ışınlar A′ noktasında toplanır. M2, A′den odak uzaklığı kadar öndeyken ışınlar paralel çıkar.</figcaption></figure>
+<p><strong>F. A′ yöntemi</strong></p>
+<ol>
+<li>Cisim ve M1 ile net görüntü al, A′ yerini işaretle.</li>
+<li>Iraksak merceği M1 ile A′ arasına koy, yakın ekranı kaldır.</li>
+<li>M2’yi kaydır; 2–3 m uzaktaki ekranda görüntü netleşince dur. Uzak ekranın mercekten uzaklığını da ölç.</li>
+<li>M2 ile A′ arasını ölç, a yaz. Uzak ekranın M2’ye uzaklığı L ise |f| = a L / (L − a) olur. L çok büyükse |f| ≈ a’dır.</li>
+</ol>
+<p><strong>G. Dürbünle denetim</strong></p>
+<ol start="5">
+<li>Uzak ekran yerine M2’nin arkasından sonsuza ayarlı dürbünle bak. M2’yi görüntü netleşene kadar kaydır, M2–A′ uzaklığını yeniden ölç.</li>
+</ol>
+<p><strong>H. CD kolu (sanal cisim, gerçek görüntü)</strong></p>
+<ol start="6">
+<li>M2’yi A′ye, bulduğun |f|’den daha yakın beş ya da altı yere koy. Net görüntü rayın dışına düşüyorsa M2’yi A′ye biraz daha yaklaştır.</li>
+<li>Yakın ekranı raya geri koy. Her konumda ekranı netle; −x (M2–A′) ve −x′ (M2–ekran) değerlerini yaz.</li>
+</ol>
+<p><strong>I. DE ve AB kolları (gözlem)</strong></p>
+<ol start="8">
+<li>DE: M1’i kaldır, gerçek cisme ıraksak mercekten bak. Görüntü sanal, düz ve küçüktür.</li>
+<li>AB: M1’i geri koy, M2’yi A′den |f|’den daha uzağa al. Ekranda görüntü çıkmaz; M2’nin arkasından bak ve gördüğünü çiz.</li>
+</ol></article></div><div class="yayma cer kalin"><article class="sayfa metin"><div class="ust"><span>Uygulama · Deney 4 · Yakınsak ve ıraksak mercekler</span><span>s. 5</span></div><h2 id="5-boş-tablolar"><span class="bno">5.</span>Boş tablolar</h2>
+<p><strong>Uzaklık yöntemi ve DE kolu</strong> (her ölçüm için ayrı tablo tut)</p>
+<table>
+<thead>
+<tr>
+<th>x (cm)</th>
+<th>−x′ (cm)</th>
+<th>f (cm)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Yakınsak AB kolu ve ıraksak CD kolu</strong> (aynı biçimde iki tablo)</p>
+<table>
+<thead>
+<tr>
+<th>−x (cm)</th>
+<th>−x′ (cm)</th>
+<th>f (cm)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>Tek ölçümler: eşit uzaklık x = −x′ = ……… cm; A′–M2 uzaklığı = ……… cm; uzak ekranın M2’ye uzaklığı = ……… cm.</p></article><article class="sayfa metin"><div class="ust"><span>Uygulama · Deney 4 · Yakınsak ve ıraksak mercekler</span><span>s. 6</span></div><h2 id="6-hesap-ve-grafik"><span class="bno">6.</span>Hesap ve grafik</h2>
+<p>Tek formül bütün kollarda geçerlidir; x ve x′yü işaretiyle koy:</p>
+<span class="formul">f = x x′ / (x′ − x)</span>
+<p>Pozitif büyüklüklerle çalışmak istersen:</p>
+<ul>
+<li><strong>DE:</strong> f = x |x′| / (x + |x′|). Örnek: 15 ve 34 cm → 510/49 = 10,41 cm.</li>
+<li><strong>AB (yakınsak):</strong> f = |x| |x′| / (|x| − |x′|). Örnek: 20 ve 6 cm → 120/14 = 8,57 cm.</li>
+<li><strong>CD (ıraksak):</strong> f = −|x| |x′| / (|x′| − |x|). Örnek: 9 ve 33 cm → −297/24 = −12,4 cm.</li>
+<li><strong>Eşit uzaklık:</strong> f = x / 2. Örnek: 21 cm → 10,5 cm.</li>
+</ul>
+<p><strong>Ortalama ve hata:</strong> f değerlerini topla, sayısına böl. Her değerin ortalamadan uzaklığını işaretsiz al, bunların ortalaması Δf olur. Sonucu f = ortalama ± Δf cm diye yaz.</p>
+<p><strong>Yüzde hata:</strong></p>
+<span class="formul">% hata = |deney − teori| / teori × 100</span>
+<p>Büyüklükleri kullan. Örnek: |12 − 15| / 15 × 100 = %20.</p>
+<p><strong>Grafik:</strong> Yatay eksene x, düşey eksene x′ koy; ikisi de işaretlidir. Yakınsak mercekte DE noktaları sağ altta, AB noktaları sol altta yer alır. BC kolunu bulduğun f ile x′ = f x/(f − x) formülünden hesaplayıp kesikli çiz. x = f ve x′ = −f doğrularını da göster. Noktaları kırık çizgiyle değil, düzgün bir eğriyle birleştir.</p></article></div><div class="yayma cer kalin"><article class="sayfa metin"><div class="ust"><span>Uygulama · Deney 4 · Yakınsak ve ıraksak mercekler</span><span>s. 7</span></div><h2 id="7-beklenen-değerler-yorum-ve-sonuç"><span class="bno">7.</span>Beklenen değerler, yorum ve sonuç</h2>
+<p>Bir laboratuvar grubunun sonuçları, büyüklük için fikir verir. Senin merceklerin farklı olabilir.</p>
+<table>
+<thead>
+<tr>
+<th>Ölçüm</th>
+<th>Sonuç</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>DE kolu</td>
+<td>10,33 ± 0,07 cm</td>
+</tr>
+<tr>
+<td>eşit uzaklık</td>
+<td>10,5 cm</td>
+</tr>
+<tr>
+<td>AB kolu</td>
+<td>8,4 ± 0,5 cm (%18 düşük)</td>
+</tr>
+<tr>
+<td>ıraksak, A′ yöntemi</td>
+<td>−12 cm (beklenen −15 cm, %20 sapma)</td>
+</tr>
+<tr>
+<td>ıraksak, CD kolu</td>
+<td>−12,3 ± 1,2 cm (%18 sapma)</td>
+</tr>
+</tbody>
+</table>
+<p>DE ve eşit uzaklık uyumludur; yakınsak mercek için f ≈ 10,3 cm alınır. Sanal cisimle yapılan ölçümler hep küçük çıkmıştır. Bu, sistematik bir hatayı düşündürür: A′nün ya da merceğin yeri yaklaşık 1 cm kaymış okunmuş olabilir.</p>
+<p><strong>Doldurulacak cümleler:</strong></p>
+<ul>
+<li>“Yakınsak merceğin odak uzaklığı DE kolundan ……… ± ……… cm, eşit uzaklık yönteminden ……… cm bulundu; iki değer arasındaki fark %………’dir.”</li>
+<li>“AB kolu ……… ± ……… cm verdi. DE sonucuyla ……… (uyumludur / uyumlu değildir).”</li>
+<li>“Iraksak merceğin odak uzaklığı A′ yöntemiyle −……… cm, CD kolundan −……… ± ……… cm bulundu; beklenen değerden sapma %………’dir.”</li>
+<li>“BC kolunda görüntü ekrana düşmedi; mercekten bakıldığında düz ve büyük göründü.”</li>
+<li>“Sapmanın başlıca nedeni ……… olabilir; çünkü ……….”</li>
+</ul></article><article class="sayfa metin"><div class="ust"><span>Uygulama · Deney 4 · Yakınsak ve ıraksak mercekler</span><span>s. 8</span></div><h2 id="8-sık-yapılan-hatalar"><span class="bno">8.</span>Sık yapılan hatalar</h2>
+<ul>
+<li><strong>İşaret kurallarını karıştırmak.</strong> 1/f = 1/x − 1/x′ formülüne gerçek görüntü için pozitif x′ koymak yanlıştır; x′ negatiftir.</li>
+<li><strong>AB ve CD kollarında toplamak.</strong> Bu kollarda payda farktır. DE formülünü burada kullanma.</li>
+<li><strong>A′yü bir kez ve özensiz işaretlemek.</strong> Buradaki kayma bütün satırlara girer.</li>
+<li><strong>A′ işaretlendikten sonra cismi ya da M1’i oynatmak.</strong> Sanal cismin yeri değişir, bütün ölçüm boşa gider.</li>
+<li><strong>BC kolunda ekranda görüntü aramayı sürdürmek.</strong> Görüntü sanaldır, yalnız mercekten bakılarak görülür.</li>
+<li><strong>CD kolunda M2’yi A′den çok uzağa koymak.</strong> Uzaklık |f|’yi aşarsa gerçek görüntü oluşmaz.</li>
+<li><strong>Cisim ile ekranı 4f’den yakın tutmak.</strong> Mercek nerede olursa olsun net görüntü çıkmaz.</li>
+<li><strong>Uyumsuz satırı silmek.</strong> Satırı bırak, yeniden ölç, neden ortalamaya katmadığını yaz.</li>
+<li><strong>Ortalamayı bütün kollardan almak.</strong> Sistematik hatalı AB sonucunu DE ile karıştırma; ayrı ver.</li>
+</ul></article></div><div class="ders-alt"><a class="dug acik k" href="/dersler/optik-laboratuvari/ders/uygulama/08-deney3-lazer-dalga-boyu/">← Bölüm 3</a><span class="not">Ölçümler bir laboratuvar grubundan; beklenen değerler hesaplandı.</span><a class="dug k" href="/dersler/optik-laboratuvari/ders/uygulama/01-deney5-aynalar/">Bölüm 5: Deney 5 · Çukur ve tümsek aynalar →</a></div></main><footer class="alt-bilgi"><span>Ölçümü olmayan değerler temsilîdir ve ilgili yerde belirtilir.</span><span>Kişisel çalışma notu · resmî ders kaynağı değildir</span></footer></body></html><script type="module">var e=document.createElement(`dialog`);e.className=`cizim-buyuk`,e.setAttribute(`aria-label`,`Büyütülmüş çizim`),e.innerHTML=`<button type="button" class="kapat">Kapat</button><div class="alan" tabindex="0"></div>`,document.body.appendChild(e);var t=e.querySelector(`.alan`),n=new Image;e.querySelector(`.kapat`).addEventListener(`click`,()=>e.close()),e.addEventListener(`click`,t=>{t.target===e&&e.close()}),document.querySelectorAll(`.metin .cizim img`).forEach(r=>{let i=document.createElement(`button`);i.type=`button`,i.className=`buyut`,i.setAttribute(`aria-label`,`Çizimi büyüt: `+r.alt),r.replaceWith(i),i.appendChild(r);let a=document.createElement(`span`);a.className=`buyut-ipucu`,a.textContent=`Büyüt`,i.appendChild(a),i.addEventListener(`click`,()=>{n.src=r.currentSrc||r.src,n.alt=r.alt,t.replaceChildren(n),e.showModal(),n.style.width=Math.max(t.clientWidth,Math.round((r.naturalWidth||1600)/2))+`px`,t.scrollTo(0,0)})}),document.querySelectorAll(`.test`).forEach(e=>{let t=`optik-test:`+e.dataset.test,n=e.querySelector(`.test-puan`),r=[...e.querySelectorAll(`.soru`)],i={};try{i=JSON.parse(localStorage.getItem(t)||`{}`)}catch{}let a=(e,t)=>{let n=e/t;return n>=.85?`çok iyi`:n>=.65?`iyi, yanlışlarını oku`:n>=.4?`orta: dersi bir daha oku`:`zayıf: dersi baştan oku`},o=()=>{let e=r.length,t=Object.keys(i).length,o=Object.entries(i).filter(([e,t])=>+r[+e].dataset.dogru===t).length;n.textContent=t===0?`${e} soru · cevaplamadın`:`${o} / ${t} doğru${t<e?` (${e-t} soru kaldı)`:` · anlama: ${a(o,e)}`}`},s=(e,t)=>{let n=+e.dataset.dogru;e.querySelectorAll(`.secenek`).forEach((e,r)=>{e.disabled=!0,e.classList.toggle(`dogru`,r===n),e.classList.toggle(`yanlis`,r===t&&t!==n)}),e.classList.add(t===n?`bildi`:`bilemedi`),e.querySelector(`.aciklama`).hidden=!1};r.forEach((e,n)=>{e.querySelectorAll(`.secenek`).forEach(r=>r.addEventListener(`click`,()=>{n in i||(i[n]=+r.dataset.i,localStorage.setItem(t,JSON.stringify(i)),s(e,i[n]),o())})),n in i&&s(e,i[n])}),e.querySelector(`.test-sifirla`).addEventListener(`click`,()=>{i={},localStorage.removeItem(t),r.forEach(e=>{e.classList.remove(`bildi`,`bilemedi`),e.querySelector(`.aciklama`).hidden=!0,e.querySelectorAll(`.secenek`).forEach(e=>{e.disabled=!1,e.classList.remove(`dogru`,`yanlis`)})}),o()}),o()});</script>
